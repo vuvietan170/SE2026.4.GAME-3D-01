@@ -119,7 +119,9 @@ namespace HUSEscape.UI
             SetRequest((string path, GameState state, out string error) =>
             {
                 requests++;
-                feedbackBeforeRequest = !view.CanStart && view.Status == "Loading...";
+                Assert.That(path, Is.EqualTo("Assets/_Project/Scenes/Floor01_Prototype.unity"));
+                Assert.That(state, Is.EqualTo(GameState.Playing));
+                feedbackBeforeRequest = !view.CanStart && view.Status == "Đang tải Floor 01…";
                 error = null;
                 manager.TryChangeState(GameState.Loading);
                 return true;
@@ -145,7 +147,7 @@ namespace HUSEscape.UI
             Assert.That(loader.IsLoading || flow.IsLoading, Is.False);
             Assert.That(SceneManager.GetActiveScene().handle, Is.EqualTo(menu.handle));
             Assert.That(view.CanStart, Is.True);
-            Assert.That(view.Status, Is.EqualTo("Unable to start. Please try again."));
+            Assert.That(view.Status, Is.EqualTo("Không thể bắt đầu. Vui lòng thử lại."));
             Assert.That(view.Status, Does.Not.Contain("Assets/"));
             Assert.That(flow.LastError, Does.Contain("Missing.unity"));
             int retried = 0;
@@ -156,12 +158,12 @@ namespace HUSEscape.UI
             // Deliver the real instance event's subscriber snapshot. Core tests separately verify
             // native-boundary failure publication; this verifies UI recovery without a Single load.
             var failureListeners = (Action<string, string>)Field(loader, "SceneLoadFailed");
-            failureListeners("Assets/Scenes/SampleScene.unity", "Synthetic completion failure");
+            failureListeners("Assets/_Project/Scenes/Floor01_Prototype.unity", "Synthetic completion failure");
             Assert.That(flow.IsLoading, Is.False);
             Assert.That(manager.CurrentState, Is.EqualTo(GameState.Ready));
             Assert.That(flow.LastError, Is.EqualTo("Synthetic completion failure"));
             Assert.That(view.CanStart, Is.True);
-            Assert.That(view.Status, Is.EqualTo("Unable to start. Please try again."));
+            Assert.That(view.Status, Is.EqualTo("Không thể bắt đầu. Vui lòng thử lại."));
         }
 
         [UnityTest]
@@ -272,10 +274,18 @@ namespace HUSEscape.UI
             move.callback.AddListener(_ => moves++);
             trigger.triggers.Add(move);
             int requests = InstallAcceptedRequest();
+            view.EnableExtendedCommands(); // Production frontend enables the full four-button navigation.
             InputSystem.QueueStateEvent(keyboard, new KeyboardState(Key.DownArrow));
             yield return null;
             yield return null;
             Assert.That(moves, Is.GreaterThan(0), InputDiagnostics());
+            Assert.That(((EventSystem)Field(view, "eventSystem")).currentSelectedGameObject,
+                Is.SameAs(((Button)Field(view, "continueButton")).gameObject));
+            InputSystem.QueueStateEvent(keyboard, new KeyboardState());
+            yield return null;
+            InputSystem.QueueStateEvent(keyboard, new KeyboardState(Key.UpArrow));
+            yield return null;
+            yield return null;
             Assert.That(((EventSystem)Field(view, "eventSystem")).currentSelectedGameObject, Is.SameAs(button.gameObject));
             InputSystem.QueueStateEvent(keyboard, new KeyboardState());
             yield return null;
@@ -306,7 +316,72 @@ namespace HUSEscape.UI
             yield return null;
             yield return null;
             Assert.That(requestCount, Is.EqualTo(1), InputDiagnostics());
-            Assert.That(view.Status, Is.EqualTo("Loading..."));
+            Assert.That(view.Status, Is.EqualTo("Đang tải Floor 01…"));
+        }
+
+        [UnityTest]
+        public IEnumerator QuitConfirmation_BlocksStartAndDefaultsToCancel()
+        {
+            InstallAcceptedRequest();
+            ((Button)Field(view, "quitButton")).onClick.Invoke();
+            Assert.That(view.IsQuitConfirmationOpen, Is.True);
+            Assert.That(view.CanStart, Is.False);
+            Assert.That(((EventSystem)Field(view, "eventSystem")).currentSelectedGameObject,
+                Is.SameAs(((Button)Field(view, "cancelQuitButton")).gameObject));
+            button.onClick.Invoke();
+            Assert.That(requestCount, Is.Zero);
+            ((Button)Field(view, "cancelQuitButton")).onClick.Invoke();
+            Assert.That(view.IsQuitConfirmationOpen, Is.False);
+            Assert.That(view.CanStart, Is.True);
+            Assert.That(((EventSystem)Field(view, "eventSystem")).currentSelectedGameObject,
+                Is.SameAs(((Button)Field(view, "quitButton")).gameObject));
+            yield return null;
+        }
+
+        [UnityTest]
+        public IEnumerator QuitConfirmation_EscapeUsesExistingUiActionAndDoesNotStart()
+        {
+            ConfigureHeadlessInput();
+            keyboard = InputSystem.AddDevice<Keyboard>();
+            yield return null;
+            InstallAcceptedRequest();
+            view.OpenQuitConfirmation();
+            InputSystem.QueueStateEvent(keyboard, new KeyboardState(Key.Escape));
+            yield return null;
+            yield return null;
+            Assert.That(view.IsQuitConfirmationOpen, Is.False);
+            Assert.That(requestCount, Is.Zero);
+            Assert.That(view.CanStart, Is.True);
+        }
+
+        [UnityTest]
+        public IEnumerator QuitConfirmation_EditorConfirmationKeepsEditorAndPlaySessionAlive()
+        {
+            Assert.That(Application.isEditor, Is.True, "This test must never run a standalone Quit.");
+            view.OpenQuitConfirmation();
+            ((Button)Field(view, "confirmQuitButton")).onClick.Invoke();
+            yield return null;
+            Assert.That(Application.isPlaying, Is.True);
+            Assert.That(view.IsQuitConfirmationOpen, Is.True);
+            Assert.That(((Text)Field(view, "quitMessageText")).text, Does.Contain("Unity Editor"));
+            view.Unbind();
+            Assert.That(view.IsQuitConfirmationOpen, Is.False);
+            Assert.That(view.CanStart, Is.False);
+        }
+
+        [UnityTest]
+        public IEnumerator MenuFonts_ProvideVietnameseGlyphsInUnity()
+        {
+            string characters = "ÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚÝàáâãèéêìíòóôõùúýĂăĐđĨĩŨũƠơƯư" + new string(Enumerable.Range(0x1EA0, 0x1EFA - 0x1EA0).Select(c => (char)c).ToArray());
+            var fonts = view.GetComponentsInChildren<Text>(true).Select(t => t.font).Distinct().ToArray();
+            Assert.That(fonts.Length, Is.EqualTo(2));
+            foreach (var font in fonts)
+            {
+                font.RequestCharactersInTexture(characters, 28, FontStyle.Normal);
+                foreach (char character in characters)
+                    Assert.That(font.GetCharacterInfo(character, out _, 28, FontStyle.Normal), Is.True, font.name + " missing U+" + ((int)character).ToString("X4"));
+            }
+            yield return null;
         }
 
         private string InputDiagnostics()

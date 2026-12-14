@@ -1,0 +1,17 @@
+Credit lines for Dogs (CC BY 4.0). Copy the lines for the models you use.
+
+"German Shepherd" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Golden Retriever" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Siberian Husky" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Labrador Retriever" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Border Collie" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Beagle" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Dalmatian" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Corgi" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Dachshund" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Pug" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"French Bulldog" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+"Poodle" by vinish.dev (https://vinish.dev/free-3d-models/), CC BY 4.0
+
+If you use the whole pack, one line is enough:
+"Dogs" by vinish.dev (https://vinish.dev/free-3d-models/dogs/), CC BY 4.0

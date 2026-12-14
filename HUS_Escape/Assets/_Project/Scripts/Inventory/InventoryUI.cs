@@ -2,10 +2,10 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.InputSystem;
 using HUSEscape.Inventory;
 
-public class InventoryUI : MonoBehaviour
+[DefaultExecutionOrder(-9050)]
+public class InventoryUI : MonoBehaviour, HUSEscape.Player.IGameplayPauseOwner
 {
     [Serializable]
     public class ItemVisual
@@ -18,12 +18,44 @@ public class InventoryUI : MonoBehaviour
 
     [Header("References")]
     [SerializeField] private PlayerInventory inventory;
+    [SerializeField] private HUSEscape.UI.GameplayHUDView presentation;
 
     [Header("Item Display Data")]
     [SerializeField] private List<ItemVisual> itemVisuals = new();
 
     private bool isOpen;
     public bool IsOpen => isOpen;
+    public bool IsPauseOpen => isOpen;
+    /// <summary>Gets the explicitly bound scene view for presentation-only interaction adapters.</summary>
+    public HUSEscape.UI.GameplayHUDView Presentation => presentation;
+    private HUSEscape.Player.GameplayInputGate gate;
+    private void BindGate()
+    {
+        var next = GetComponent<HUSEscape.Player.GameplayInputGate>();
+        if (next == gate) return;
+        if (gate != null) gate.Deactivated -= Close;
+        gate = next;
+        if (gate != null) gate.Deactivated += Close;
+    }
+    public bool SetOpen(bool open)
+    {
+        BindGate();
+        if (open)
+        {
+            if (!isActiveAndEnabled || gate == null || !gate.CanOpenMenus || !gate.Acquire(this)) return false;
+            isOpen = true;
+        }
+        else { isOpen = false; if (gate != null) gate.Release(this); }
+        if (presentation != null) { RefreshPresentation(); presentation.SetInventory(isOpen, inventory != null ? inventory.ItemIds.Count : 0); }
+        return true;
+    }
+    private void Close() => SetOpen(false);
+    private void OnEnable() { if (presentation != null) presentation.InventoryCloseRequested += Close; }
+    private void OnDisable()
+    {
+        if (presentation != null) presentation.InventoryCloseRequested -= Close;
+        Close(); if (gate != null) gate.Deactivated -= Close; gate = null;
+    }
 
     private const int Columns = 4;
     private const int Rows = 3;
@@ -36,12 +68,12 @@ public class InventoryUI : MonoBehaviour
 
     private void Update()
     {
-        if (TryGetComponent<HUSEscape.Player.GameplayInputGate>(out var gate) && gate.IsBlocked) return;
-        if (Keyboard.current != null &&
-            Keyboard.current.tabKey.wasPressedThisFrame)
+        BindGate(); if (gate == null) return;
+        if (isOpen)
         {
-            isOpen = !isOpen;
+            if (gate.ConsumeUi("Inventory", this) || gate.ConsumeUi("Cancel", this)) SetOpen(false);
         }
+        else if (!gate.IsBlocked && gate.UiPressed("Inventory")) SetOpen(true);
     }
 
     private ItemVisual FindVisual(string itemId)
@@ -55,9 +87,28 @@ public class InventoryUI : MonoBehaviour
         return null;
     }
 
+    private void LateUpdate() { if (isOpen) RefreshPresentation(); }
+    private void RefreshPresentation()
+    {
+        if (presentation == null || inventory == null) return;
+        for (int i = 0; i < Columns * Rows; i++)
+        {
+            var data = new HUSEscape.UI.InventorySlotData();
+            if (i < inventory.ItemIds.Count)
+            {
+                data.Id = inventory.ItemIds[i]; var visual = FindVisual(data.Id);
+                data.Name = visual != null && !string.IsNullOrWhiteSpace(visual.displayName) ? visual.displayName : data.Id;
+                data.Description = visual != null ? visual.description : "";
+                data.IconColor = data.Id == "Key_A102" ? new Color32(151, 186, 202, 255) : data.Id == "Key_Lab" ? new Color32(158, 190, 161, 255) : new Color32(183, 155, 101, 255);
+            }
+            presentation.SetSlot(i, data);
+        }
+        presentation.SetInventory(isOpen, inventory.ItemIds.Count);
+    }
+
     private void OnGUI()
     {
-        if (TryGetComponent<HUSEscape.Player.GameplayInputGate>(out var gate) && gate.IsBlocked) return;
+        if (presentation != null) return;
         if (!isOpen || inventory == null)
             return;
 

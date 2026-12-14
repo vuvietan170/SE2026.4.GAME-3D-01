@@ -1,0 +1,5 @@
+Clearpath Robotics Jackal geometry from jackal_description (noetic-devel).
+Source: https://github.com/jackal/jackal/tree/noetic-devel/jackal_description
+Base, wheel and fender STL geometry assembled using the official URDF.
+Converted to FBX for Unity with new campus livery.
+See bundled BSD license. No endorsement by Clearpath Robotics is implied.

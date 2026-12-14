@@ -1,0 +1,66 @@
+using HUSEscape.Player;
+using Invector.vCharacterController;
+using UnityEngine;
+
+// The native controller evaluates its inputs, speed, rotation and animation.
+// Only the CharacterController in PlayerController applies position or vertical forces.
+public sealed class V12InvectorGroundDrive : vThirdPersonController, IInvectorGroundDrive, IInvectorGroundHandoff
+{
+    private Vector3 velocity;
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
+    private static void Register() => InvectorGroundDrive.Register(Attach);
+
+    private static IInvectorGroundDrive Attach(GameObject owner, Animator rig)
+    {
+        var drive = owner.AddComponent<V12InvectorGroundDrive>();
+        drive.animator = rig;
+        drive.rotateByWorld = true;
+        drive.useRootMotion = false;
+        drive.locomotionType = LocomotionType.OnlyFree;
+        drive.freeSpeed = new vMovementSpeed
+        {
+            movementSmooth = 6f, animationSmooth = .2f, rotationSpeed = 16f,
+            walkSpeed = 2f, runningSpeed = 4f, sprintSpeed = 6f
+        };
+        return drive;
+    }
+
+    public Vector3 GetVelocity(Vector3 direction, bool sprint)
+    {
+        input = direction;
+        isSprinting = sprint;
+        UpdateMoveDirection();
+        ControlLocomotionType();
+        ControlRotationType();
+        return velocity;
+    }
+
+    public override void MoveCharacter(Vector3 direction)
+    {
+        inputSmooth = Vector3.Lerp(inputSmooth, input, freeSpeed.movementSmooth * Time.deltaTime);
+        velocity = Vector3.ClampMagnitude(direction, 1f) * moveSpeed;
+    }
+
+    public void ResumeFromCrouch(Vector3 direction, float speed)
+    {
+        input = inputSmooth = direction;
+        moveSpeed = speed / Mathf.Max(direction.magnitude, .01f);
+    }
+
+    public void ResetMovement()
+    {
+        input = inputSmooth = moveDirection = velocity = Vector3.zero;
+        inputMagnitude = horizontalSpeed = verticalSpeed = moveSpeed = 0f;
+        isSprinting = false;
+    }
+
+    public void Present(bool grounded, bool launched, bool blocked, float groundClearance)
+    {
+        isGrounded = grounded && !launched;
+        groundDistance = groundClearance;
+        stopMove = blocked;
+        if (launched) Jump();
+        UpdateAnimator();
+    }
+}

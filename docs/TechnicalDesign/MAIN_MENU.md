@@ -1,11 +1,15 @@
 # Main Menu foundation (FO-003B)
 
+Current gameplay integration and validation: [JOURNEY_INTEGRATION.md](JOURNEY_INTEGRATION.md).
+
 ## Scope and scene flow
 
-Unity 6000.6.5f1 / URP 17.6.0. This feature adds a Start-only menu with mouse and
-keyboard interaction, loading feedback, and retry feedback after a rejected or
-failed load. It adds no gameplay, settings screen, quit action, return-menu UI,
-packages, Input Actions, or Core implementation changes. Release platform: TBD.
+Unity 6000.6.5f1 / URP 17.6.0. The original FO-003B feature established Start,
+mouse/keyboard navigation and loading/failure feedback. Dev integration connects
+Start to Floor01 and adds the existing Journey return-menu flow. Phase 18B adds
+the Vietnamese presentation and confirmed Quit described below; Continue and
+Settings remain disabled placeholders. No package, Input Actions or Core
+implementation changes are required. Release platform: TBD.
 
 Enabled Build Settings order:
 
@@ -13,11 +17,14 @@ Enabled Build Settings order:
 | --- | --- | --- |
 | 0 | `Assets/_Project/Scenes/Bootstrap/Bootstrap.unity` | Startup source |
 | 1 | `Assets/_Project/Scenes/MainMenu/MainMenu.unity` | `Ready` |
-| 2 | `Assets/Scenes/SampleScene.unity` | `Playing` |
+| 2 | `Assets/Scenes/SampleScene.unity` | Test content |
+| 3 | `Assets/_Project/Scenes/Floor01_Prototype.unity` | Start / `Playing` |
+| 4 | `Assets/_Project/Scenes/Campus_Prototype.unity` | Travel / `Playing` |
+| 5 | `Assets/_Project/Scenes/TrainingOffice_Prototype.unity` | Travel / `Playing` |
 
 ```text
 Bootstrap -> Loading -> MainMenu / Ready
-MainMenu -> Start -> Loading -> SampleScene / Playing
+MainMenu -> Start -> Loading -> Floor01_Prototype / Playing
              BootstrapCore and its services persist
 ```
 
@@ -160,7 +167,7 @@ DontDestroyOnLoad and no harness files are added to the repository. A parent
 Its virtual-input injection uses the same temporary focus-settings clone; scene
 loading still runs through the unmodified default native backend.
 
-## Execution results
+## Historical FO-003B execution results (before dev integration / Phase 18B)
 
 Unity 6000.6.5f1 compiled the disposable project and executed:
 
@@ -191,3 +198,96 @@ behavior does not replace visual inspection of layout, accessibility, or
 interaction on a physical Windows PC. Engine hangs, physical-device behavior,
 rendering, fallback after a destructive native failure, and gameplay remain
 outside this validation.
+
+## Phase 18B — Main Menu & UI Design Foundation
+
+### Presentation and assets
+
+The existing MainMenu scene and MainMenuView are extended in place. The Canvas
+remains Screen Space Overlay, Scale With Screen Size, reference 1920 x 1080,
+match 0.5. Existing MainMenuView/MainMenuFlow GUIDs, Start button references,
+EventSystem and UI action references are retained. No second menu or Core is
+created. All layout objects are authored in the saved scene, not built at Play.
+
+- Palette: background #101318, panel #24292E, primary text #E6E2D8,
+  secondary text #AEB6BB, danger #983733, accent #B79B65.
+- UITheme.cs and Assets/_Project/UI/HorrorTheme.asset hold shared palette and
+  font references. Apply(Button) defines five distinct transition colors.
+  This is a small visual asset, not a service or gameplay framework.
+- Spacing uses 8/16/24/32 multiples. Heading 76, subtitle 28, button 28,
+  status 24, helper 20 at the reference resolution.
+- Unmodified Be Vietnam Pro Regular and SemiBold come from Google Fonts'
+  official repository under SIL Open Font License 1.1. Font files, OFL.txt,
+  source URLs and SHA-256 are in Assets/_Project/UI/Fonts/FONT_SOURCE.md.
+- Floor01_Menu.png is an actual static corridor capture from Floor01, taken
+  in Edit Mode. No geometry, lighting, material or gameplay scene was saved.
+  The menu displays a RawImage plus dark overlays; it never loads Floor01
+  alongside the menu to render the background. It adds no runtime camera.
+
+### Commands, input and lifecycle
+
+- **Bắt đầu:** the existing flow calls SceneLoader for Floor01 / Playing.
+  The view latch, request ownership and retry behavior remain unchanged.
+  Flow status strings are Vietnamese; technical diagnostics remain in logs.
+- **Tiếp tục:** disabled, with an explanation to use F5 inside gameplay.
+  No save loading or fake command is attached.
+- **Cài đặt:** disabled, with an explanation. No settings implementation.
+- **Thoát game:** opens a scene-owned confirmation with a raycast blocker.
+  Start and the underlying Quit button are disabled while confirmation is open.
+  Initial focus is the safe Quay lại button. Left/right switches the two
+  confirmation actions; Enter uses the existing InputSystemUIInputModule.
+  Esc reads that module's existing Cancel action and closes the confirmation.
+- ConfirmQuit calls Application.Quit only outside the Editor. In the Editor
+  it displays an explanation and keeps both Editor and Play Mode running.
+- Cancel restores Quit focus; normal up/down navigation wraps Start/Quit and
+  skips unavailable actions. Repeated enable removes listeners before adding;
+  disable/unbind closes confirmation and disables commands. No InputGate,
+  pause coordinator, Journey or save dependency was added to this view.
+
+Continue-from-menu, functioning Settings, a separate Pause Menu and gameplay
+UI migrations are later work; none is implemented by Phase 18B.
+
+### Focused validation and limitations
+
+Evidence/backup on this machine:
+`D:/Game3D-01/IntegrationBackups/phase18b-20261130-221320`.
+These runs target the actual main Unity project, not a disposable copy.
+
+- Edit Mode: 14/14 focused UI tests, exit 0, no timeout.
+- Play Mode: 17 focused UI tests include actual virtual mouse/keyboard module
+  events, Start latching, rejection/retry, quit/cancel/Editor safety, lifecycle
+  and both fonts' Vietnamese glyphs. The final expanded glyph run is recorded
+  separately in play-verified.xml and play-verified-process.json.
+- A separate native Editor smoke (no NUnit) executes authored Bootstrap,
+  menu confirmation/cancel and repeated Start to native Single Floor01:
+  same Core, one Session, Playing, 17 objectives and fresh Inventory. Exit 0,
+  no timeout; no Save/Continue invoked. This uses automated button dispatch,
+  not a manual gameplay walkthrough.
+- Six offscreen uGUI renders cover menu/confirmation at 1280x720, 1920x1080
+  and 2560x1440. Text preferred-height and canvas bounds checks pass. The
+  render-only camera and Screen Space Camera mode are temporary and never
+  saved; the actual scene remains Overlay. Images were visually inspected,
+  but this does not replace user acceptance in the native Overlay Game View.
+- Initial test evidence is retained: the first Edit fixture had an invalid
+  empty scene-setup restore; the first Play run was blocked by a missing D:
+  GI cache directory. The fixture now opens/closes its menu additively and
+  the runner explicitly creates its cache directory. No settings or package
+  workaround was used.
+- Standalone Quit was NOT EXECUTED. User mouse/keyboard and native Game View
+  acceptance at all three sizes remain pending. No unrelated regression suite
+  was run. Existing Animator AnyState -> Run warnings are outside this scope.
+
+Tools under tools/UI are authoring/validation sources, not runtime systems.
+They are temporarily copied to Assets/Editor for execution, then archived out
+of Assets. Author refuses to overwrite an existing theme; do not rerun it on
+an authored menu. Preview deliberately refreshes the background and the menu's
+dialog appearance before rendering, so it is not a read-only audit command.
+
+### User acceptance
+
+Open Assets/_Project/Scenes/Bootstrap/Bootstrap.unity and enter Play Mode.
+Check Vietnamese text and focus at 1280x720, 1920x1080 and 2560x1440; navigate
+Start/Quit with up/down and Enter, and with the mouse. Open Quit, check default
+Cancel focus, left/right navigation and Esc. Confirm Quit in Editor should only
+show its explanation. Verify unavailable actions remain disabled. Start should
+load Floor01 once. Do not run authoring tools to play the game.

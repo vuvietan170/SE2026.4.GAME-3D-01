@@ -17,7 +17,7 @@ namespace HUSEscape.UI
     {
         internal delegate bool SceneRequest(string path, GameState destination, out string error);
         [SerializeField] private GameBootstrap bootstrap = null;
-        [SerializeField] private string playScenePath = "Assets/Scenes/SampleScene.unity";
+        [SerializeField] private string playScenePath = "Assets/_Project/Scenes/Floor01_Prototype.unity";
         private GameManager manager;
         private SceneLoader loader;
         private SceneRequest requestScene;
@@ -34,6 +34,14 @@ namespace HUSEscape.UI
 
         /// <summary>Gets whether a Start request or an owned Core load is pending.</summary>
         public bool IsLoading => pending || (loader != null && loader.IsLoading);
+
+        /// <summary>Configures the existing Core when gameplay is opened directly in the Editor.</summary>
+        public void ConfigureOwner(GameBootstrap owner)
+        {
+            if (hasStarted || manager != null || owner == null || owner.gameObject != gameObject)
+                throw new InvalidOperationException("Configure the same Core owner before menu flow Start.");
+            bootstrap = owner;
+        }
 
         private void Start()
         {
@@ -137,8 +145,8 @@ namespace HUSEscape.UI
                 && ReferenceEquals(manager, currentManager) && ReferenceEquals(loader, currentLoader);
             bool busy = IsLoading || manager.CurrentState == GameState.Loading;
             bool canStart = ownerReady && manager.CurrentState == GameState.Ready && !busy;
-            string message = busy ? "Loading..." : LastError != null ? "Unable to start. Please try again."
-                : ownerReady ? string.Empty : "Menu unavailable.";
+            string message = busy ? "Đang tải Floor 01…" : LastError != null ? "Không thể bắt đầu. Vui lòng thử lại."
+                : ownerReady ? string.Empty : "Menu chưa sẵn sàng.";
             BoundView.SetState(canStart, message);
         }
 

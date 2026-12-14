@@ -1,6 +1,5 @@
 using HUSEscape.World;
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 /// <summary>Prototype call panel only. Does not move actors, change quests, save data or load scenes.</summary>
 public sealed class ElevatorUnavailable : MonoBehaviour
@@ -17,11 +16,12 @@ public sealed class ElevatorUnavailable : MonoBehaviour
     public string Message => Time.unscaledTime < messageUntil ? "Thang máy chưa khả dụng" : "E — Gọi thang máy";
     private void Update()
     {
-        if (CanInteract && Keyboard.current != null && Keyboard.current.eKey.wasPressedThisFrame) messageUntil = Time.unscaledTime + 4;
+        if (CanInteract && entry.Gate.PlayerPressed("Interact")) messageUntil = Time.unscaledTime + 4;
     }
     private void OnGUI()
     {
         if (!CanInteract) return;
+        if (UIInteractionPrompt.Show(this, "THANG MÁY T3 — TẦNG TRỆT\n" + Message, entry.ui.Presentation, entry.player.transform)) return;
         if (style == null) style = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter, wordWrap = true, normal = { textColor = Color.white } };
         style.fontSize = Mathf.Clamp(Mathf.RoundToInt(Screen.height / 36f), 18, 36);
         var rect = new Rect(Screen.width * .2f, Screen.height * .78f, Screen.width * .6f, Screen.height * .14f);

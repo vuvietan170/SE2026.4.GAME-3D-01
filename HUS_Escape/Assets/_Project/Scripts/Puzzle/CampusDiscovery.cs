@@ -1,6 +1,5 @@
 using HUSEscape.World;
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 namespace HUSEscape.Quests
 {
@@ -11,17 +10,35 @@ namespace HUSEscape.Quests
         public string fact;
         public string description;
         public bool automatic;
+        [SerializeField] private bool alsoSurveysCourtyard;
         public float radius = 2.5f;
-        private bool Near => entry != null && entry.player != null && Vector3.Distance(transform.position, entry.player.transform.position) < radius;
+        private bool Available => entry && entry.player && entry.quests && entry.quests.CampusActive &&
+            entry.Session != null && !entry.Session.IsLoading && entry.Gate && !entry.Gate.IsBlocked &&
+            entry.player.TryGetComponent<InventoryUI>(out var inventory) && !inventory.IsOpen &&
+            (transform.position - entry.player.transform.position).sqrMagnitude < radius * radius;
+
+        private bool CanRead => Available && InteractionSelection.IsNearest(this, entry.player.transform,
+            point => !point.automatic && point.entry == entry && point.Available, false);
+
         private void Update()
         {
-            if (!Near || entry.Session == null || entry.Session.IsLoading || entry.Gate.IsBlocked || entry.player.GetComponent<InventoryUI>().IsOpen) return;
-            if (automatic || (Keyboard.current != null && Keyboard.current.eKey.wasPressedThisFrame)) entry.quests.Signal(fact);
+            if (automatic)
+            {
+                if (Available) entry.quests.Signal(fact);
+                return;
+            }
+            if (!entry || !entry.player || !entry.Gate || !entry.Gate.PlayerPressed("Interact") || !CanRead) return;
+            if (alsoSurveysCourtyard) entry.quests.Signal("campus:courtyard");
+            entry.quests.Signal(fact);
         }
+
         private void OnGUI()
         {
-            if (automatic || !Near || entry.Gate.IsBlocked) return;
-            GUI.Box(new Rect(Screen.width * .25f, Screen.height * .84f, Screen.width * .5f, 55), "E — " + description);
+            if (automatic || !CanRead) return;
+            string text = alsoSurveysCourtyard && !entry.quests.HasObserved("campus:courtyard")
+                ? "E — Khảo sát sân trường và đọc sơ đồ Campus" : "E — " + description;
+            if (UIInteractionPrompt.Show(this, text, entry.ui.Presentation, entry.player.transform)) return;
+            GUI.Box(new Rect(Screen.width * .25f, Screen.height * .84f, Screen.width * .5f, 55), text);
         }
     }
 }

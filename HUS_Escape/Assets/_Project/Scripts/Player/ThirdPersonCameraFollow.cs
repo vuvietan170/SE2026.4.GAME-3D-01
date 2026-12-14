@@ -6,7 +6,6 @@ namespace HUSEscape.Player
     [DisallowMultipleComponent]
     public sealed class ThirdPersonCameraFollow : MonoBehaviour
     {
-        private const string PlayerMapName = "Player";
         private const string LookActionName = "Look";
 
         [Header("Target")]
@@ -18,6 +17,8 @@ namespace HUSEscape.Player
         [Header("Orbit")]
         [SerializeField, Min(0.1f)] private float distance = 6.3f;
         [SerializeField] private float sensitivity = 0.12f;
+        /// <summary>Runtime settings hook; does not change serialized orbit or collision tuning.</summary>
+        public float LookSensitivity { get => sensitivity; set => sensitivity = Mathf.Clamp(value, .02f, .5f); }
         [SerializeField] private float minPitch = -20f;
         [SerializeField] private float maxPitch = 65f;
 
@@ -38,6 +39,7 @@ namespace HUSEscape.Player
         [SerializeField, Min(0.01f)] private float collisionRecoveryTime = 0.18f;
 
         private InputAction lookAction;
+        private GameplayInputGate inputGate;
         private Vector3 positionVelocity;
         private Camera viewCamera;
         private SphereCollider overlapProbe;
@@ -46,9 +48,13 @@ namespace HUSEscape.Player
         private readonly Vector3[] nearCorners = new Vector3[4];
         private float boomDistance;
         private float boomVelocity;
+        private SprintBudget movement;
+        private PlayerController posture;
+        private float baseFov, flightFraming;
 
         private float yaw;
         private float pitch;
+        internal Vector3 PlanarForward => Quaternion.Euler(0f, yaw, 0f) * Vector3.forward;
 
         private void Awake()
         {
@@ -60,10 +66,10 @@ namespace HUSEscape.Player
                 return;
             }
 
-            InputActionMap playerMap =
-                inputActions.FindActionMap(PlayerMapName, false);
-
-            lookAction = playerMap?.FindAction(LookActionName, false);
+            inputGate = target.GetComponent<GameplayInputGate>();
+            if (inputGate == null && target.TryGetComponent<PlayerController>(out var controller)) inputGate = controller.InputGate;
+            inputGate?.Configure(inputActions, this);
+            lookAction = inputGate != null ? inputGate.PlayerAction(LookActionName) : null;
 
             if (lookAction == null)
             {
@@ -80,28 +86,28 @@ namespace HUSEscape.Player
             pitch = Mathf.Clamp(pitch, minPitch, maxPitch);
             boomDistance = distance;
             viewCamera = GetComponent<Camera>();
+            if (viewCamera) baseFov = viewCamera.fieldOfView;
             // Disabled and unsaved: used only as a shape for ComputePenetration, never for simulation.
             overlapProbe = gameObject.AddComponent<SphereCollider>();
             overlapProbe.enabled = false;
             overlapProbe.hideFlags = HideFlags.HideInInspector | HideFlags.DontSave;
         }
 
-        private void OnEnable()
-        {
-            lookAction?.Enable();
-        }
-
-        private void OnDisable()
-        {
-            lookAction?.Disable();
-        }
-
         private void LateUpdate()
         {
-            if (target == null || lookAction == null)
+            if (target == null || lookAction == null || inputGate == null || inputGate.IsBlocked || Time.deltaTime <= 0f)
                 return;
 
             float deltaTime = Time.deltaTime;
+            if (!movement) target.TryGetComponent(out movement);
+            bool riding = movement && (movement.Gliding || movement.Landing);
+            float framingDamp = 1f - Mathf.Exp(-deltaTime * 5f);
+            flightFraming = Mathf.Lerp(flightFraming, riding ? 1f : 0f, framingDamp);
+            if (viewCamera && !viewCamera.orthographic)
+            {
+                float widening = movement && movement.FlightBoost ? 4.5f : movement && movement.Sprinting ? 2.7f : 1.9f * flightFraming;
+                viewCamera.fieldOfView = Mathf.Lerp(viewCamera.fieldOfView, baseFov + widening, framingDamp);
+            }
 
             Vector2 lookInput = lookAction.ReadValue<Vector2>();
 
@@ -113,7 +119,17 @@ namespace HUSEscape.Player
             Quaternion orbitRotation =
                 Quaternion.Euler(pitch, yaw, 0f);
 
-            Vector3 focusPoint = target.position + lookAtOffset;
+            Vector3 groundOffset = lookAtOffset - Vector3.up * .76f;
+            Vector3 flightOffset = lookAtOffset - Vector3.up * .36f;
+            Vector3 focusPoint = target.position + Vector3.Lerp(groundOffset, flightOffset, flightFraming);
+            if (!posture) target.TryGetComponent(out posture);
+            bool crawling = posture && posture.IsCrawling;
+            if (crawling && target.TryGetComponent<CharacterController>(out var capsule))
+            {
+                // Keep the camera's cast origin inside the clear part of the vent.
+                focusPoint = capsule.bounds.center;
+                focusPoint.y = capsule.bounds.min.y + capsule.bounds.size.y*.58f;
+            }
 
             // Doors move by Transform in Update. Queries must see this frame's geometry.
             Physics.SyncTransforms();
@@ -121,7 +137,8 @@ namespace HUSEscape.Player
             float radius = GetCollisionRadius();
             Vector3 safeFocus = ResolveOverlaps(focusPoint, radius);
             Vector3 backward = -(orbitRotation * Vector3.forward);
-            Vector3 unobstructed = LimitLine(safeFocus, safeFocus + backward * distance, radius);
+            float framingDistance = crawling ? Mathf.Min(1.45f,distance*.54f) : Mathf.Lerp(distance * .67f, distance + .28f, flightFraming);
+            Vector3 unobstructed = LimitLine(safeFocus, safeFocus + backward * framingDistance, radius);
             float availableDistance = Vector3.Distance(safeFocus, unobstructed);
 
             if (availableDistance < boomDistance)
