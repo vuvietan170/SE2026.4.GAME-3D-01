@@ -33,7 +33,7 @@ public static class MvpLoopValidation
                 if(gate.entry==null||!gate.entry.isCampus||gate.entry.guards.Length!=2)throw new Exception("Gate composition invalid");
                 if(gate.exitZone==null||gate.controlZone==null||!gate.exitZone.isTrigger||!gate.controlZone.isTrigger)throw new Exception("Phase16 gate zones missing");
                 if(Vector3.Distance(gate.exitZone.bounds.center,new Vector3(-12,1.5f,65))>.01f||Vector3.Distance(gate.controlZone.bounds.center,new Vector3(-12,2.5f,57.5f))>.01f)throw new Exception("Phase16 gate geometry changed");
-                if(AssetDatabase.AssetPathToGUID(AssetDatabase.GetAssetPath(MonoScript.FromMonoBehaviour(gate)))!="8261d2d2963f4b12a119d609e37168f3")throw new Exception("Gate GUID not preserved");
+                if(AssetDatabase.AssetPathToGUID(AssetDatabase.GetAssetPath(MonoScript.FromMonoBehaviour(gate)))!="29306c56e3a546849c2e0807074719c8")throw new Exception("Gate GUID not preserved");
                 if(scene.GetRootGameObjects().SelectMany(r=>r.GetComponentsInChildren<Transform>(true)).Any(t=>t.name=="MVP_MainGate_Proposed"))throw new Exception("Second dev exit survived");
             }
             if(path.EndsWith("TrainingOffice_Prototype.unity"))

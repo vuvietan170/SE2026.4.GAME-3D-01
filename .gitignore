@@ -102,6 +102,7 @@ crashlytics-build.properties
 /assignments/**/obj/
 __pycache__/
 *.pyc
+
 # Publisher-licensed locomotion and its local preview/controller assets.
 /HUS_Escape/Assets/LocalLicensedMotions/
 /HUS_Escape/Assets/LocalLicensedMotions.meta

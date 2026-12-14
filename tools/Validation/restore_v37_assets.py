@@ -4,6 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 import shutil
+import sys
 
 ROOT = Path(__file__).resolve().parents[2]
 MANIFEST = Path(__file__).with_name("v37-local-assets.json")
@@ -22,6 +23,7 @@ def contained(root, path):
 
 
 def main():
+    sys.stdout.reconfigure(errors="backslashreplace")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source", type=Path, help="Existing authorized repository root with the exact V37 files")
     parser.add_argument("--target", type=Path, default=ROOT)
