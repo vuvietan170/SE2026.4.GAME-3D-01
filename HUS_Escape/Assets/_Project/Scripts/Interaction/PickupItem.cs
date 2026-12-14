@@ -1,7 +1,9 @@
 
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 using HUSEscape.Inventory;
+using HUSEscape.Player;
 
 public class PickupItem : MonoBehaviour
 {
@@ -20,6 +22,8 @@ public class PickupItem : MonoBehaviour
     private PlayerInventory inventory;
     private bool isPickingUp;
     private bool collected;
+    private PlayerHeldItem contact;
+    private readonly List<Renderer> heldVisuals = new();
     public string ItemId => itemId;
     public bool IsCollected => collected;
     public bool IsBusy => isPickingUp && !collected;
@@ -27,7 +31,11 @@ public class PickupItem : MonoBehaviour
     /// <summary>Restores a validated pickup flag without triggering animation or adding inventory items.</summary>
     public void RestoreState(bool wasCollected, bool available)
     {
-        StopAllCoroutines(); collected = wasCollected; isPickingUp = false;
+        StopAllCoroutines();
+        if (contact) contact.CancelAction();
+        contact = null;
+        RestoreVisuals();
+        collected = wasCollected; isPickingUp = false;
         gameObject.SetActive(available && !collected);
     }
 
@@ -38,11 +46,70 @@ public class PickupItem : MonoBehaviour
 
     private void Update()
     {
+        if (contact && !contact.IsBusy)
+        {
+            contact = null;
+            isPickingUp = false;
+            RestoreVisuals();
+        }
         if (IsSelectedTarget() && InteractionSelection.Pressed(player, "Pickup")
             && !collected && !isPickingUp)
         {
-            StartCoroutine(Pickup());
+            var held = playerAnimator ? playerAnimator.GetComponent<PlayerHeldItem>() : null;
+            if (held && held.Available)
+            {
+                if (player.TryGetComponent<CharacterController>(out var controller) && !controller.isGrounded) return;
+                var mesh = GetComponentInChildren<Renderer>();
+                Vector3 target = mesh ? mesh.bounds.center : transform.position;
+                bool kneeling = held.CanUseKneelingPickup(target);
+                if (!held.Perform(HeldProp.Key, kneeling ? 1.76f : Mathf.Max(.88f, pickupDelay + .22f),
+                    kneeling ? 1.02f : pickupDelay,
+                    _ => CommitHeldPickup(), target, BeginGrip)) return;
+                contact = held;
+                isPickingUp = true;
+                if (kneeling) held.BeginKneelingPickup();
+                else if (!held.UsesInteractionPickup) playerAnimator.SetTrigger("GrabTorch");
+            }
+            else StartCoroutine(Pickup());
         }
+    }
+
+    private bool BeginGrip()
+    {
+        if (!isActiveAndEnabled || !IsNearPlayer()) return false;
+        foreach (var visiblePart in GetComponentsInChildren<Renderer>())
+        {
+            if (!visiblePart.enabled) continue;
+            heldVisuals.Add(visiblePart);
+            visiblePart.enabled = false;
+        }
+        return true;
+    }
+
+    private void RestoreVisuals()
+    {
+        foreach (var visiblePart in heldVisuals) if (visiblePart) visiblePart.enabled = true;
+        heldVisuals.Clear();
+    }
+
+    private bool CommitHeldPickup()
+    {
+        contact = null;
+        if (!isActiveAndEnabled || !inventory || !IsNearPlayer() || !inventory.AddItem(itemId))
+        { isPickingUp = false; RestoreVisuals(); return false; }
+        collected = true;
+        Debug.Log("Đã thêm vào kho: " + itemName);
+        gameObject.SetActive(false);
+        return true;
+    }
+
+    private void OnDisable()
+    {
+        StopAllCoroutines();
+        if (contact) contact.CancelAction();
+        contact = null;
+        isPickingUp = false;
+        RestoreVisuals();
     }
 
     private bool ResolvePlayer() => InteractionSelection.Resolve(this, ref player, ref playerAnimator, out inventory);
@@ -97,6 +164,7 @@ public class PickupItem : MonoBehaviour
         if (collected || isPickingUp || !IsSelectedTarget())
             return;
 
+        if (UIInteractionPrompt.Show(this, "F — Nhặt: " + itemName, player.GetComponentInParent<InventoryUI>()?.Presentation, player)) return;
         GUI.Box(
             new Rect(
                 Screen.width / 2f - 120f,

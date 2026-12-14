@@ -1,3 +1,20 @@
+# Phase 17 candidate — Dev integration và cổng Tây Bắc
+
+Candidate dùng baseline dev `97716c4ee0afb118ec0db4c984e0de3061729684`, không sửa project chính.
+Đây là bản cập nhật chính sách đã được người dùng duyệt cho candidate, thay cho vị trí cổng Bắc ở thiết kế dev gốc.
+
+- Giữ Campus/Office Phase16 local; đúng một MainGateExit, GUID `8261d2d2963f4b12a119d609e37168f3`.
+- Exit Zone center `(-12,1.5,65)`, Control Zone center `(-12,2.5,57.5)`; dùng BoxCollider, không radius.
+- JourneySession.TryEscape kiểm tra entry/Scene/tiến độ/exitZone và IsThreatened trước khi acquire gate và đặt Outcome.Won.
+- Threat giữ nguyên Phase16: cấu hình bảo vệ thiếu bị chặn; NPC enabled ở Alert và trong Control Zone hoặc đang thấy Player chặn Victory.
+- Victory/Retry/Replay/Return Menu giữ contract dev; Victory không đóng modal để trở lại gameplay.
+- Save Campus V1 giữ Z tối đa 68, không đổi giới hạn khác, schema hoặc slot. Không autosave.
+- Tool MvpSceneSetup chỉ kiểm cổng local có sẵn; không tạo cổng Bắc thứ hai. Probe dùng center exitZone, có test authority và save Z65.
+- Hai render asset giữ cleanup dev: bỏ orphan/test subassets và field renderer cũ; các volume component còn dùng giữ nguyên. Chưa nghiệm thu trực quan.
+- Evidence và giới hạn kiểm thử: `Phase17Evidence/` trong candidate. Checkpoint fixture không phải walkthrough giải đủ 17 mục tiêu.
+
+## Thiết kế dev gốc — chỉ để tham chiếu lịch sử
+
 # Vòng chơi MVP HUS Escape — thiết kế đề xuất
 
 Base `dev` = `b9eba8e` (đã merge PR #11), nhánh `feat/mvp-escape-loop`.
@@ -14,9 +31,9 @@ Các hành vi mới bên dưới đều là **đề xuất cho MVP**, được t
 
 `Bootstrap → MainMenu → Floor01 → Campus → TrainingOffice → Campus / Cổng chính → Chiến thắng`.
 
-**Đề xuất:** chặng Cổng chính nằm ngay trong Campus hiện có, không thêm scene thứ tư. Sau ba nhiệm vụ Office, trở lại Campus qua cửa sảnh, đi theo đường trung tâm lên phía Bắc và nhấn E tại cổng. Cổng primitive được serialize trong scene, không tạo ở runtime; có hai trụ, dầm và song kim loại, hai biển chỉ dẫn dùng font built-in.
+**Đề xuất:** chặng Cổng chính nằm ngay trong Campus hiện có, không thêm scene thứ tư. Sau ba nhiệm vụ Office, trở lại Campus qua cửa sảnh, đi theo đường đi bộ phía Tây Bắc và nhấn E tại cổng. Cổng primitive được serialize trong scene, không tạo ở runtime; có hai trụ, dầm và song kim loại, hai biển chỉ dẫn dùng font built-in.
 
-- Điểm tương tác khoảng **(0, 1.08, 59.3)**; bán kính **2.2 m**.
+- Điểm tương tác khoảng **(-12, 1.5, 65)**; vùng BoxCollider Phase16.
 - Điều kiện thắng: một hành trình có snapshot LAB hoàn tất, ba Campus facts và ba Office facts; đang ở Campus, đứng gần đúng MainGateExit của scene hiện tại, gameplay chưa bị UI/load khóa.
 - Đến sớm hiện hướng dẫn, không sửa nhiệm vụ. Cổng không tự thắng khi đi ngang hoặc Continue, cần nhấn E.
 - Không thêm reward/item hoặc quest fact vào save. Save V1 giữ nguyên, không migration; save Office/Campus hoàn tất vẫn có thể Continue rồi tự đi đến cổng.
@@ -53,12 +70,12 @@ Các mục sau **chưa được nghiệm thu thủ công** bằng kết quả ba
 
 - [ ] Mở `Assets/_Project/Scenes/Bootstrap/Bootstrap.unity`, Play, Start. Nhấn Start nhiều lần; xác nhận một Core, một JourneySession.
 - [ ] Hoàn tất 17 mục tiêu Floor01: lấy chìa khóa, mở A101, đọc manh mối/giải mã tủ, A102/sắp xếp sự kiện, LAB và xác nhận hoàn thành tầng. Tab/J/F5 pause, Esc đóng vẫn điều khiển được.
-- [ ] E tại lối ra T3 để đến Campus. Khảo sát sân (tự động), E ở sơ đồ và biển hướng. Thử đến cổng Bắc sớm: có hướng dẫn, chưa thắng.
+- [ ] E tại lối ra T3 để đến Campus. Khảo sát sân (tự động), E ở sơ đồ và biển hướng. Thử đến cổng Tây Bắc sớm: có hướng dẫn, chưa thắng.
 - [ ] Tiếp cận bảo vệ, chờ Alert và để bị bắt; không thể chạy/nhảy/xoay camera sau khi bị bắt. Chó vẫn báo động, không tự gây Game Over.
 - [ ] Thử lại: ở spawn T3 của Campus, nhiệm vụ/vật phẩm trước khi bị bắt còn nguyên, bảo vệ/chó khởi động lại. Thử Enter và chuột, không phát nhiều load.
 - [ ] Tránh bảo vệ bằng chạy/crouch/nấp sau tường, tới cửa Office phía Đông Bắc (khoảng X=16, Z=52), E vào sau ba khám phá Campus.
 - [ ] Office: E tại bảng thông báo bên trái; F tại tài liệu quầy; E tại máy tính bên phải. Thử máy tính trước khi đủ hai thông tin phải bị chặn. Esc đóng thông tin.
-- [ ] E cửa sảnh về Campus. Inventory, nhiệm vụ Office và vị trí quay lại đúng; đi về đường giữa X≈0, lên Bắc Z≈59.3. Kiểm tra hình ảnh/font biển và va chạm cổng.
+- [ ] E cửa sảnh về Campus. Inventory, nhiệm vụ Office và vị trí quay lại đúng; đi về đường giữa X≈-12, lên Tây Bắc Z≈65. Kiểm tra hình ảnh/font biển và va chạm cổng.
 - [ ] E tại cổng: màn **CHIẾN THẮNG**, cursor dùng được, player/camera đứng yên. Enter/Chơi lại tải Floor01 với quest/inventory mới, các file save cũ vẫn tồn tại.
 - [ ] Thắng hoặc bị bắt → Trở về menu/Esc → Start: không giữ nhầm mục tiêu Campus/Office; một Core và Session mới. Thử từ F5 khi chưa kết thúc nữa.
 - [ ] Kiểm tra Console, camera collision, animation, bố cục màn hình ở độ phân giải thấp và gamepad vật lý. Đây là phần cần chơi tay, không kết luận từ probe headless.

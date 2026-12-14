@@ -18,6 +18,7 @@ public class InventoryUI : MonoBehaviour, HUSEscape.Player.IGameplayPauseOwner
 
     [Header("References")]
     [SerializeField] private PlayerInventory inventory;
+    [SerializeField] private HUSEscape.UI.GameplayHUDView presentation;
 
     [Header("Item Display Data")]
     [SerializeField] private List<ItemVisual> itemVisuals = new();
@@ -25,6 +26,8 @@ public class InventoryUI : MonoBehaviour, HUSEscape.Player.IGameplayPauseOwner
     private bool isOpen;
     public bool IsOpen => isOpen;
     public bool IsPauseOpen => isOpen;
+    /// <summary>Gets the explicitly bound scene view for presentation-only interaction adapters.</summary>
+    public HUSEscape.UI.GameplayHUDView Presentation => presentation;
     private HUSEscape.Player.GameplayInputGate gate;
     private void BindGate()
     {
@@ -43,11 +46,14 @@ public class InventoryUI : MonoBehaviour, HUSEscape.Player.IGameplayPauseOwner
             isOpen = true;
         }
         else { isOpen = false; if (gate != null) gate.Release(this); }
+        if (presentation != null) { RefreshPresentation(); presentation.SetInventory(isOpen, inventory != null ? inventory.ItemIds.Count : 0); }
         return true;
     }
     private void Close() => SetOpen(false);
+    private void OnEnable() { if (presentation != null) presentation.InventoryCloseRequested += Close; }
     private void OnDisable()
     {
+        if (presentation != null) presentation.InventoryCloseRequested -= Close;
         Close(); if (gate != null) gate.Deactivated -= Close; gate = null;
     }
 
@@ -81,8 +87,28 @@ public class InventoryUI : MonoBehaviour, HUSEscape.Player.IGameplayPauseOwner
         return null;
     }
 
+    private void LateUpdate() { if (isOpen) RefreshPresentation(); }
+    private void RefreshPresentation()
+    {
+        if (presentation == null || inventory == null) return;
+        for (int i = 0; i < Columns * Rows; i++)
+        {
+            var data = new HUSEscape.UI.InventorySlotData();
+            if (i < inventory.ItemIds.Count)
+            {
+                data.Id = inventory.ItemIds[i]; var visual = FindVisual(data.Id);
+                data.Name = visual != null && !string.IsNullOrWhiteSpace(visual.displayName) ? visual.displayName : data.Id;
+                data.Description = visual != null ? visual.description : "";
+                data.IconColor = data.Id == "Key_A102" ? new Color32(151, 186, 202, 255) : data.Id == "Key_Lab" ? new Color32(158, 190, 161, 255) : new Color32(183, 155, 101, 255);
+            }
+            presentation.SetSlot(i, data);
+        }
+        presentation.SetInventory(isOpen, inventory.ItemIds.Count);
+    }
+
     private void OnGUI()
     {
+        if (presentation != null) return;
         if (!isOpen || inventory == null)
             return;
 

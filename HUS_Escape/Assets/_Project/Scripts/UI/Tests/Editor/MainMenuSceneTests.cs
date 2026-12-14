@@ -82,7 +82,13 @@ namespace HUSEscape.UI
                 GameBootstrap bootstrap = root.GetComponent<GameBootstrap>();
                 MainMenuFlow flow = root.GetComponent<MainMenuFlow>();
                 Assert.That(flow, Is.Not.Null);
-                Assert.That(root.GetComponents<MonoBehaviour>(), Has.Length.EqualTo(4));
+                MonoBehaviour[] components = root.GetComponents<MonoBehaviour>();
+                Assert.That(components, Has.None.Null);
+                MonoBehaviour frontend = components.Single(component =>
+                    component.GetType().FullName == "HUSEscape.World.FrontendFlow");
+                Assert.That(frontend.enabled, Is.True);
+                Assert.That(new SerializedObject(frontend).FindProperty("bootstrap").objectReferenceValue,
+                    Is.SameAs(bootstrap));
                 var serialized = new SerializedObject(flow);
                 Assert.That(serialized.FindProperty("bootstrap").objectReferenceValue, Is.SameAs(bootstrap));
                 Assert.That(serialized.FindProperty("playScenePath").stringValue, Is.EqualTo("Assets/_Project/Scenes/Floor01_Prototype.unity"));

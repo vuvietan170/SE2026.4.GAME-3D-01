@@ -36,13 +36,15 @@ public sealed class MvpLoopProbe : MonoBehaviour
         InputSystem.settings=settings;keyboard=InputSystem.AddDevice<Keyboard>();
         storage=Path.Combine(Directory.GetParent(Application.dataPath).FullName,"mvp-test-saves");Directory.CreateDirectory(storage);
         Application.logMessageReceived+=Log;
-        tests.Add(GateRequiresProgressAndProximity);tests.Add(GuardActuallyCatchesAndPausesOnce);
+        tests.Add(GateThreatPolicyIsAuthoritative);tests.Add(NorthwestSaveV1Bounds);tests.Add(GateRequiresProgressAndProximity);tests.Add(GuardActuallyCatchesAndPausesOnce);
         tests.Add(CaptureRequiresHumanSightAndRange);tests.Add(RetryPreservesProgressAndSaves);
         tests.Add(RetryRejectionKeepsCaught);tests.Add(RetryFailureKeepsCaught);
         tests.Add(MenuRejectionKeepsSession);tests.Add(MenuFailureKeepsCaught);tests.Add(MenuFailureKeepsOpenModal);
         tests.Add(MenuDestroysSessionAndRestartsFresh);tests.Add(NativeBootstrapToWinMenuAndFreshStart);
         tests.Add(VictoryNewGameDoesNotDeleteSave);tests.Add(WinRefusesFurtherGameplay);
         tests.Add(MenuFailureAfterSourceUnloadCanRecover);tests.Add(EnterRetriesWithoutLeakingInput);tests.Add(MenuInvalidDestinationKeepsControls);
+        var args=Environment.GetCommandLineArgs();int filter=Array.IndexOf(args,"-phase17Case");
+        if(filter>=0){var name=args[filter+1];tests.RemoveAll(t=>t.Method.Name!=name);if(tests.Count!=1)throw new Exception("Unknown focused Phase17 case: "+name);}
     }
     void Log(string message,string trace,LogType type)
     {
@@ -108,8 +110,10 @@ public sealed class MvpLoopProbe : MonoBehaviour
     }
     IEnumerator Catch()
     {
-        var guard=entry.guards.Single(g=>!g.IsDog);Place(new Vector3(0,1.08f,14));
-        guard.GetComponent<CharacterController>().enabled=false;guard.transform.SetPositionAndRotation(new Vector3(0,1.08f,12.3f),Quaternion.identity);
+        var guard=entry.guards.Single(g=>!g.IsDog);var exit=FindObjectsByType<MainGateExit>().Single().exitZone.bounds.center;
+        // Stay within the accepted Phase16 patrol home's chase limit; the old dev fixture at Z12 is >22m away.
+        Place(new Vector3(exit.x,1.08f,exit.z-4.3f));
+        guard.GetComponent<CharacterController>().enabled=false;guard.transform.SetPositionAndRotation(new Vector3(exit.x,1.08f,exit.z-6f),Quaternion.identity);
         guard.GetComponent<CharacterController>().enabled=true;guard.enabled=true;Physics.SyncTransforms();
         for(int i=0;i<150&&session.Outcome==JourneyOutcome.Playing;i++)yield return null;
         Check(session.Outcome==JourneyOutcome.Caught,"Natural guard Alert did not catch player");
@@ -117,7 +121,7 @@ public sealed class MvpLoopProbe : MonoBehaviour
     }
     IEnumerator GateRequiresProgressAndProximity()
     {
-        var gate=FindObjectsByType<MainGateExit>().Single();Place(gate.transform.position);yield return Frames(4);
+        var gate=FindObjectsByType<MainGateExit>().Single();Place(GatePosition(gate));yield return Frames(4);
         Check(!gate.TryUse()&&session.Outcome==JourneyOutcome.Playing,"Premature gate win");
         Check(entry.quests.OfficeIndex==0,"Gate changed Office facts");
         Place(entry.spawn.position);Check(!gate.TryUse(),"Distant gate accepted");
@@ -217,7 +221,7 @@ public sealed class MvpLoopProbe : MonoBehaviour
         }
         Check(session.TryReturnCampus(),session.LastMessage);yield return Loaded(JourneyArea.Campus);
         foreach(var g in entry.guards)g.enabled=false;
-        var gate=FindObjectsByType<MainGateExit>().Single();Place(gate.transform.position);yield return Frames(4);yield return Press(Key.E);
+        var gate=FindObjectsByType<MainGateExit>().Single();Place(GatePosition(gate));yield return Frames(4);yield return Press(Key.E);
         Check(session.Outcome==JourneyOutcome.Won&&Time.timeScale==0&&entry.Gate.IsBlocked&&Cursor.visible,"Gate interaction did not show victory");
     }
     IEnumerator NativeBootstrapToWinMenuAndFreshStart()
@@ -237,9 +241,15 @@ public sealed class MvpLoopProbe : MonoBehaviour
     }
     IEnumerator WinRefusesFurtherGameplay()
     {
-        yield return CompleteOfficeAndWin();var gate=FindObjectsByType<MainGateExit>().Single();
+        var saves=SeedSaves(); yield return CompleteOfficeAndWin();var gate=FindObjectsByType<MainGateExit>().Single();
         Check(!gate.TryUse()&&!session.TryEnterOffice()&&!session.TrySave(true)&&!session.TryContinue(JourneyArea.Campus)&&!session.TryRetry(),"Terminal outcome accepted gameplay mutation");
         Check(session.Outcome==JourneyOutcome.Won,"Win changed on repeated input");
+        entry.ui.CloseModal();yield return Frames(3);
+        Check(session.Outcome==JourneyOutcome.Won&&entry.Gate.IsBlocked&&Time.timeScale==0,"Closing the quest modal resumed Victory gameplay");
+        var pose=entry.player.transform.position; InputSystem.QueueStateEvent(keyboard,new KeyboardState(Key.W,Key.Space,Key.Tab,Key.J,Key.F5));
+        yield return Frames(10); InputSystem.QueueStateEvent(keyboard,new KeyboardState());
+        Check(session.Outcome==JourneyOutcome.Won&&entry.Gate.IsBlocked&&Time.timeScale==0&&entry.player.transform.position==pose,"Victory leaked gameplay/UI input");
+        SavesUnchanged(saves);
     }
     IEnumerator MenuFailureAfterSourceUnloadCanRecover()
     {
@@ -261,6 +271,47 @@ public sealed class MvpLoopProbe : MonoBehaviour
         TransactionBackendControl.Complete(backend,true);yield return Frames(6);
         Check(!session.IsLoading&&!session.RecoveryRequired&&session.Outcome==JourneyOutcome.Playing,"Invalid menu lost surviving session");
         Check(core.Manager.CurrentState==GameState.Playing&&!entry.Gate.IsBlocked&&Time.timeScale==1,"Invalid menu view left source in Ready/input blocked");
+    }
+    static Vector3 GatePosition(MainGateExit gate) => new Vector3(gate.exitZone.bounds.center.x,1.08f,gate.exitZone.bounds.center.z);
+    IEnumerator GateThreatPolicyIsAuthoritative()
+    {
+        foreach(var fact in new[]{"campus:courtyard","campus:map","campus:direction"})entry.quests.Signal(fact);
+        entry.quests.RestoreOffice(new[]{"office:notice","office:document","office:computer"},false);
+        var gate=FindObjectsByType<MainGateExit>().Single();var saves=SeedSaves();
+        Check(entry.quests.IsComplete&&entry.quests.OfficeIndex==3,"Complete gate fixture invalid");
+        Place(entry.spawn.position);yield return Frames(5);
+        Check(!session.TryEscape(gate)&&session.Outcome==JourneyOutcome.Playing,"Authoritative outside-zone victory");
+        Place(GatePosition(gate));yield return Frames(5);Check(gate.IsNear,"Northwest zone not accessible/grounded");
+        var guard=entry.guards.Single(g=>!g.IsDog);guard.enabled=true;
+        guard.GetComponent<CharacterController>().enabled=false;guard.transform.position=gate.controlZone.bounds.center;guard.GetComponent<CharacterController>().enabled=true;
+        typeof(PatrolGuard).GetMethod("SetState",BindingFlags.Instance|BindingFlags.NonPublic).Invoke(guard,new object[]{GuardState.Alert});
+        Physics.SyncTransforms();Check(gate.IsThreatened,"Local Control Zone policy not retained");
+        Check(!session.TryEscape(gate)&&session.Outcome==JourneyOutcome.Playing,"Session bypassed threatened-gate guard");
+        guard.enabled=false;yield return Frames(3);Check(!gate.IsThreatened,"Disabled guard still blocks exit");
+        yield return Press(Key.E);Check(session.Outcome==JourneyOutcome.Won&&entry.Gate.IsBlocked&&Time.timeScale==0,"Safe E did not enter dev Victory");SavesUnchanged(saves);
+    }
+    IEnumerator NorthwestSaveV1Bounds()
+    {
+        var gate=FindObjectsByType<MainGateExit>().Single();Place(GatePosition(gate));yield return Frames(12);
+        Check(entry.player.isGrounded&&gate.IsNear,"Save fixture not grounded in real exit geometry");
+        Check(session.TrySave(true),"Cannot save Northwest Z65 V1: "+session.LastMessage);
+        var json=File.ReadAllText(session.CampusSavePath);var data=JsonUtility.FromJson<JourneyCheckpoint>(json);
+        Check(data.version==1&&data.position.z>64&&data.position.z<68,"Wrong save schema or outside pose");
+        Place(entry.spawn.position);yield return Frames(6);Check(session.TryContinue(true),"Cannot Continue valid old V1 at Z65: "+session.LastMessage);
+        yield return Loaded(JourneyArea.Campus);Check(entry.player.transform.position.z>64,"Continue lost Northwest pose");
+        var legacy=Path.Combine(Directory.GetParent(Application.dataPath).FullName,"Phase17LegacyFixtures/campus-v1.json");
+        Check(File.Exists(legacy),"Missing archived Phase16 V1 fixture");
+        File.Copy(legacy,session.CampusSavePath,true);Place(entry.spawn.position);yield return Frames(6);
+        Check(session.TryContinue(true),"Archived Phase16 Campus V1 rejected: "+session.LastMessage);yield return Loaded(JourneyArea.Campus);
+        Check(entry.player.transform.position.z>65&&entry.quests.IsComplete&&entry.quests.CampusIndex==3&&entry.quests.OfficeIndex==3&&entry.inventory.ItemIds.Count==3,"Archived V1 lost position/progress/keys");
+        var pose=entry.player.transform.position;
+        foreach(var z in new[]{68.01f,-.01f})
+        {
+            data.position.z=z;File.WriteAllText(session.CampusSavePath,JsonUtility.ToJson(data));
+            Check(!session.TryContinue(true)&&!session.IsLoading,"Out-of-bound Campus accepted");
+            Check(entry.player.transform.position==pose&&session.Outcome==JourneyOutcome.Playing,"Invalid save mutated live state");
+        }
+        File.WriteAllText(session.CampusSavePath,json);
     }
     IEnumerator Press(Key key){InputSystem.QueueStateEvent(keyboard,new KeyboardState(key));yield return Frames(2);InputSystem.QueueStateEvent(keyboard,new KeyboardState());yield return Frames(2);}
     static IEnumerator Frames(int n){for(int i=0;i<n;i++)yield return null;}

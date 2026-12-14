@@ -145,8 +145,8 @@ namespace HUSEscape.UI
                 && ReferenceEquals(manager, currentManager) && ReferenceEquals(loader, currentLoader);
             bool busy = IsLoading || manager.CurrentState == GameState.Loading;
             bool canStart = ownerReady && manager.CurrentState == GameState.Ready && !busy;
-            string message = busy ? "Loading..." : LastError != null ? "Unable to start. Please try again."
-                : ownerReady ? string.Empty : "Menu unavailable.";
+            string message = busy ? "Đang tải Floor 01…" : LastError != null ? "Không thể bắt đầu. Vui lòng thử lại."
+                : ownerReady ? string.Empty : "Menu chưa sẵn sàng.";
             BoundView.SetState(canStart, message);
         }
 

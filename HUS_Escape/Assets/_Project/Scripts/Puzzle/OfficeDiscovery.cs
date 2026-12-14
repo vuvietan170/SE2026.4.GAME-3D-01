@@ -24,7 +24,10 @@ namespace HUSEscape.Quests
         }
         private void OnGUI()
         {
-            if (Available && Selected) GUI.Box(new Rect(Screen.width*.25f,Screen.height*.84f,Screen.width*.5f,60),(useF ? "F — " : "E — ")+title);
+            if (!Available || !Selected) return;
+            string prompt = (useF ? "F — " : "E — ") + title;
+            if (UIInteractionPrompt.Show(this, prompt, entry.ui.Presentation, entry.player.transform)) return;
+            GUI.Box(new Rect(Screen.width*.25f,Screen.height*.84f,Screen.width*.5f,60),prompt);
         }
     }
 }

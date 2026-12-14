@@ -16,18 +16,20 @@ public sealed class BuildingExit : MonoBehaviour
         ? interactionZone.enabled && interactionZone.gameObject.activeInHierarchy && interactionZone.bounds.Contains(entry.player.bounds.center)
         : Vector3.Distance(transform.position, entry.player.bounds.center) < distance);
     public bool CanShowPrompt => IsNear && entry.Session != null && !entry.Session.IsLoading && !entry.Gate.IsBlocked && !entry.player.GetComponent<InventoryUI>().IsOpen;
-    public string PromptText => Time.unscaledTime < feedbackUntil && feedbackWasComplete == entry.quests.IsComplete ? feedback : entry.quests.IsComplete
+    private bool Access => entry.Session != null && entry.Session.T3 && entry.Session.T3.ReadyToLeave;
+    public string PromptText => Time.unscaledTime < feedbackUntil && feedbackWasComplete == Access ? feedback : Access
         ? "E — RỜI TÒA NHÀ T3 / ĐẾN CAMPUS"
-        : "CỬA CHƯA MỞ — Hoàn thành đủ 17 mục tiêu tầng 1.";
+        : "CỬA CHƯA MỞ — Theo biển cầu thang và hoàn tất cả ba tầng.";
     private void Update()
     {
         if (!CanShowPrompt) return;
         if (entry.Gate.PlayerPressed("Interact") && !entry.Session.TryLeaveFloor())
-        { feedback = entry.Session.LastMessage; feedbackWasComplete = entry.quests.IsComplete; feedbackUntil = Time.unscaledTime + 8; }
+        { feedback = entry.Session.LastMessage; feedbackWasComplete = Access; feedbackUntil = Time.unscaledTime + 8; }
     }
     private void OnGUI()
     {
         if (!CanShowPrompt) return;
+        if (UIInteractionPrompt.Show(this, "LỐI RA T3 — TẦNG TRỆT\n" + PromptText, entry.ui.Presentation, entry.player.transform)) return;
         if (promptStyle == null) promptStyle = new GUIStyle(GUI.skin.label) { wordWrap = true, alignment = TextAnchor.MiddleCenter, normal = { textColor = Color.white } };
         promptStyle.fontSize = Mathf.Clamp(Mathf.RoundToInt(Screen.height / 36f), 18, 36);
         Rect rect = new Rect(Screen.width * .2f, Screen.height * .77f, Screen.width * .6f, Screen.height * .17f);

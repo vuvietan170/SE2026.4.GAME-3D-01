@@ -57,27 +57,72 @@ namespace HUSEscape.World
         private Proposal recovery;
         private string floorPath, campusPath, officePath;
         private string[] campusMemory = Array.Empty<string>(), officeMemory = Array.Empty<string>();
-        public string OfficeSavePath => Path.Combine(StorageRoot, "trainingoffice-v1.json");
+        public string OfficeSavePath => Path.Combine(StorageRoot, "trainingoffice-v10.json");
         public bool HasOfficeSave => File.Exists(OfficeSavePath);
         public bool IsTrainingOffice => current != null && current.isTrainingOffice;
         public JourneyArea Area => IsTrainingOffice ? JourneyArea.TrainingOffice : IsCampus ? JourneyArea.Campus : JourneyArea.Floor01;
-        public string CurrentSaveFile => IsTrainingOffice ? "trainingoffice-v1.json" : IsCampus ? "campus-v1.json" : "floor01-v1.json";
+        public string CurrentSaveFile => IsTrainingOffice ? "trainingoffice-v10.json" : IsCampus ? "campus-v10.json" : "floor01-v10.json";
         internal string StorageDirectoryOverride { get; set; }
-        private string StorageRoot => StorageDirectoryOverride ?? Application.persistentDataPath;
-        public string CampusSavePath => Path.Combine(StorageRoot, "campus-v1.json");
-        public string FloorSavePath => current != null && current.floorSave != null ? current.floorSave.SavePath : Path.Combine(StorageRoot, "floor01-v1.json");
+        internal static string DefaultStorage => Path.Combine(Application.persistentDataPath, "MidnightV37");
+        private string StorageRoot => StorageDirectoryOverride ?? DefaultStorage;
+        public string CampusSavePath => Path.Combine(StorageRoot, "campus-v10.json");
+        public string FloorSavePath => current != null && current.floorSave != null ? current.floorSave.SavePath : Path.Combine(StorageRoot, "floor01-v10.json");
         public bool HasCampusSave => File.Exists(CampusSavePath);
         public bool HasFloorSave => File.Exists(FloorSavePath);
         public bool IsCampus => current != null && current.isCampus;
         public bool IsLoading => travel != null || applying;
         public bool RecoveryRequired { get; private set; }
         public string RecoveryScenePath => recovery?.Path;
+        internal static string ContinuePath(string slot)
+        {
+            if (File.Exists(slot)) return slot;
+            for (int version = 9; version >= 2; version--)
+            {
+                string prior = slot.Replace("-v10.json", "-v" + version + ".json");
+                if (File.Exists(prior)) return prior;
+            }
+            if (string.Equals(Path.GetDirectoryName(slot), DefaultStorage, StringComparison.OrdinalIgnoreCase))
+            {
+                var v36 = Path.Combine(Application.persistentDataPath, "MidnightV36", Path.GetFileName(slot));
+                if (File.Exists(v36)) return v36;
+                var v35 = Path.Combine(Application.persistentDataPath, "MidnightV35", Path.GetFileName(slot));
+                if (File.Exists(v35)) return v35;
+                var v34 = Path.Combine(Application.persistentDataPath, "MidnightV34", Path.GetFileName(slot));
+                if (File.Exists(v34)) return v34;
+                var v33 = Path.Combine(Application.persistentDataPath, "MidnightV33", Path.GetFileName(slot));
+                if (File.Exists(v33)) return v33;
+                var v32 = Path.Combine(Application.persistentDataPath, "MidnightV32", Path.GetFileName(slot));
+                if (File.Exists(v32)) return v32;
+                var v31 = Path.Combine(Application.persistentDataPath, "MidnightV31", Path.GetFileName(slot));
+                if (File.Exists(v31)) return v31;
+                var old = Path.Combine(Application.persistentDataPath, Path.GetFileName(slot));
+                if (File.Exists(old)) return old;
+                for (int version = 9; version >= 2; version--)
+                {
+                    var prior = old.Replace("-v10.json", "-v" + version + ".json");
+                    if (File.Exists(prior)) return prior;
+                }
+            }
+            return slot;
+        }
+
         public bool HasCurrentSave => IsTrainingOffice ? HasOfficeSave : IsCampus ? HasCampusSave : HasFloorSave;
         public string LastMessage { get; private set; } = "Lưu thủ công; chuyển Scene không ghi file.";
         public SceneLoader Loader => loader;
+        internal GameBootstrap OwnerCore => bootstrap;
+        private ApplicationPanel outcomePresentation;
+        private bool startupRestore;
+        internal void BindPresentation(ApplicationPanel view) { outcomePresentation = view; }
         // Give callers data, never a mutable reference to committed state.
         public Floor01SaveData FloorSnapshot => Copy(floor);
         private static T Copy<T>(T data) where T : class => data == null ? null : JsonUtility.FromJson<T>(JsonUtility.ToJson(data));
+
+        private Floor01SaveData SnapshotOutsideT3()
+        {
+            var saved = Copy(floor);
+            if (saved?.t3 != null && current && current.Gadgets) saved.t3 = current.Gadgets.Capture();
+            return saved;
+        }
 
         internal void Initialize(GameBootstrap core)
         {
@@ -100,7 +145,7 @@ namespace HUSEscape.World
             if (current == null) return recovery;
             return new Proposal {
                 Path = current.gameObject.scene.path,
-                Floor = current.floorSave != null ? current.floorSave.CaptureForRestore() : Copy(floor),
+                Floor = current.floorSave != null ? current.floorSave.CaptureForRestore() : SnapshotOutsideT3(),
                 Campus = current.isCampus || current.isTrainingOffice ? current.quests.CaptureCampusFacts() : campusMemory.ToArray(),
                 Office = current.isTrainingOffice ? current.quests.CaptureOfficeFacts() : officeMemory.ToArray(),
                 Pose = new JourneyCheckpoint { position = current.player.transform.position, yaw = current.player.transform.eulerAngles.y }
@@ -155,7 +200,31 @@ namespace HUSEscape.World
                 floor = Copy(proposed.Floor); campusMemory = proposed.Campus.ToArray(); officeMemory = proposed.Office.ToArray();
                 UnbindGuards();
                 current = entry;
-                foreach (var guard in entry.guards) guard.PlayerCaught += Caught;
+                // A world-area entry can already own a portable T3Expansion when
+                // restoring into the same scene. Its gadgets do not drive T3 objectives.
+                T3 = null;
+                if (entry.isCampus || entry.isTrainingOffice)
+                {
+                    if (!entry.Gadgets) entry.Gadgets = entry.gameObject.AddComponent<T3Expansion>();
+                    entry.Gadgets.BindPortable(entry, proposed.Floor?.t3);
+                }
+                else
+                {
+                    T3 = entry.gameObject.scene.GetRootGameObjects().Select(root => root.GetComponent<T3Expansion>()).FirstOrDefault(v => v);
+                    if (T3)
+                    {
+                        entry.Gadgets = T3;
+                        T3.BindPlayer();
+                    }
+                }
+                entry.ui.BindExpansion(T3);
+                foreach (var guard in entry.guards)
+                {
+                    guard.Difficulty = proposed.Floor?.t3?.difficulty ?? HUSEscape.Player.EscapeDifficulty.Preferred;
+                    guard.Bind(entry.player.transform);
+                    guard.PlayerCaught += Caught;
+                    GuardCaptureSequence.Equip(guard);
+                }
                 Outcome = JourneyOutcome.Playing;
                 floorPath = entry.floorPath; campusPath = entry.campusPath; officePath = entry.officePath;
                 recovery = null; RecoveryRequired = false;
@@ -170,10 +239,12 @@ namespace HUSEscape.World
             }
             finally { applying = false; }
         }
+        public T3Expansion T3 { get; private set; }
         public bool TryLeaveFloor()
         {
             if (Outcome != JourneyOutcome.Playing || IsLoading || RecoveryRequired || current == null || current.isCampus || current.isTrainingOffice) return Reject("Không thể rời Floor 01 lúc này.");
             if (!current.quests.IsComplete) return Reject("Hoàn thành đủ 17 mục tiêu tầng 1 trước khi ra Campus.");
+            if (!T3 || !T3.ReadyToLeave) return Reject("Lấy thẻ an ninh ở sảnh và hoàn tất tầng 2, tầng 3 trước khi ra Campus.");
             try
             {
                 var snapshot = current.floorSave.CaptureForTravel();
@@ -186,12 +257,12 @@ namespace HUSEscape.World
         {
             if (Outcome != JourneyOutcome.Playing || IsLoading || RecoveryRequired || !IsCampus || floor == null) return Reject("Hãy đến Phòng Đào tạo từ một hành trình Campus hợp lệ.");
             if (current.quests.CampusIndex < 3) return Reject("Khảo sát sân trường, sơ đồ và biển hướng trước khi vào.");
-            return Begin(new Proposal { Path = officePath, Floor = Copy(floor), Campus = current.quests.CaptureCampusFacts(), Office = officeMemory.ToArray() });
+            return Begin(new Proposal { Path = officePath, Floor = SnapshotOutsideT3(), Campus = current.quests.CaptureCampusFacts(), Office = officeMemory.ToArray() });
         }
         public bool TryReturnCampus()
         {
             if (Outcome != JourneyOutcome.Playing || IsLoading || RecoveryRequired || !IsTrainingOffice || floor == null) return Reject("Chưa thể trở về Campus.");
-            return Begin(new Proposal { Path = campusPath, Floor = Copy(floor), Campus = current.quests.CaptureCampusFacts(), Office = current.quests.CaptureOfficeFacts(),
+            return Begin(new Proposal { Path = campusPath, Floor = SnapshotOutsideT3(), Campus = current.quests.CaptureCampusFacts(), Office = current.quests.CaptureOfficeFacts(),
                 Pose = new JourneyCheckpoint { position = new Vector3(16, 1.08f, 51), yaw = 180 } });
         }
         private bool Begin(Proposal proposed, bool allowBlocked = false)
@@ -317,10 +388,12 @@ namespace HUSEscape.World
             if (!IsCampus && !IsTrainingOffice) { bool result = current.floorSave.TrySave(overwrite); LastMessage = current.floorSave.LastMessage; return result; }
             try
             {
-                if (!current.player.isGrounded || !Safe(current.player.transform.position)) return Reject("Hãy đứng trên nền thoáng trước khi lưu.");
+                var budget = current.Gadgets ? current.Gadgets.budget : null;
+                if (!current.player.isGrounded || budget && (budget.Gliding || budget.Landing || budget.HandlingItem) ||
+                    !Safe(current.player.transform.position)) return Reject("Hãy hạ cánh và đứng trên nền thoáng trước khi lưu.");
                 string slot = IsTrainingOffice ? OfficeSavePath : CampusSavePath;
                 if (File.Exists(slot) && !overwrite) return Reject("Cần xác nhận ghi đè slot khu vực hiện tại.");
-                var data = new JourneyCheckpoint { scenePath = IsTrainingOffice ? officePath : campusPath, floor = floor, campusFacts = current.quests.CaptureCampusFacts(), officeFacts = IsTrainingOffice ? current.quests.CaptureOfficeFacts() : officeMemory, position = current.player.transform.position, yaw = current.player.transform.eulerAngles.y };
+                var data = new JourneyCheckpoint { version = 2, scenePath = IsTrainingOffice ? officePath : campusPath, floor = SnapshotOutsideT3(), campusFacts = current.quests.CaptureCampusFacts(), officeFacts = IsTrainingOffice ? current.quests.CaptureOfficeFacts() : officeMemory, position = current.player.transform.position, yaw = current.player.transform.eulerAngles.y };
                 Validate(data, IsTrainingOffice); Directory.CreateDirectory(StorageRoot);
                 string staging = slot + ".pending";
                 File.WriteAllText(staging, JsonUtility.ToJson(data, true), new System.Text.UTF8Encoding(false));
@@ -330,16 +403,23 @@ namespace HUSEscape.World
             catch (Exception e) { return Reject("Không thể lưu Campus: " + e.Message); }
         }
         private void Validate(JourneyCheckpoint data, bool office = false)
+            => ValidateCheckpoint(data, office, campusPath, officePath, current.quests.Definitions, current.inventory.Capacity);
+        internal static void ValidateCheckpoint(JourneyCheckpoint data, bool office, string campusPath, string officePath, System.Collections.Generic.IReadOnlyList<HUSEscape.Quests.QuestDefinition> definitions, int capacity)
         {
-            if (data == null || data.version != 1 || data.scenePath != (office ? officePath : campusPath) || data.floor == null || data.floor.lab == null || !data.floor.lab.complete || data.campusFacts == null ||
+            if (data == null || data.version != 1 && data.version != 2 || data.scenePath != (office ? officePath : campusPath) || data.floor == null || data.floor.lab == null || !data.floor.lab.complete || data.campusFacts == null ||
                 data.campusFacts.Distinct().Count() != data.campusFacts.Length || data.campusFacts.Any(f => f != "campus:courtyard" && f != "campus:map" && f != "campus:direction") ||
-                !Finite(data.position.x) || !Finite(data.position.y) || !Finite(data.position.z) || !Finite(data.yaw) || data.position.x < (office ? -8 : -28) || data.position.x > (office ? 8 : 28) || data.position.z < 0 || data.position.z > (office ? 24 : 62) || data.position.y < .5f || data.position.y > 5)
+                !Finite(data.position.x) || !Finite(data.position.y) || !Finite(data.position.z) || !Finite(data.yaw) || data.position.x < (office ? -8 : -28) || data.position.x > (office ? 8 : 28) || data.position.z < 0 || data.position.z > (office ? 24 : 68) || data.position.y < .5f || data.position.y > 5)
                 throw new InvalidDataException("Save Campus hỏng, sai phiên bản, Scene hoặc trạng thái.");
             if ((office && (data.campusFacts.Length != 3 || data.officeFacts == null)) || (data.officeFacts != null && ((data.officeFacts.Length > 0 && data.campusFacts.Length != 3) || data.officeFacts.Distinct().Count() != data.officeFacts.Length ||
                 data.officeFacts.Any(f => f != "office:notice" && f != "office:document" && f != "office:computer") ||
                 data.officeFacts.Contains("office:computer") && (!data.officeFacts.Contains("office:notice") || !data.officeFacts.Contains("office:document")))))
                 throw new InvalidDataException("Invalid Training Office checkpoint.");
-            ValidateFloor(data.floor);
+            Floor01SaveSystem.ValidateSnapshot(data.floor, definitions, new[] { "Key_A101", "Key_A102", "Key_Lab" }, capacity);
+            if (data.version == 2)
+            {
+                if (data.floor.version != 2 || data.floor.t3 == null) throw new InvalidDataException("Thiếu dữ liệu ba tầng.");
+                data.floor.t3.Validate(data.floor.lab.complete, true);
+            }
         }
         private void ValidateFloor(Floor01SaveData data) => Floor01SaveSystem.ValidateSnapshot(data, current.quests.Definitions, new[] { "Key_A101", "Key_A102", "Key_Lab" }, current.inventory.Capacity);
         private static bool Finite(float v) => !float.IsNaN(v) && !float.IsInfinity(v);
@@ -351,7 +431,7 @@ namespace HUSEscape.World
             bool campus = area == JourneyArea.Campus, office = area == JourneyArea.TrainingOffice;
             try
             {
-                string path = office ? OfficeSavePath : campus ? CampusSavePath : FloorSavePath;
+                string path = ContinuePath(office ? OfficeSavePath : campus ? CampusSavePath : FloorSavePath);
                 if (!File.Exists(path)) return Reject("Chưa có bản lưu cho khu vực đã chọn.");
                 if (new FileInfo(path).Length > 1024 * 1024) return Reject("File lưu quá lớn.");
                 string json = File.ReadAllText(path, new System.Text.UTF8Encoding(false, true));
@@ -359,19 +439,24 @@ namespace HUSEscape.World
                 if (campus || office)
                 {
                     var data = SaveJson.Read<JourneyCheckpoint>(json, campus); Validate(data, office);
+                    if (data.version != 2) return Reject("Save V1 chỉ mở bằng bản HUS Escape V1.");
                     proposed = new Proposal { Path = office ? officePath : campusPath, Floor = data.floor, Campus = data.campusFacts,
                         Office = data.officeFacts ?? Array.Empty<string>(), Pose = data };
                 }
                 else
                 {
                     var data = SaveJson.Read<Floor01SaveData>(json); ValidateFloor(data);
+                    if (data.version != 2) return Reject("Save V1 chỉ mở bằng bản HUS Escape V1.");
                     if (Area == JourneyArea.Floor01)
                     {
                         var before = LiveSnapshot();
                         applying = true;
                         try
                         {
-                            bool result = current.floorSave.TryRestoreCheckpoint(data); LastMessage = current.floorSave.LastMessage;
+                            bool result;
+                            if (startupRestore) { current.floorSave.RestoreForTravel(data); result = true; }
+                            else result = current.floorSave.TryRestoreCheckpoint(data);
+                            LastMessage = startupRestore && result ? "Đã Continue Floor01; bản lưu được giữ nguyên." : current.floorSave.LastMessage;
                             if (!result && current.floorSave.RecoveryRequired) { recovery = before; EnterRecovery(LastMessage, current); }
                             if (result) { floor = Copy(data); campusMemory = Array.Empty<string>(); officeMemory = Array.Empty<string>(); }
                             return result;
@@ -380,7 +465,7 @@ namespace HUSEscape.World
                     }
                     proposed = new Proposal { Path = floorPath, Floor = data };
                 }
-                if (Area != area) return Begin(proposed);
+                if (Area != area) return Begin(proposed, startupRestore);
                 // Same-scene Continue uses the same apply-before-commit rule. World pose
                 // is checked before inventory/facts, so a rejected position changes nothing.
                 ApplyAndCommit(current, proposed);
@@ -393,6 +478,26 @@ namespace HUSEscape.World
                 return Reject("Không thể Continue: " + error.Message + " Không ghi đè file lưu.");
             }
         }
+        /// <summary>Restores a menu-selected slot before newly created actors receive input.</summary>
+        internal bool TryContinueFromMenu(JourneyArea area)
+        {
+            if (current == null || Area != JourneyArea.Floor01 || IsLoading || RecoveryRequired) return Reject("Chưa thể khởi tạo Continue.");
+            current.Gate.HoldForTravel(); startupRestore = true;
+            try
+            {
+                bool result = TryContinue(area);
+                if (result && area == JourneyArea.Floor01) current.Gate.ReleaseAfterFrame();
+                return result;
+            }
+            finally { startupRestore = false; }
+        }
+        internal void OpenMidnightFromMenu()
+        {
+            if (!current || !current.floorSave || !T3 || !T3.prologue) return;
+            current.floorSave.RestoreFreshForTravel();
+            LastMessage = "Bắt đầu Ca trực cuối • 17:42.";
+        }
+
         public bool TryNewGame(bool confirmed)
         {
             if (!confirmed || IsLoading || RecoveryRequired || current == null || loader.IsLoading) return Reject("Cần xác nhận New Game khi không tải Scene.");
@@ -416,20 +521,43 @@ namespace HUSEscape.World
         public bool TryEscape(MainGateExit gate)
         {
             if (retiring || IsPauseOpen || IsLoading || RecoveryRequired || !IsCampus || current.Gate.IsBlocked ||
-                gate == null || !gate.isActiveAndEnabled || gate.entry != current || !gate.IsNear)
+                gate == null || !gate.isActiveAndEnabled || gate.entry != current ||
+                gate.gameObject.scene != current.gameObject.scene || !gate.IsNear)
                 return Reject("Hãy đến Cổng chính trong Campus khi có thể điều khiển.");
-            if (floor?.lab == null || !floor.lab.complete || current.quests.CampusIndex != 3 || current.quests.OfficeIndex != 3)
+            if (floor?.t3 == null || floor.t3.stage != 6 || floor.lab == null || !floor.lab.complete || !current.quests.IsComplete || current.quests.CampusIndex != 3 || current.quests.OfficeIndex != 3 ||
+                !current.quests.HasObserved("office:computer"))
                 return Reject("Hoàn thành tuyến Floor 01, khám phá Campus và ba nhiệm vụ Phòng Đào tạo trước khi ra cổng.");
+            if (gate.IsThreatened) return Reject("Đang bị phát hiện tại cổng — hãy khuất tầm nhìn và chờ mất dấu để thử lại.");
             if (!current.Gate.Acquire(this)) return Reject("Không thể kết thúc phiên lúc này.");
             Outcome = JourneyOutcome.Won; LastMessage = "Đã hoàn thành hành trình HUS Escape. Bản lưu trên đĩa được giữ nguyên.";
             return true;
+        }
+        public void ReportT3Failure(T3Expansion source, string message)
+        {
+            if (!T3 || source != T3 || retiring || IsPauseOpen || IsLoading || RecoveryRequired || current == null || current.Gate.IsBlocked)
+                return;
+            if (!current.Gate.Acquire(this)) return;
+            Outcome = JourneyOutcome.Caught;
+            if (current.Gadgets && current.Gadgets.Motion) current.Gadgets.Motion.ReactCaught();
+            LastMessage = message;
         }
         private void Caught(PatrolGuard guard)
         {
             if (retiring || IsPauseOpen || IsLoading || RecoveryRequired || current == null ||
                 !current.guards.Contains(guard) || guard.Target != current.player.transform || current.Gate.IsBlocked) return;
-            if (!current.Gate.Acquire(this)) return;
+            var area=current;
+            var sequence=area.gameObject.AddComponent<GuardCaptureSequence>();
+            if (sequence.Begin(area,guard,() => ResolveGuardCatch(area))) return;
+            Destroy(sequence);
+            ResolveGuardCatch(area);
+        }
+
+        private void ResolveGuardCatch(JourneySceneEntry area)
+        {
+            if (current!=area || !area.Gate.Acquire(this)) return;
+            if (current.Gadgets) current.Gadgets.ClearActiveEffects();
             Outcome = JourneyOutcome.Caught;
+            if (current.Gadgets && current.Gadgets.Motion) current.Gadgets.Motion.ReactCaught();
             LastMessage = "Bạn đã bị bảo vệ bắt. Thử lại tại điểm vào khu vực, giữ nhiệm vụ và vật phẩm hiện tại.";
         }
         /// <summary>Reloads the area through SceneLoader; resets AI, preserves live progress, uses its safe entry spawn.</summary>
@@ -442,7 +570,12 @@ namespace HUSEscape.World
                 var retry = LiveSnapshot();
                 retry.Pose = new JourneyCheckpoint { position = current.spawn.position, yaw = current.spawn.eulerAngles.y };
                 if (!IsCampus && !IsTrainingOffice && retry.Floor != null)
-                { retry.Floor.playerPosition = current.spawn.position; retry.Floor.playerYaw = current.spawn.eulerAngles.y; }
+                {
+                    var anchor = current.spawn;
+                    if (T3) retry.Floor.t3 = T3.RetryState(out anchor);
+                    retry.Floor.playerPosition = anchor.position;
+                    retry.Floor.playerYaw = anchor.eulerAngles.y;
+                }
                 return Begin(retry, true);
             }
             catch (Exception error) { return Reject("Không thể thử lại: " + error.Message); }
@@ -497,6 +630,7 @@ namespace HUSEscape.World
         }
         private void OnGUI()
         {
+            if (outcomePresentation != null) return;
             if (RecoveryRequired)
             {
                 GUI.Box(new Rect(20, 20, Screen.width - 40, 140), LastMessage);
@@ -520,6 +654,15 @@ namespace HUSEscape.World
             }
             else if (IsLoading) GUI.Box(new Rect(Screen.width / 2f - 200, Screen.height / 2f - 40, 400, 80), "Đang tải khu vực…");
         }
-        private void OnDestroy() { UnbindGuards(); if (current != null) current.Gate.Release(this); if (loader != null) { loader.SceneLoaded -= Loaded; loader.SceneLoadFailed -= Failed; } }
+        private void OnDestroy()
+        {
+            UnbindGuards();
+            if (current && current.player && current.Gate) current.Gate.Release(this);
+            if (loader)
+            {
+                loader.SceneLoaded -= Loaded;
+                loader.SceneLoadFailed -= Failed;
+            }
+        }
     }
 }

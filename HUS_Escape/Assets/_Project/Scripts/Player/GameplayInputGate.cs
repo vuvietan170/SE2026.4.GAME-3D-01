@@ -61,7 +61,13 @@ namespace HUSEscape.Player
             playerMap.Enable(); if (isActiveAndEnabled) menuMap?.Enable();
         }
         public InputAction PlayerAction(string name) { EnsureActions(); return playerMap?.FindAction(name, false); }
-        public bool PlayerPressed(string name) => !IsBlocked && (PlayerAction(name)?.WasPressedThisFrame() ?? false);
+        public bool PlayerPressed(string name)
+        {
+            if (IsBlocked) return false;
+            if ((name == "Interact" || name == "Pickup") && TryGetComponent<SprintBudget>(out var budget) &&
+                (budget.Gliding || budget.Landing || budget.Hidden || budget.HidingTransition || budget.HandlingItem)) return false;
+            return PlayerAction(name)?.WasPressedThisFrame() ?? false;
+        }
         public bool UiPressed(string name) => isActiveAndEnabled &&
             (consumedFrame != Time.frameCount || !consumedUi.Contains(name)) &&
             (menuMap?.FindAction(name, false)?.WasPressedThisFrame() ?? false);

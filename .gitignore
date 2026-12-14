@@ -102,3 +102,29 @@ crashlytics-build.properties
 /assignments/**/obj/
 __pycache__/
 *.pyc
+
+# Publisher-licensed locomotion and its local preview/controller assets.
+/HUS_Escape/Assets/LocalLicensedMotions/
+/HUS_Escape/Assets/LocalLicensedMotions.meta
+/HUS_Escape/Assets/RetroStyleGames/
+/HUS_Escape/Assets/RetroStyleGames.meta
+/HUS_Escape/Assets/_Project/Materials/V22/
+/HUS_Escape/Assets/_Project/Materials/V22.meta
+/HUS_Escape/Assets/_Project/Materials/V23/
+/HUS_Escape/Assets/_Project/Materials/V23.meta
+/HUS_Escape/Assets/_Project/Materials/V24/
+/HUS_Escape/Assets/_Project/Materials/V24.meta
+/HUS_Escape/Assets/Realistic Tree/
+/HUS_Escape/Assets/Realistic Tree.meta
+# V25 processed ComputerDesk and Electrical assets use CC BY 4.0; Duct uses CC0.
+/HUS_Escape/Assets/ThirdParty/WorldV27/Shepherd/
+/HUS_Escape/Assets/ThirdParty/WorldV27/Shepherd.meta
+/HUS_Escape/Assets/ThirdParty/WorldV27/Officer/
+/HUS_Escape/Assets/ThirdParty/WorldV27/Officer.meta
+
+# Local source archives and validation output
+/HUS_Escape/Assets/_Project/Scripts.zip
+/docs/Architecture.zip
+/docs/GDD.zip
+/docs/TechnicalDesign.zip
+/docs/Development/*Evidence/*.log

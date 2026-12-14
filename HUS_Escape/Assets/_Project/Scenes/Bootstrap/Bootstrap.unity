@@ -132,6 +132,7 @@ GameObject:
   - component: {fileID: 819219542}
   - component: {fileID: 819219541}
   - component: {fileID: 819219545}
+  - component: {fileID: 819219546}
   m_Layer: 0
   m_Name: BootstrapCore
   m_TagString: Untagged
@@ -207,6 +208,71 @@ MonoBehaviour:
   m_EditorClassIdentifier: HUSEscape.UI::HUSEscape.UI.MainMenuFlow
   bootstrap: {fileID: 819219542}
   playScenePath: Assets/_Project/Scenes/Floor01_Prototype.unity
+--- !u!114 &819219546
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 819219540}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be05072d0fe7eff48beadcc501ac880d, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::HUSEscape.World.FrontendFlow
+  bootstrap: {fileID: 819219542}
+  definitions:
+  - id: find-key-a101
+    title: "T\xECm v\xE0 nh\u1EB7t Key_A101 (F)."
+    completionEvent: item:Key_A101
+  - id: enter-a101
+    title: "D\xF9ng Key_A101 m\u1EDF c\u1EEDa A101 (E) v\xE0 v\xE0o ph\xF2ng."
+    completionEvent: room:A101
+  - id: read-clue-a101
+    title: "T\xECm t\u1EDD gi\u1EA5y tr\xEAn b\xE0n gi\xE1o vi\xEAn A101, nh\u1EA5n F \u0111\u1EC3 \u0111\u1ECDc."
+    completionEvent: clue:A101
+  - id: unlock-cabinet-a101
+    title: "Nh\u1EADp m\xE3 4 s\u1ED1 \u0111\u1EC3 m\u1EDF t\u1EE7 kh\xF3a trong A101 (E)."
+    completionEvent: cabinet:A101
+  - id: take-key-a102
+    title: "Nh\u1EB7t Key_A102 trong t\u1EE7 \u0111\xE3 m\u1EDF (F)."
+    completionEvent: item:Key_A102
+  - id: enter-a102
+    title: "D\xF9ng Key_A102 m\u1EDF c\u1EEDa A102 (E) v\xE0 v\xE0o ph\xF2ng."
+    completionEvent: room:A102
+  - id: read-a102-A
+    title: "\u0110\u1ECDc manh m\u1ED1i s\u1EF1 ki\u1EC7n A g\u1EA7n b\u1EA3ng vi\u1EBFt A102 (F)."
+    completionEvent: clue:A102:A
+  - id: read-a102-B
+    title: "T\xECm v\xE0 \u0111\u1ECDc manh m\u1ED1i s\u1EF1 ki\u1EC7n B trong A102 (F)."
+    completionEvent: clue:A102:B
+  - id: read-a102-C
+    title: "T\xECm v\xE0 \u0111\u1ECDc manh m\u1ED1i s\u1EF1 ki\u1EC7n C trong A102 (F)."
+    completionEvent: clue:A102:C
+  - id: solve-a102-sequence
+    title: "S\u1EAFp ba s\u1EF1 ki\u1EC7n theo th\u1EDDi gian t\u1EA1i b\u1EA3ng A102 (E)."
+    completionEvent: sequence:A102
+  - id: take-key-lab
+    title: "Nh\u1EB7t Key_Lab trong A102 (F)."
+    completionEvent: item:Key_Lab
+  - id: enter-lab
+    title: "D\xF9ng Key_Lab m\u1EDF c\u1EEDa LAB (E) v\xE0 v\xE0o ph\xF2ng."
+    completionEvent: room:LAB
+  - id: lab-inspect
+    title: "Ki\u1EC3m tra m\xE1y t\xEDnh trung t\xE2m trong LAB (E)."
+    completionEvent: lab:inspect
+  - id: lab-power
+    title: "T\xECm c\u1EA7u dao LAB v\xE0 kh\xF4i ph\u1EE5c ngu\u1ED3n (E)."
+    completionEvent: lab:power
+  - id: lab-connect
+    title: "Xem h\u01B0\u1EDBng d\u1EABn tr\xEAn m\xE1y t\xEDnh r\u1ED3i k\u1EBFt n\u1ED1i c\xE1c thi\u1EBFt b\u1ECB A \u2192 B \u2192 C (E)."
+    completionEvent: lab:connected
+  - id: lab-data
+    title: "Quay l\u1EA1i m\xE1y t\xEDnh trung t\xE2m \u0111\u1EC3 truy c\u1EADp d\u1EEF li\u1EC7u (E)."
+    completionEvent: lab:data
+  - id: floor01-complete
+    title: "\u0110\u1ECDc h\u01B0\u1EDBng d\u1EABn tho\xE1t LAB v\xE0 x\xE1c nh\u1EADn ho\xE0n th\xE0nh t\u1EA7ng 1."
+    completionEvent: lab:complete
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

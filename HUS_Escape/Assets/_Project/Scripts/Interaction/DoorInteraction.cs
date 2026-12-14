@@ -33,9 +33,12 @@ public class DoorInteraction : MonoBehaviour
     private PlayerInventory inventory;
     private bool isOpen;
     private bool isInteracting;
+    private static readonly bool TraceContact = System.Array.IndexOf(
+        System.Environment.GetCommandLineArgs(), "-hus-motion-trace") >= 0;
 
     private string currentMessage = "";
     private float messageEndTime;
+    public event System.Action<DoorInteraction> SwingStarted;
     public bool IsOpen => isOpen;
     public bool IsLocked => isLocked;
     public string RequiredKeyId => requiredKeyId;
@@ -45,6 +48,7 @@ public class DoorInteraction : MonoBehaviour
     public void RestoreState(bool locked, bool open)
     {
         StopAllCoroutines(); isLocked = locked; isOpen = open; isInteracting = false;
+        if (TryGetComponent<DoorHandleIK>(out var hand)) hand.CancelContact();
         currentMessage = ""; messageEndTime = 0;
         transform.localRotation = open ? openedRotation : closedRotation;
     }
@@ -172,17 +176,41 @@ public class DoorInteraction : MonoBehaviour
 
             if (useHandIK) { yield return handIK.WaitForContact(); }
             isOpen = true;
+            SwingStarted?.Invoke(this);
             if (useHandIK) { handIK.BeginFollowing(); }
+            if (TraceContact) Debug.Log($"[HUS door] Open {name} hand={useHandIK}");
         }
         else
         {
+            // Reuse the authored reach and existing handle solver from the open side.
+            // Closing away from the handle retains the original instant interaction.
+            var hand = GetComponent<DoorHandleIK>();
+            if (hand) yield return hand.AlignForClosing(player, playerAnimator);
+            bool useHand = hand && hand.IsPrepared;
+            if (useHand)
+            {
+                playerAnimator.SetTrigger("Open");
+                hand.BeginReach();
+                yield return hand.WaitForContact();
+            }
             isOpen = false;
+            SwingStarted?.Invoke(this);
+            if (useHand) hand.BeginFollowing();
+            if (TraceContact) Debug.Log(System.FormattableString.Invariant(
+                $"[HUS door] Close {name} hand={useHand} distance={(useHand ? hand.ContactError : -1f):F3}"));
         }
 
         yield return new WaitForSeconds(
             Mathf.Max(0f, actionCooldown));
 
         isInteracting = false;
+    }
+
+    private void OnDisable()
+    {
+        StopAllCoroutines();
+        isInteracting = false;
+        if (TryGetComponent<DoorHandleIK>(out var hand)) hand.CancelContact();
     }
 
     private void RotateDoor()
@@ -224,6 +252,7 @@ public class DoorInteraction : MonoBehaviour
         if (string.IsNullOrEmpty(message))
             return;
 
+        if (UIInteractionPrompt.Show(this, message.Replace("Nhan E de dong cua", "E — Đóng cửa").Replace("Nhan E de mo cua", "E — Mở cửa"), player.GetComponentInParent<InventoryUI>()?.Presentation, player)) return;
         GUI.Box(
             new Rect(
                 Screen.width / 2f - 160f,
