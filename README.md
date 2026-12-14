@@ -33,7 +33,7 @@ Tuyến chính đi qua **ba tầng T3 → Campus → Phòng Đào tạo → Camp
 
 ## Trạng thái V37
 
-Trước khi mở Unity, chạy `python tools/Validation/restore_v37_assets.py` từ repository root để kiểm tra các dependency cục bộ theo SHA-256. Nếu bạn có một workspace V37 đã thiết lập và có quyền sử dụng các asset, chạy `python tools/Validation/restore_v37_assets.py --source "D:/duong-dan/workspace-V37"`. Script chỉ sao chép mục có trong manifest, gồm cả `.meta`, và giữ nguyên tệp đích đang có. [Manifest V37](tools/Validation/v37-local-assets.json)
+Trước khi mở Unity, chạy `python tools/Validation/restore_v37_assets.py` từ repository root để kiểm tra các dependency cục bộ theo SHA-256. Nếu bạn có một workspace V37 đã thiết lập và có quyền sử dụng các asset, chạy `python tools/Validation/restore_v37_assets.py --source "D:/duong-dan/workspace-V37"`. Script chỉ sao chép mục có trong manifest, gồm cả `.meta`, và giữ nguyên tệp đích đang có. [Manifest V37](tools/Validation/v37-local-assets.json) ? [Quy tr?nh kh?i ph?c v? ??i chi?u g?i g?c](docs/Development/V37_ASSET_RESTORE.md)
 
 Các link tải phía trên giúp lấy gói gốc. Việc tái tạo một số dữ liệu đã qua retarget hoặc tạo trong Unity, gồm clip ngủ V34 và material V22–V24, vẫn cần bản cục bộ tương ứng hoặc quy trình tạo lại có kiểm chứng.
 
