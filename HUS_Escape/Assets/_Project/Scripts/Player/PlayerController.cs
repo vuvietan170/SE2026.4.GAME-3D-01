@@ -2,6 +2,7 @@
 using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using HUSEscape.Core;
 
 namespace HUSEscape.Player
 {
@@ -73,6 +74,14 @@ namespace HUSEscape.Player
         }
         protected float verticalVelocity;
         protected bool isCrouching;
+        [SerializeField, Min(.2f)] private float minFootstepSpeed = .2f;
+        [SerializeField, Min(.1f)] private float walkStrideLength = 1.6f;
+        [SerializeField, Min(.1f)] private float runStrideLength = 2.3f;
+        [SerializeField, Min(0f)] private float minFootstepInterval = .25f;
+        [SerializeField, Min(0f)] private float crouchFootstepNoiseRadius = .6f;
+        private float distanceAccumulated;
+        private float lastFootstepTime = float.NegativeInfinity;
+        private bool wasGrounded, groundedStateInitialized;
 
         protected virtual void Awake()
         {
@@ -171,17 +180,12 @@ namespace HUSEscape.Player
             }
 
             // SPACE: Jump
-            if (grounded &&
-                !isCrouching &&
-                jumpAction != null &&
-                jumpAction.WasPressedThisFrame())
+            bool jumpedThisFrame = grounded && !isCrouching && jumpAction != null && jumpAction.WasPressedThisFrame();
+            if (jumpedThisFrame)
             {
-                verticalVelocity =
-                    Mathf.Sqrt(jumpHeight * -2f * gravity);
-
-
-                if (animator != null)
-                    animator.SetTrigger(JumpHash);
+                verticalVelocity = Mathf.Sqrt(jumpHeight * -2f * gravity);
+                if (animator != null) animator.SetTrigger(JumpHash);
+                GameAudioEvents.Raise(AudioCueId.Jump, transform.position, gameObject);
             }
 
             verticalVelocity += gravity * dt;
@@ -195,8 +199,39 @@ namespace HUSEscape.Player
             Vector3 velocity = direction * actualSpeed;
             velocity.y = verticalVelocity;
 
+            Vector3 positionBeforeMove = transform.position;
             CollisionFlags collision =
                 characterController.Move(velocity * dt);
+            Vector3 actualPlanarDisplacement = transform.position - positionBeforeMove;
+            actualPlanarDisplacement.y = 0f;
+            float actualPlanarDistance = actualPlanarDisplacement.magnitude;
+            float actualPlanarSpeed = actualPlanarDistance / dt;
+
+            bool groundedAfterMove = characterController.isGrounded || (collision & CollisionFlags.Below) != 0;
+            if (!groundedStateInitialized)
+            {
+                wasGrounded = groundedAfterMove;
+                groundedStateInitialized = true;
+            }
+            else if (!wasGrounded && groundedAfterMove)
+            {
+                GameAudioEvents.Raise(AudioCueId.Land, transform.position, gameObject);
+            }
+            wasGrounded = groundedAfterMove;
+
+            if (grounded && groundedAfterMove && !jumpedThisFrame && actualPlanarSpeed > minFootstepSpeed)
+            {
+                distanceAccumulated += actualPlanarDistance;
+                float strideLength = sprinting ? runStrideLength : walkStrideLength;
+                if (distanceAccumulated >= strideLength && Time.time - lastFootstepTime >= minFootstepInterval)
+                {
+                    AudioCueId footstep = sprinting ? AudioCueId.Footstep_Run : AudioCueId.Footstep_Walk;
+                    GameAudioEvents.Raise(footstep, transform.position, gameObject,
+                        isCrouching ? crouchFootstepNoiseRadius : -1f);
+                    distanceAccumulated -= strideLength;
+                    lastFootstepTime = Time.time;
+                }
+            }
 
             if ((collision & CollisionFlags.Above) != 0 &&
                 verticalVelocity > 0f)
@@ -269,6 +304,10 @@ namespace HUSEscape.Player
             rotationSharpness = Mathf.Max(0f, rotationSharpness);
             jumpHeight = Mathf.Max(0f, jumpHeight);
             groundedStickForce = Mathf.Max(0f, groundedStickForce);
+            minFootstepSpeed = Mathf.Max(.2f, minFootstepSpeed);
+            walkStrideLength = Mathf.Max(.1f, walkStrideLength);
+            runStrideLength = Mathf.Max(.1f, runStrideLength);
+            minFootstepInterval = Mathf.Max(0f, minFootstepInterval);
             animationSmoothTime = Mathf.Max(0f, animationSmoothTime);
             gravity = Mathf.Min(-0.01f, gravity);
         }

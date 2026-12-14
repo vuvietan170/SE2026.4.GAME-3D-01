@@ -1,0 +1,184 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3bd682c9b7964b1a8a224dd2146e53e2, type: 3}
+  m_Name: AudioCatalog
+  m_EditorClassIdentifier: HUSEscape.Core::HUSEscape.Core.AudioCatalog
+  cues:
+  - cue: 0
+    clips:
+    - {fileID: 8300000, guid: 5e59fa533e6bd4e40b55dfaf5e00f16f, type: 3}
+    - {fileID: 8300000, guid: a664436fe7fc45139364b859a276f740, type: 3}
+    - {fileID: 8300000, guid: 402344823ac04f31814cb06afef41771, type: 3}
+    - {fileID: 8300000, guid: 41ba514c431c4ccfafbc5ba076fe4bdb, type: 3}
+    - {fileID: 8300000, guid: e26bdb0ae80f4412b11418d97d9597ca, type: 3}
+    - {fileID: 8300000, guid: 94eaf19ca039426991ec9017f1098fc5, type: 3}
+    - {fileID: 8300000, guid: 0564fe4eecfd4632bdbfd0a814a41253, type: 3}
+    - {fileID: 8300000, guid: 0a54001aab7d473da77d07354897055d, type: 3}
+    volume: 0.7
+    minPitch: 0.94
+    maxPitch: 1.06
+    noiseRadius: 3
+    channel: 0
+    spatialBlend: 1
+    loop: 0
+  - cue: 1
+    clips:
+    - {fileID: 8300000, guid: 5e59fa533e6bd4e40b55dfaf5e00f16f, type: 3}
+    - {fileID: 8300000, guid: a664436fe7fc45139364b859a276f740, type: 3}
+    - {fileID: 8300000, guid: 402344823ac04f31814cb06afef41771, type: 3}
+    - {fileID: 8300000, guid: 41ba514c431c4ccfafbc5ba076fe4bdb, type: 3}
+    - {fileID: 8300000, guid: e26bdb0ae80f4412b11418d97d9597ca, type: 3}
+    - {fileID: 8300000, guid: 94eaf19ca039426991ec9017f1098fc5, type: 3}
+    - {fileID: 8300000, guid: 0564fe4eecfd4632bdbfd0a814a41253, type: 3}
+    - {fileID: 8300000, guid: 0a54001aab7d473da77d07354897055d, type: 3}
+    volume: 1
+    minPitch: 0.94
+    maxPitch: 1.06
+    noiseRadius: 8
+    channel: 0
+    spatialBlend: 1
+    loop: 0
+  - cue: 2
+    clips:
+    - {fileID: 8300000, guid: fffaa9693c876004bb357b3d17f3b765, type: 3}
+    volume: 0.9
+    minPitch: 1
+    maxPitch: 1
+    noiseRadius: 5
+    channel: 0
+    spatialBlend: 1
+    loop: 0
+  - cue: 3
+    clips:
+    - {fileID: 8300000, guid: b483bca606a05644db624b512f75ad20, type: 3}
+    volume: 1
+    minPitch: 1
+    maxPitch: 1
+    noiseRadius: 6
+    channel: 0
+    spatialBlend: 1
+    loop: 0
+  - cue: 4
+    clips:
+    - {fileID: 8300000, guid: 036a465cf9fa41009d6f266953fafe16, type: 3}
+    volume: 1
+    minPitch: 1
+    maxPitch: 1
+    noiseRadius: 5
+    channel: 0
+    spatialBlend: 0
+    loop: 0
+  - cue: 15
+    clips:
+    - {fileID: 8300000, guid: 8acc4647627141d087899ba5b32ab623, type: 3}
+    volume: 1
+    minPitch: 1
+    maxPitch: 1
+    noiseRadius: 5
+    channel: 0
+    spatialBlend: 0
+    loop: 0
+  - cue: 5
+    clips: []
+    volume: 1
+    minPitch: 1
+    maxPitch: 1
+    noiseRadius: 1.5
+    channel: 0
+    spatialBlend: 0
+    loop: 0
+  - cue: 6
+    clips:
+    - {fileID: 8300000, guid: 0476cff533ca7fa48a074ba9a8372dd2, type: 3}
+    volume: 0.9
+    minPitch: 1
+    maxPitch: 1
+    noiseRadius: 2
+    channel: 0
+    spatialBlend: 0
+    loop: 0
+  - cue: 7
+    clips:
+    - {fileID: 8300000, guid: c49d77070dca4554bafce42d08f7ac86, type: 3}
+    volume: 0.9
+    minPitch: 1
+    maxPitch: 1
+    noiseRadius: 1
+    channel: 0
+    spatialBlend: 1
+    loop: 0
+  - cue: 8
+    clips:
+    - {fileID: 8300000, guid: 6734f372c852d3a428c435651375d996, type: 3}
+    volume: 0.85
+    minPitch: 1
+    maxPitch: 1
+    noiseRadius: 0
+    channel: 0
+    spatialBlend: 0
+    loop: 0
+  - cue: 9
+    clips:
+    - {fileID: 8300000, guid: e70f33898e606e34594b9241d06356b0, type: 3}
+    volume: 1.0
+    minPitch: 1
+    maxPitch: 1
+    noiseRadius: 14
+    channel: 0
+    spatialBlend: 1
+    loop: 0
+  - cue: 10
+    clips:
+    - {fileID: 8300000, guid: a7be7f01f04684a4298b6db144616015, type: 3}
+    volume: 0.785
+    minPitch: 1
+    maxPitch: 1
+    noiseRadius: 0
+    channel: 0
+    spatialBlend: 1
+    loop: 0
+  - cue: 11
+    clips: []
+    volume: 0
+    minPitch: 1
+    maxPitch: 1
+    noiseRadius: 0
+    channel: 1
+    spatialBlend: 0
+    loop: 1
+  - cue: 12
+    clips: []
+    volume: 0
+    minPitch: 1
+    maxPitch: 1
+    noiseRadius: 0
+    channel: 1
+    spatialBlend: 0
+    loop: 1
+  - cue: 13
+    clips: []
+    volume: 0
+    minPitch: 1
+    maxPitch: 1
+    noiseRadius: 0
+    channel: 2
+    spatialBlend: 0
+    loop: 1
+  - cue: 14
+    clips: []
+    volume: 0
+    minPitch: 1
+    maxPitch: 1
+    noiseRadius: 0
+    channel: 2
+    spatialBlend: 0
+    loop: 1
