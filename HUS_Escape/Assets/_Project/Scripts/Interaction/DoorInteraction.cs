@@ -95,6 +95,7 @@ public class DoorInteraction : MonoBehaviour
 
             if (!inventory.HasItem(requiredKeyId))
             {
+                GameAudioEvents.Raise(AudioCueId.Door_Locked, transform.position, gameObject);
                 ShowMessage("Cua da khoa! Can tim chia khoa.");
                 return;
             }

@@ -88,8 +88,9 @@ MonoBehaviour:
     spatialBlend: 0
     loop: 0
   - cue: 5
-    clips: []
-    volume: 1
+    clips:
+    - {fileID: 8300000, guid: 2b8ddcd633c14de41b295c2ab7c6c629, type: 3}
+    volume: 0.9
     minPitch: 1
     maxPitch: 1
     noiseRadius: 1.5
