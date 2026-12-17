@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using HUSEscape.Core;
 
 namespace HUSEscape.Quests
 {
@@ -76,7 +77,9 @@ namespace HUSEscape.Quests
                 if (eventYears[selection[i - 1]] >= eventYears[selection[i]])
                 { Feedback = "Thứ tự chưa đúng. Hãy sắp từ năm sớm nhất đến năm muộn nhất."; return false; }
             IsSolved = true; IsOpening = true; Feedback = "Đúng thứ tự! Đang mở ngăn chứa Key_Lab.";
-            quests.Signal(solvedEvent); StartCoroutine(Open()); return true;
+            quests.Signal(solvedEvent);
+            GameAudioEvents.Raise(AudioCueId.Puzzle_Solved, transform.position, gameObject);
+            StartCoroutine(Open()); return true;
         }
         private IEnumerator Open()
         {

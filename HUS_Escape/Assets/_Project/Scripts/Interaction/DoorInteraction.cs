@@ -2,6 +2,7 @@
 using System.Collections;
 using UnityEngine;
 using HUSEscape.Inventory;
+using HUSEscape.Core;
 
 public class DoorInteraction : MonoBehaviour
 {
@@ -33,6 +34,7 @@ public class DoorInteraction : MonoBehaviour
     private PlayerInventory inventory;
     private bool isOpen;
     private bool isInteracting;
+    private bool closeSoundPending;
 
     private string currentMessage = "";
     private float messageEndTime;
@@ -44,7 +46,7 @@ public class DoorInteraction : MonoBehaviour
     /// <summary>Applies validated persistence state without animation, key consumption or gameplay events.</summary>
     public void RestoreState(bool locked, bool open)
     {
-        StopAllCoroutines(); isLocked = locked; isOpen = open; isInteracting = false;
+        StopAllCoroutines(); isLocked = locked; isOpen = open; isInteracting = false; closeSoundPending = false;
         currentMessage = ""; messageEndTime = 0;
         transform.localRotation = open ? openedRotation : closedRotation;
     }
@@ -93,6 +95,7 @@ public class DoorInteraction : MonoBehaviour
 
             if (!inventory.HasItem(requiredKeyId))
             {
+                GameAudioEvents.Raise(AudioCueId.Door_Locked, transform.position, gameObject);
                 ShowMessage("Cua da khoa! Can tim chia khoa.");
                 return;
             }
@@ -122,6 +125,8 @@ public class DoorInteraction : MonoBehaviour
 
         if (!isOpen)
         {
+            // Play as soon as a valid open interaction begins; hand IK/contact can wait or time out.
+            GameAudioEvents.Raise(AudioCueId.Door_Open, transform.position, gameObject);
             var handIK = GetComponent<DoorHandleIK>();
             if (handIK != null) { yield return handIK.AlignForOpening(player, playerAnimator); }
             bool useHandIK = handIK != null && handIK.IsPrepared;
@@ -177,6 +182,7 @@ public class DoorInteraction : MonoBehaviour
         else
         {
             isOpen = false;
+            closeSoundPending = true;
         }
 
         yield return new WaitForSeconds(
@@ -195,6 +201,12 @@ public class DoorInteraction : MonoBehaviour
             target,
             rotationSpeed * Time.deltaTime
         );
+
+        if (closeSoundPending && Quaternion.Angle(transform.localRotation, closedRotation) <= .01f)
+        {
+            closeSoundPending = false;
+            GameAudioEvents.Raise(AudioCueId.Door_Close, transform.position, gameObject);
+        }
     }
 
     private void ShowMessage(string message)

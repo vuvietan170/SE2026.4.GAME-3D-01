@@ -2,6 +2,7 @@
 using System.Collections;
 using UnityEngine;
 using HUSEscape.Inventory;
+using HUSEscape.Core;
 
 public class PickupItem : MonoBehaviour
 {
@@ -81,6 +82,7 @@ public class PickupItem : MonoBehaviour
         if (inventory.AddItem(itemId))
         {
             collected = true;
+            GameAudioEvents.Raise(AudioCueId.Item_Pickup, transform.position, gameObject);
             Debug.Log("Đã thêm vào kho: " + itemName);
             gameObject.SetActive(false);
         }

@@ -495,13 +495,20 @@ namespace HUSEscape.World
             }
             finally { cc.enabled = enabled; }
         }
+        private bool ClickButton(Rect rect, string label)
+        {
+            bool pressed = GUI.Button(rect, label);
+            if (pressed) GameAudioEvents.Raise(AudioCueId.UI_Click, Vector3.zero, gameObject, 0f);
+            return pressed;
+        }
+
         private void OnGUI()
         {
             if (RecoveryRequired)
             {
                 GUI.Box(new Rect(20, 20, Screen.width - 40, 140), LastMessage);
                 GUI.enabled = !IsLoading;
-                if (GUI.Button(new Rect(40, 105, 320, 40), "Tải lại checkpoint phiên trước")) TryRecover();
+                if (ClickButton(new Rect(40, 105, 320, 40), "Tải lại checkpoint phiên trước")) TryRecover();
                 GUI.enabled = true;
             }
             else if (IsPauseOpen && !IsLoading)
@@ -513,9 +520,9 @@ namespace HUSEscape.World
                 GUI.Box(new Rect(x, y, width, 300), Outcome == JourneyOutcome.Won ? "CHIẾN THẮNG — HUS ESCAPE" : "BẠN ĐÃ BỊ BẮT");
                 var text = new GUIStyle(GUI.skin.label) { wordWrap = true, alignment = TextAnchor.MiddleCenter, fontSize = 18 };
                 GUI.Label(new Rect(x + 20, y + 45, width - 40, 100), LastMessage, text);
-                if (GUI.Button(new Rect(x + 24, y + 160, width - 48, 45), Outcome == JourneyOutcome.Caught ? "Thử lại khu vực / Enter" : "Chơi lại từ đầu / Enter"))
+                if (ClickButton(new Rect(x + 24, y + 160, width - 48, 45), Outcome == JourneyOutcome.Caught ? "Thử lại khu vực / Enter" : "Chơi lại từ đầu / Enter"))
                 { if (Outcome == JourneyOutcome.Caught) TryRetry(); else TryNewGame(true); }
-                if (GUI.Button(new Rect(x + 24, y + 220, width - 48, 45), "Trở về menu / Esc")) TryReturnToMenu();
+                if (ClickButton(new Rect(x + 24, y + 220, width - 48, 45), "Trở về menu / Esc")) TryReturnToMenu();
                 GUI.depth = depth;
             }
             else if (IsLoading) GUI.Box(new Rect(Screen.width / 2f - 200, Screen.height / 2f - 40, 400, 80), "Đang tải khu vực…");

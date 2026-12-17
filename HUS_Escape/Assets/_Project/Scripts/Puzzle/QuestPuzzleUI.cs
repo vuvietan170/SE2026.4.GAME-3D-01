@@ -3,6 +3,7 @@ using HUSEscape.Persistence;
 using HUSEscape.World;
 using System.Collections.Generic;
 using UnityEngine;
+using HUSEscape.Core;
 namespace HUSEscape.Quests
 {
     public enum QuestModal { None, Journal, Clue, Code, Sequence, Lab, Progress, Information }
@@ -224,7 +225,18 @@ namespace HUSEscape.Quests
             GUI.DrawTexture(rect, Texture2D.whiteTexture); GUI.color = new Color(.18f, .65f, .82f, 1);
             GUI.DrawTexture(new Rect(rect.x, rect.y, rect.width, 3), Texture2D.whiteTexture); GUI.color = old;
         }
-        private bool Button(string text) => GUILayout.Button(text, buttonStyle, GUILayout.MinHeight(46));
+        private bool Button(string text)
+        {
+            if (!GUILayout.Button(text, buttonStyle, GUILayout.MinHeight(46))) return false;
+            GameAudioEvents.Raise(AudioCueId.UI_Click, Vector3.zero, gameObject, 0f);
+            return true;
+        }
+        private bool ClickButton(Rect rect, string text, GUIStyle style = null)
+        {
+            bool pressed = style == null ? GUI.Button(rect, text) : GUI.Button(rect, text, style);
+            if (pressed) GameAudioEvents.Raise(AudioCueId.UI_Click, Vector3.zero, gameObject, 0f);
+            return pressed;
+        }
         private void OnGUI()
         {
             if (quests == null || quests.Inventory == null) return;
@@ -238,7 +250,7 @@ namespace HUSEscape.Quests
                 GUI.Label(new Rect(32, 27, 468, 30), "NHIỆM VỤ — J: nhật ký", titleStyle);
                 GUI.Label(new Rect(32, 65, 468, 92), quests.CurrentObjective, smallStyle);
                 bool canOpen = inputGate != null && !inputGate.IsBlocked && (inventoryUI == null || !inventoryUI.IsOpen);
-                if (canOpen && (saveSystem != null || journey != null) && GUI.Button(new Rect(986, 18, 278, 48), "Tiến trình / F5", buttonStyle)) { confirmation = 0; Open(QuestModal.Progress); }
+                if (canOpen && (saveSystem != null || journey != null) && ClickButton(new Rect(986, 18, 278, 48), "Tiến trình / F5", buttonStyle)) { confirmation = 0; Open(QuestModal.Progress); }
                 if (canOpen)
                 {
                     string prompt = NearestNote() != null ? "F — Đọc manh mối" : NearestCabinet() != null ? "E — Nhập mã tủ A101" : NearestSequence() != null ? "E — Sắp xếp sự kiện A102" : "";
@@ -299,10 +311,10 @@ namespace HUSEscape.Quests
             bool action = Mode == QuestModal.Code || Mode == QuestModal.Sequence || CanConfirmLab();
             if (action)
             {
-                if (GUI.Button(new Rect(284, 605, 430, 44), CanConfirmLab() ? "Hoàn thành tầng 1 / Enter" : "Xác nhận / Enter", buttonStyle))
+                if (ClickButton(new Rect(284, 605, 430, 44), CanConfirmLab() ? "Hoàn thành tầng 1 / Enter" : "Xác nhận / Enter", buttonStyle))
                 { if (Mode == QuestModal.Code) SubmitCode(); else if (Mode == QuestModal.Sequence) SubmitSequence(); else ConfirmLabCompletion(); }
             }
-            if (GUI.Button(new Rect(action ? 732 : 756, 605, action ? 264 : 240, 44), "Đóng / Esc", buttonStyle)) CloseModal();
+            if (ClickButton(new Rect(action ? 732 : 756, 605, action ? 264 : 240, 44), "Đóng / Esc", buttonStyle)) CloseModal();
         }
         private void DrawProgress()
         {

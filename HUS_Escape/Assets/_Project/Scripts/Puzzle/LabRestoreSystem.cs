@@ -1,4 +1,5 @@
 using UnityEngine;
+using HUSEscape.Core;
 
 namespace HUSEscape.Quests
 {
@@ -78,7 +79,9 @@ namespace HUSEscape.Quests
         public bool ConfirmCompletion()
         {
             if (!isActiveAndEnabled || !DataAccessed || !IsReady || FloorCompleted) return false;
-            FloorCompleted = true; quests.Signal("lab:complete"); return true;
+            FloorCompleted = true; quests.Signal("lab:complete");
+            GameAudioEvents.Raise(AudioCueId.Puzzle_Solved, transform.position, gameObject);
+            return true;
         }
 
         private void RefreshIndicators()

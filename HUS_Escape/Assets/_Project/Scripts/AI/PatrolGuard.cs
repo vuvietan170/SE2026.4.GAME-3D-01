@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using HUSEscape.Core;
 
 namespace HUSEscape.AI
 {
@@ -79,6 +80,7 @@ namespace HUSEscape.AI
                     if (isDog && HasLineOfSight && Time.time >= nextBark)
                     {
                         nextBark = Time.time + 3;
+                        GameAudioEvents.Raise(AudioCueId.Dog_Bark, transform.position, gameObject);
                         if (alarmRecipient != null && alarmRecipient.isActiveAndEnabled && FlatDistance(transform.position, alarmRecipient.transform.position) <= alarmRange)
                             alarmRecipient.ReceiveAlarm(lastKnownPosition);
                     }
@@ -187,7 +189,11 @@ namespace HUSEscape.AI
         {
             if (State == value) return;
             State = value; stateSince = Time.time;
-            if (value == GuardState.Alert) chaseSince = Time.time;
+            if (value == GuardState.Alert)
+            {
+                chaseSince = Time.time;
+                if (!isDog) GameAudioEvents.Raise(AudioCueId.Guard_Alert, transform.position, gameObject);
+            }
             if (value == GuardState.Return && waypoints != null && waypoints.Length > 0)
             {
                 float nearest = float.MaxValue;

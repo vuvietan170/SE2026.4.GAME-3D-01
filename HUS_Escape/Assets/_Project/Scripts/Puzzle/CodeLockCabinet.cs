@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+using HUSEscape.Core;
 namespace HUSEscape.Quests
 {
     /// <summary>Four-digit lock; releases the existing pickup only after its own cabinet leaf opens.</summary>
@@ -39,7 +40,9 @@ namespace HUSEscape.Quests
             if (!isActiveAndEnabled || IsUnlocked || code == null || code.Length != 4) return false;
             foreach (char digit in code) if (digit < '0' || digit > '9') return false;
             if (code != correctCode) return false;
-            IsUnlocked = true; IsOpening = true; quests.Signal(eventId); StartCoroutine(Open()); return true;
+            IsUnlocked = true; IsOpening = true; quests.Signal(eventId);
+            GameAudioEvents.Raise(AudioCueId.Puzzle_Solved, transform.position, gameObject);
+            StartCoroutine(Open()); return true;
         }
         private IEnumerator Open()
         {
