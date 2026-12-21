@@ -11,43 +11,45 @@ ROOT = Path(__file__).resolve().parents[2]
 ASSETS = ROOT / 'HUS_Escape/Assets'
 
 
-def audit():
+def audit(root=None):
+    root = Path(root) if root is not None else ROOT
+    assets = root / 'HUS_Escape/Assets'
     errors = []
     guid_paths = collections.defaultdict(list)
-    files = [p for p in ASSETS.rglob('*') if p.is_file() and not any(x.startswith('.') for x in p.relative_to(ASSETS).parts)]
+    files = [p for p in assets.rglob('*') if p.is_file() and not any(x.startswith('.') for x in p.relative_to(assets).parts)]
     for path in files:
         if path.suffix == '.meta':
             if not Path(str(path)[:-5]).exists():
-                errors.append(f'Orphan meta: {path.relative_to(ROOT)}')
-            match = re.search(r'^guid: ([0-9a-f]{32})$', path.read_text(), re.M)
+                errors.append(f'Orphan meta: {path.relative_to(root).as_posix()}')
+            match = re.search(r'^guid: ([0-9a-f]{32})$', path.read_text(encoding='utf-8'), re.M)
             if not match:
-                errors.append(f'Invalid GUID: {path.relative_to(ROOT)}')
+                errors.append(f'Invalid GUID: {path.relative_to(root).as_posix()}')
             else:
-                guid_paths[match[1]].append(str(path.relative_to(ROOT)))
+                guid_paths[match[1]].append(path.relative_to(root).as_posix())
         elif not Path(str(path) + '.meta').is_file():
-            errors.append(f'Missing meta: {path.relative_to(ROOT)}')
-    for path in ASSETS.rglob('*'):
-        if path.is_dir() and not any(x.startswith('.') for x in path.relative_to(ASSETS).parts) and not Path(str(path) + '.meta').is_file():
-            errors.append(f'Missing folder meta: {path.relative_to(ROOT)}')
+            errors.append(f'Missing meta: {path.relative_to(root).as_posix()}')
+    for path in assets.rglob('*'):
+        if path.is_dir() and not any(x.startswith('.') for x in path.relative_to(assets).parts) and not Path(str(path) + '.meta').is_file():
+            errors.append(f'Missing folder meta: {path.relative_to(root).as_posix()}')
     for guid, paths in guid_paths.items():
         if len(paths) > 1:
             errors.append(f'Duplicate GUID {guid}: {paths}')
     refs = set()
     for path in files:
         if path.suffix in {'.unity', '.prefab', '.asset', '.mat', '.controller', '.meta'}:
-            content = path.read_text(errors='replace')
+            content = path.read_text(encoding='utf-8', errors='replace')
             refs.update(re.findall(r'guid: ([0-9a-f]{32})', content))
             if re.search(r'm_Script: \{fileID: 0\}', content):
-                errors.append(f'Null MonoBehaviour script: {path.relative_to(ROOT)}')
+                errors.append(f'Null MonoBehaviour script: {path.relative_to(root).as_posix()}')
     external = sorted(g for g in refs - guid_paths.keys() if not g.startswith('0000000000000000'))
-    tracked = subprocess.check_output(['git', 'ls-files', '-z'], cwd=ROOT).decode().split('\0')
-    sizes = [{'path': p, 'bytes': (ROOT / p).stat().st_size} for p in tracked if p and (ROOT / p).is_file()]
+    tracked = subprocess.check_output(['git', 'ls-files', '-z'], cwd=root).decode().split('\0')
+    sizes = [{'path': p, 'bytes': (root / p).stat().st_size} for p in tracked if p and (root / p).is_file()]
     sizes.sort(key=lambda v: v['bytes'], reverse=True)
     importable = [p for p in files if p.suffix != '.meta']
     for path in importable:
         with path.open('rb') as f:
             if f.read(100).startswith(b'version https://git-lfs.github.com/spec/v1'):
-                errors.append(f'LFS pointer not materialized: {path.relative_to(ROOT)}')
+                errors.append(f'LFS pointer not materialized: {path.relative_to(root).as_posix()}')
     must_ignore = ['HUS_Escape/Library/check', 'HUS_Escape/Temp/check', 'HUS_Escape/Logs/check',
                    'HUS_Escape/UserSettings/check', 'HUS_Escape/Builds/check', 'HUS_Escape/local.slnx',
                    'HUS_Escape/.vscode/settings.json', 'tools/VT105/bin/check', 'tools/VT105/obj/check', 'artifacts/check']
@@ -56,14 +58,14 @@ def audit():
                  'HUS_Escape/Packages/manifest.json', 'HUS_Escape/ProjectSettings/ProjectVersion.txt',
                  'tools/VT105/Harness.csproj', 'assignments/VT105/SaveSystem/SaveSlotService.cs']
     for path in must_ignore + must_keep:
-        result = subprocess.run(['git', 'check-ignore', '--no-index', '-q', path], cwd=ROOT)
+        result = subprocess.run(['git', 'check-ignore', '--no-index', '-q', path], cwd=root)
         if (result.returncode == 0) != (path in must_ignore):
             errors.append('Incorrect ignore behavior: ' + path)
     if any(p.startswith('HUS_Escape/Library/') or p.startswith('HUS_Escape/Temp/') for p in tracked):
         errors.append('Unity cache tracked in Git')
-    if (ROOT / 'Assets/Scripts/SaveSystem').exists():
+    if (root / 'Assets/Scripts/SaveSystem').exists():
         errors.append('Legacy root SaveSystem still present')
-    scene_text = (ROOT / 'HUS_Escape/ProjectSettings/EditorBuildSettings.asset').read_text()
+    scene_text = (root / 'HUS_Escape/ProjectSettings/EditorBuildSettings.asset').read_text(encoding='utf-8')
     scenes = re.findall(r'- enabled: (\d)\s+path: (.+)\s+guid: ([0-9a-f]{32})', scene_text)
     for enabled, path, guid in scenes:
         if enabled != '1' or guid_paths.get(guid) != ['HUS_Escape/' + path + '.meta']:
