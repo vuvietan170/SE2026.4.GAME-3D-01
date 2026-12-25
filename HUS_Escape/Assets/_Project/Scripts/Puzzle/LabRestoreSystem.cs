@@ -1,5 +1,4 @@
 using UnityEngine;
-using HUSEscape.Core;
 
 namespace HUSEscape.Quests
 {
@@ -47,7 +46,7 @@ namespace HUSEscape.Quests
                 InstructionsRead = true;
                 if (!IsReady) return "ĐÃ CÓ NGUỒN — CHƯA KẾT NỐI\n\nDi chuyển tới từng thiết bị và nhấn E theo thứ tự:\nA — nguồn dự phòng\nB — bộ điều khiển\nC — máy chủ dữ liệu\n\nNếu sai thứ tự, các kết nối sẽ được đặt lại để thử từ A. Đã nối: " + ConnectedCount + "/3.";
                 DataAccessed = true; quests.Signal("lab:data"); RefreshIndicators();
-                return "TRUY CẬP DỮ LIỆU THÀNH CÔNG\n\nBản ghi hướng dẫn: Sau khi hoàn thành kiểm tra LAB, quay lại hành lang tầng 1 qua cửa đã mở. Tìm biển LỐI RA CAMPUS tại cuối hành lang.\n\nSau khi xác nhận đủ 17 mục tiêu, nhấn E tại lối ra để rời tòa nhà T3 và khảo sát khuôn viên. Training Office chưa được mở ở giai đoạn này.\n\nNhấn Xác nhận hoàn thành hoặc Enter để kết thúc chuỗi nhiệm vụ tầng 1.";
+                return "TRUY CẬP DỮ LIỆU THÀNH CÔNG\n\nBản ghi hướng dẫn: Sau khi hoàn thành kiểm tra LAB, quay lại hành lang tầng 1 qua cửa đã mở. Tìm biển LỐI RA KHUÔN VIÊN tại cuối hành lang.\n\nSau khi xác nhận đủ 17 mục tiêu, nhấn E tại lối ra để rời tòa nhà T3 và khảo sát khuôn viên. Phòng Đào tạo chưa được mở ở giai đoạn này.\n\nNhấn Xác nhận hoàn thành hoặc Enter để kết thúc chuỗi nhiệm vụ tầng 1.";
             }
             if (!quests.HasObserved("lab:inspect")) return "Hãy kiểm tra trạng thái máy tính trung tâm trước khi thao tác thiết bị.";
             if (kind == LabInteractionKind.Breaker)
@@ -79,9 +78,7 @@ namespace HUSEscape.Quests
         public bool ConfirmCompletion()
         {
             if (!isActiveAndEnabled || !DataAccessed || !IsReady || FloorCompleted) return false;
-            FloorCompleted = true; quests.Signal("lab:complete");
-            GameAudioEvents.Raise(AudioCueId.Puzzle_Solved, transform.position, gameObject);
-            return true;
+            FloorCompleted = true; quests.Signal("lab:complete"); return true;
         }
 
         private void RefreshIndicators()

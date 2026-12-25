@@ -1,6 +1,5 @@
 using System.Collections;
 using UnityEngine;
-using HUSEscape.Core;
 namespace HUSEscape.Quests
 {
     /// <summary>Four-digit lock; releases the existing pickup only after its own cabinet leaf opens.</summary>
@@ -18,6 +17,26 @@ namespace HUSEscape.Quests
         [SerializeField] private float openAngle = -90f;
         private Quaternion closed;
         private bool released;
+
+        private HUSEscape.World.JourneySceneEntry securityArea;
+        private Renderer statusLamp;
+        private float failureEnds;
+        internal bool NeedsWarning => HUSEscape.World.SecurityRoute.CampusFix && securityArea &&
+            securityArea.Gadgets && !securityArea.Gadgets.SecurityFlag(HUSEscape.World.SecurityRoute.WarningRead);
+        private int failedCodes;
+
+        internal void ConfigureSecurityLock(HUSEscape.World.JourneySceneEntry area)
+        {
+            correctCode = "6249";
+            if (keyPickup) HUSEscape.World.SecurityKeyVisual.Apply(keyPickup);
+            if (!HUSEscape.World.SecurityRoute.Polish) return;
+            securityArea = area;
+            correctCode = HUSEscape.World.SecurityRoute.NewCharacter ? "1890" :
+                HUSEscape.World.SecurityV453.ClockCode(area.Gadgets.Seed);
+            interactionDistance = Mathf.Max(interactionDistance, 2f);
+            if (!statusLamp && doorPivot)
+                statusLamp = HUSEscape.World.SecurityV453.MakeKeypad(transform, doorPivot);
+        }
         public bool IsUnlocked { get; private set; }
         public bool IsOpening { get; private set; }
         /// <summary>Restores a settled cabinet without animation, quest events or granting an item.</summary>
@@ -25,7 +44,7 @@ namespace HUSEscape.Quests
         {
             StopAllCoroutines(); IsUnlocked = unlocked; IsOpening = false; released = unlocked;
             doorPivot.localRotation = closed * Quaternion.Euler(0, unlocked ? openAngle : 0, 0);
-            bool visible = unlocked && !keyPickup.GetComponent<PickupItem>().IsCollected;
+            bool visible = unlocked && !NeedsWarning && !keyPickup.GetComponent<PickupItem>().IsCollected;
             keyPickup.SetActive(visible); if (keyLabels != null) keyLabels.SetActive(visible);
         }
         public bool IsNear(Transform player) => isActiveAndEnabled && !IsUnlocked && Vector3.Distance(player.position, transform.position) <= interactionDistance;
@@ -37,12 +56,24 @@ namespace HUSEscape.Quests
         /// <summary>Accepts exactly four ASCII digits once. Wrong codes leave the reward inaccessible.</summary>
         public bool TryUnlock(string code)
         {
-            if (!isActiveAndEnabled || IsUnlocked || code == null || code.Length != 4) return false;
+            if (!isActiveAndEnabled || IsUnlocked || NeedsWarning || code == null || code.Length != 4) return false;
             foreach (char digit in code) if (digit < '0' || digit > '9') return false;
-            if (code != correctCode) return false;
-            IsUnlocked = true; IsOpening = true; quests.Signal(eventId);
-            GameAudioEvents.Raise(AudioCueId.Puzzle_Solved, transform.position, gameObject);
-            StartCoroutine(Open()); return true;
+            if (code != correctCode)
+            {
+                if (securityArea)
+                {
+                    failureEnds = Time.unscaledTime + 1.4f;
+                    if (++failedCodes == 3)
+                    {
+                        failedCodes = 0;
+                        foreach (var guard in securityArea.guards)
+                            if (guard && (guard.transform.position - transform.position).sqrMagnitude < 196)
+                                guard.ReceiveAlarm(transform.position);
+                    }
+                }
+                return false;
+            }
+            IsUnlocked = true; IsOpening = true; quests.Signal(eventId); StartCoroutine(Open()); return true;
         }
         private IEnumerator Open()
         {
@@ -54,8 +85,21 @@ namespace HUSEscape.Quests
                 yield return null;
             }
             doorPivot.localRotation = closed * Quaternion.Euler(0, openAngle, 0); IsOpening = false;
-            released = true; keyPickup.SetActive(true); if (keyLabels != null) keyLabels.SetActive(true);
+            released = true; keyPickup.SetActive(true);
+            if (securityArea) Debug.Log("[V45.3 A101] Cabinet open; key released.");
+             if (keyLabels != null) keyLabels.SetActive(true);
         }
-        private void LateUpdate() { if (released && keyPickup != null && !keyPickup.activeSelf && keyLabels != null) keyLabels.SetActive(false); }
+        private void LateUpdate()
+        {
+            if (HUSEscape.World.SecurityRoute.CampusFix && IsUnlocked && !IsOpening && keyPickup)
+            {
+                bool visible = !NeedsWarning && !keyPickup.GetComponent<PickupItem>().IsCollected;
+                if (keyPickup.activeSelf != visible) keyPickup.SetActive(visible);
+                if (keyLabels && keyLabels.activeSelf != visible) keyLabels.SetActive(visible);
+            }
+            else if (released && keyPickup != null && !keyPickup.activeSelf && keyLabels != null) keyLabels.SetActive(false);
+            if (statusLamp)
+                statusLamp.sharedMaterial = HUSEscape.World.SecurityV453.Status(IsUnlocked, Time.unscaledTime < failureEnds);
+        }
     }
 }

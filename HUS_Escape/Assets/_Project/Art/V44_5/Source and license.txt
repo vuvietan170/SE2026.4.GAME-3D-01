@@ -1,0 +1,2 @@
+The environment uses existing project-owned graphics and materials. V44.5 cookie, weather masks, shader and layouts were authored for HUS Escape. Night panorama: Qwantani Moon Noon (Pure Sky), Poly Haven (CC0), existing local 1K/2K project copy. Existing AmbientCG materials are CC0; existing third-party notices still apply.
+https://polyhaven.com/a/qwantani_moon_noon_puresky

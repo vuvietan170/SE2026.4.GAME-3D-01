@@ -1,0 +1,11 @@
+newmtl Aluminium
+Kd 1 1 1
+map_Kd Aluminium.png
+
+newmtl Body
+Kd 1 1 1
+map_Kd Body.png
+
+newmtl Score
+Kd 1 1 1
+map_Kd Score.png

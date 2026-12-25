@@ -22,6 +22,8 @@ public sealed class TrainingOfficeEntrance : MonoBehaviour
     private void OnGUI()
     {
         if (!Available) return;
-        GUI.Box(new Rect(Screen.width*.2f, Screen.height*.82f, Screen.width*.6f, 65), Time.unscaledTime < feedbackUntil ? feedback : returnToCampus ? "E — Trở lại Campus" : entry.quests.CampusIndex < 3 ? "E — Phòng Đào tạo: cần hoàn tất khám phá Campus" : "E — Vào PHÒNG ĐÀO TẠO");
+        string prompt = Time.unscaledTime < feedbackUntil ? feedback : returnToCampus ? "E — Trở lại Campus" : !SecurityRoute.Active && entry.quests.CampusIndex < 3 ? "E — Phòng Đào tạo: cần hoàn tất khám phá Campus" : "E — Vào PHÒNG ĐÀO TẠO";
+        if (UIInteractionPrompt.Show(this, prompt, entry.ui.Presentation, entry.player.transform)) return;
+        GUI.Box(new Rect(Screen.width*.2f, Screen.height*.82f, Screen.width*.6f, 65), prompt);
     }
 }

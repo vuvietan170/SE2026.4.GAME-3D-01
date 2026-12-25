@@ -1365,7 +1365,7 @@
                 {
                     "name": "",
                     "id": "0c737712-8387-4aa9-becd-a1e461e6267f",
-                    "path": "<Keyboard>/digit0",
+                    "path": "<Keyboard>/0",
                     "interactions": "",
                     "processors": "",
                     "groups": "Keyboard&Mouse",
@@ -1387,7 +1387,7 @@
                 {
                     "name": "",
                     "id": "68c987b8-2c4a-46b0-b89f-ce7af5a7e8bb",
-                    "path": "<Keyboard>/digit1",
+                    "path": "<Keyboard>/1",
                     "interactions": "",
                     "processors": "",
                     "groups": "Keyboard&Mouse",
@@ -1409,7 +1409,7 @@
                 {
                     "name": "",
                     "id": "fa87895e-d9e0-4f4d-84c9-0d9c9ff7e9a0",
-                    "path": "<Keyboard>/digit2",
+                    "path": "<Keyboard>/2",
                     "interactions": "",
                     "processors": "",
                     "groups": "Keyboard&Mouse",
@@ -1431,7 +1431,7 @@
                 {
                     "name": "",
                     "id": "b33a27f7-c628-47e5-90a5-a01c3b88bee5",
-                    "path": "<Keyboard>/digit3",
+                    "path": "<Keyboard>/3",
                     "interactions": "",
                     "processors": "",
                     "groups": "Keyboard&Mouse",
@@ -1453,7 +1453,7 @@
                 {
                     "name": "",
                     "id": "e44cd4f0-23a8-4a3f-99e0-24b1e623ed23",
-                    "path": "<Keyboard>/digit4",
+                    "path": "<Keyboard>/4",
                     "interactions": "",
                     "processors": "",
                     "groups": "Keyboard&Mouse",
@@ -1475,7 +1475,7 @@
                 {
                     "name": "",
                     "id": "3cdb3f66-cdb2-48ae-a8c6-35eb9f394003",
-                    "path": "<Keyboard>/digit5",
+                    "path": "<Keyboard>/5",
                     "interactions": "",
                     "processors": "",
                     "groups": "Keyboard&Mouse",
@@ -1497,7 +1497,7 @@
                 {
                     "name": "",
                     "id": "75ec05d1-674e-45ab-8962-009bef5afb29",
-                    "path": "<Keyboard>/digit6",
+                    "path": "<Keyboard>/6",
                     "interactions": "",
                     "processors": "",
                     "groups": "Keyboard&Mouse",
@@ -1519,7 +1519,7 @@
                 {
                     "name": "",
                     "id": "2f2c79ac-e515-400a-a698-13461522fbe4",
-                    "path": "<Keyboard>/digit7",
+                    "path": "<Keyboard>/7",
                     "interactions": "",
                     "processors": "",
                     "groups": "Keyboard&Mouse",
@@ -1541,7 +1541,7 @@
                 {
                     "name": "",
                     "id": "532b74bb-ba42-436b-a2be-e3bf4ef494f6",
-                    "path": "<Keyboard>/digit8",
+                    "path": "<Keyboard>/8",
                     "interactions": "",
                     "processors": "",
                     "groups": "Keyboard&Mouse",
@@ -1563,7 +1563,7 @@
                 {
                     "name": "",
                     "id": "8b5bc69a-157c-4a99-b2de-94824281725b",
-                    "path": "<Keyboard>/digit9",
+                    "path": "<Keyboard>/9",
                     "interactions": "",
                     "processors": "",
                     "groups": "Keyboard&Mouse",

@@ -6,13 +6,50 @@ namespace HUSEscape.AI
     public sealed class CampusStealthHUD : MonoBehaviour
     {
         [SerializeField] private PatrolGuard guard, dog;
+        [SerializeField] private HUSEscape.UI.GameplayHUDView presentation;
+        [SerializeField] private AudioSource chasePulse;
         private GUIStyle style;
+        private void LateUpdate()
+        {
+            if (presentation == null || guard == null || dog == null) return;
+            bool alert = guard.IsPursuing || dog.IsPursuing;
+            UpdateChasePulse(guard.IsPursuing);
+            bool suspicious = guard.IsInvestigating || dog.IsInvestigating;
+            string message = alert ? "ĐÃ BỊ PHÁT HIỆN" : suspicious ? "ĐANG BỊ NGHI NGỜ" : "";
+            if (dog.IsBarking)
+                message = string.IsNullOrEmpty(message) ? "CHÓ SỦA — BÁO ĐỘNG" : message + "\nCHÓ SỦA — BÁO ĐỘNG";
+            presentation.SetStealth(message, alert || dog.IsBarking ? 2 : suspicious ? 1 : 0);
+        }
+
+        private void UpdateChasePulse(bool chasing)
+        {
+            if (!chasePulse) return;
+            if (Time.timeScale <= 0)
+            {
+                chasePulse.Stop();
+                chasePulse.volume = 0;
+                return;
+            }
+
+            chasePulse.volume = Mathf.MoveTowards(chasePulse.volume, chasing ? .23f : 0f,
+                Time.unscaledDeltaTime * (chasing ? .42f : .32f));
+            if (chasing && !chasePulse.isPlaying) chasePulse.Play();
+            if (!chasing && chasePulse.volume == 0 && chasePulse.isPlaying) chasePulse.Stop();
+        }
+
+        private void OnDisable()
+        {
+            if (!chasePulse) return;
+            chasePulse.Stop();
+            chasePulse.volume = 0;
+        }
+
         private void OnGUI()
         {
+            if (presentation != null) return;
             if (guard == null || dog == null) return;
-            bool alert = guard.State == GuardState.Alert || dog.State == GuardState.Alert;
-            bool suspicious = guard.State == GuardState.Suspicious || dog.State == GuardState.Suspicious ||
-                guard.State == GuardState.Search || dog.State == GuardState.Search;
+            bool alert = guard.IsPursuing || dog.IsPursuing;
+            bool suspicious = guard.IsInvestigating || dog.IsInvestigating;
             if (style == null) style = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter, wordWrap = true, normal = { textColor = Color.white } };
             style.fontSize = Mathf.Clamp(Screen.height / 42, 16, 26);
             var rect = new Rect(Screen.width * .43f, Screen.height * .035f, Screen.width * .30f, Screen.height * .085f);

@@ -39,7 +39,12 @@ namespace HUSEscape.Persistence
             foreach (var field in type.GetFields(BindingFlags.Public | BindingFlags.Instance))
             {
                 // UTC is informational in Floor V1. Campus V1 predates Office facts.
-                bool optional = field.Name == "savedUtc" || (legacyCampus && field.Name == "officeFacts");
+                bool optional = field.Name == "savedUtc" || (legacyCampus && field.Name == "officeFacts") ||
+                    (field.Name == "t3" && fields.TryGetValue("version", out var revision) && revision is double v && v == 1);
+                if (type == typeof(HUSEscape.World.T3Progress))
+                    optional |= field.Name == "difficulty" || field.Name == "seed" || field.Name == "batteryUnits" ||
+                        field.Name == "spares" || field.Name == "caches" || field.Name == "escapeMs" || field.Name == "intro" || field.Name == "midnightEvents" ||
+                        field.Name == "securityFlags" || field.Name == "laserPass" || field.Name == "storyEvidence" || field.Name == "storyBeats" || field.Name == "storyCaptures" || field.Name == "storySeconds";
                 if (!fields.TryGetValue(field.Name, out var child)) { if (optional) continue; throw new InvalidDataException("Save thiếu trường: " + field.Name); }
                 if (optional && child == null) continue;
                 Check(child, field.FieldType, false);

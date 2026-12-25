@@ -1,0 +1,1 @@
+{"items": [{"name": "_Body", "color": [1.0, 1.0, 1.0, 1.0], "alphaCut": false, "albedo": "_Body_albedo.png", "normal": "_Body_normal.png"}, {"name": "Hair", "color": [1.0, 1.0, 1.0, 1.0], "alphaCut": true, "albedo": "Hair_albedo.png", "normal": "Hair_normal.png"}]}
