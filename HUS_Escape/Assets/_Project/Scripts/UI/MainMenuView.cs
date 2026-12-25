@@ -2,6 +2,7 @@ using System;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
+using HUSEscape.Core;
 
 namespace HUSEscape.UI
 {
@@ -82,6 +83,7 @@ namespace HUSEscape.UI
         private void OnStartClicked()
         {
             if (!CanStart) { return; }
+            GameAudioEvents.Raise(AudioCueId.UI_Click, Vector3.zero, startButton != null ? startButton.gameObject : gameObject, 0f);
             // Latch before notification, including repeated pointer/submit events in the same frame.
             SetState(false, Status);
             Raise(StartRequested);

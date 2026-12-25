@@ -79,6 +79,12 @@ namespace HUSEscape.Core
                 }
             }
 
+            AudioManager audioManager = GetComponent<AudioManager>();
+            if (audioManager == null) audioManager = gameObject.AddComponent<AudioManager>();
+            AudioEventListener audioListener = GetComponent<AudioEventListener>();
+            if (audioListener == null) audioListener = gameObject.AddComponent<AudioEventListener>();
+            audioListener.Bind(audioManager);
+
             Manager = new GameManager();
             Loader.Initialize(Manager);
             DontDestroyOnLoad(gameObject);

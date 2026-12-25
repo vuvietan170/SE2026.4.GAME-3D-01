@@ -1,0 +1,8 @@
+{
+    "name": "HUSEscape.Player",
+    "rootNamespace": "HUSEscape.Player",
+    "references": [
+        "Unity.InputSystem",
+        "HUSEscape.Core"
+    ]
+}
