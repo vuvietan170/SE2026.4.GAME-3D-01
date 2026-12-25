@@ -30,8 +30,8 @@ namespace HUSEscape.Quests
         {
             StopAllCoroutines(); IsSolved = solved; IsOpening = false; released = solved; Feedback = "";
             shutter.localPosition = closedPosition + (solved ? openOffset : Vector3.zero);
-            bool visible = solved && !keyPickup.GetComponent<PickupItem>().IsCollected;
-            keyPickup.SetActive(visible); if (keyLabels != null) keyLabels.SetActive(visible);
+            bool showKeyPickup = solved && !keyPickup.GetComponent<PickupItem>().IsCollected;
+            keyPickup.SetActive(showKeyPickup); if (keyLabels != null) keyLabels.SetActive(showKeyPickup);
         }
         public string Feedback { get; private set; } = "";
         public IReadOnlyList<string> EventNames => eventNames;
@@ -39,9 +39,9 @@ namespace HUSEscape.Quests
         {
             get
             {
-                int count = 0;
-                if (quests != null) foreach (string fact in requiredClues) if (quests.HasObserved(fact)) count++;
-                return count;
+                int observedClueCount = 0;
+                if (quests != null) foreach (string requiredClueId in requiredClues) if (quests.HasObserved(requiredClueId)) observedClueCount++;
+                return observedClueCount;
             }
         }
         public bool IsNear(Transform player) => isActiveAndEnabled && !IsSolved && player != null &&
@@ -69,9 +69,9 @@ namespace HUSEscape.Quests
             { Feedback = "Hãy vào A102 và đọc đủ ba manh mối trước khi xác nhận."; return false; }
             if (selection == null || selection.Count != 3)
             { Feedback = "Chọn đủ ba sự kiện, mỗi sự kiện một lần."; return false; }
-            var seen = new HashSet<int>();
+            var selectedEventIndices = new HashSet<int>();
             for (int i = 0; i < selection.Count; i++)
-                if (selection[i] < 0 || selection[i] >= eventYears.Length || !seen.Add(selection[i]))
+                if (selection[i] < 0 || selection[i] >= eventYears.Length || !selectedEventIndices.Add(selection[i]))
                 { Feedback = "Mỗi sự kiện chỉ được chọn một lần."; return false; }
             for (int i = 1; i < selection.Count; i++)
                 if (eventYears[selection[i - 1]] >= eventYears[selection[i]])

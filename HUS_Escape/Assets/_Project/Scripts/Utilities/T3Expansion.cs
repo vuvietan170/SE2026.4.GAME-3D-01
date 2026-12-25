@@ -67,8 +67,8 @@ namespace HUSEscape.World
             entry.ui.InvalidateJournal();
             if (flag == 1)
             {
-                var knock=Resources.Load<AudioClip>("V40Audio/PuzzleKnock");
-                if (knock) AudioSource.PlayClipAtPoint(knock,position,.68f);
+                var knockClip=Resources.Load<AudioClip>("V40Audio/PuzzleKnock");
+                if (knockClip) AudioSource.PlayClipAtPoint(knockClip,position,.68f);
                 foreach(var guard in entry.guards)
                     if (guard && (guard.transform.position-position).sqrMagnitude<100)
                         guard.ReceiveAlarm(position);

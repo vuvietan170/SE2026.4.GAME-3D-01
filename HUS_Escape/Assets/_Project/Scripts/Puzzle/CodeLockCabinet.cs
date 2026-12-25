@@ -44,8 +44,8 @@ namespace HUSEscape.Quests
         {
             StopAllCoroutines(); IsUnlocked = unlocked; IsOpening = false; released = unlocked;
             doorPivot.localRotation = closed * Quaternion.Euler(0, unlocked ? openAngle : 0, 0);
-            bool visible = unlocked && !NeedsWarning && !keyPickup.GetComponent<PickupItem>().IsCollected;
-            keyPickup.SetActive(visible); if (keyLabels != null) keyLabels.SetActive(visible);
+            bool showKeyPickup = unlocked && !NeedsWarning && !keyPickup.GetComponent<PickupItem>().IsCollected;
+            keyPickup.SetActive(showKeyPickup); if (keyLabels != null) keyLabels.SetActive(showKeyPickup);
         }
         public bool IsNear(Transform player) => isActiveAndEnabled && !IsUnlocked && Vector3.Distance(player.position, transform.position) <= interactionDistance;
         private void Awake()
@@ -93,9 +93,9 @@ namespace HUSEscape.Quests
         {
             if (HUSEscape.World.SecurityRoute.CampusFix && IsUnlocked && !IsOpening && keyPickup)
             {
-                bool visible = !NeedsWarning && !keyPickup.GetComponent<PickupItem>().IsCollected;
-                if (keyPickup.activeSelf != visible) keyPickup.SetActive(visible);
-                if (keyLabels && keyLabels.activeSelf != visible) keyLabels.SetActive(visible);
+                bool showKeyPickup = !NeedsWarning && !keyPickup.GetComponent<PickupItem>().IsCollected;
+                if (keyPickup.activeSelf != showKeyPickup) keyPickup.SetActive(showKeyPickup);
+                if (keyLabels && keyLabels.activeSelf != showKeyPickup) keyLabels.SetActive(showKeyPickup);
             }
             else if (released && keyPickup != null && !keyPickup.activeSelf && keyLabels != null) keyLabels.SetActive(false);
             if (statusLamp)

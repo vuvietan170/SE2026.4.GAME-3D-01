@@ -215,14 +215,14 @@ namespace HUSEscape.Quests
         }
         private CodeLockCabinet NearestCabinet()
         {
-            CodeLockCabinet best = null; float distance = float.PositiveInfinity;
+            CodeLockCabinet nearestCabinet = null; float nearestSquaredDistance = float.PositiveInfinity;
             foreach (var cabinet in FindObjectsByType<CodeLockCabinet>())
             {
                 if (cabinet.gameObject.scene != gameObject.scene || !cabinet.IsNear(quests.Inventory.transform)) continue;
-                float d = (cabinet.transform.position - quests.Inventory.transform.position).sqrMagnitude;
-                if (d < distance) { best = cabinet; distance = d; }
+                float squaredDistance = (cabinet.transform.position - quests.Inventory.transform.position).sqrMagnitude;
+                if (squaredDistance < nearestSquaredDistance) { nearestCabinet = cabinet; nearestSquaredDistance = squaredDistance; }
             }
-            return best;
+            return nearestCabinet;
         }
         private void Open(QuestModal mode) { if (inputGate != null && inputGate.Acquire(this)) { message = ""; Mode = mode; } }
         private LabInteractable NearestLab()

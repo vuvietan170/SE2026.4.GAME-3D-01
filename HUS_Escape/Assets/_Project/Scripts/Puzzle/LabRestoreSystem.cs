@@ -57,10 +57,10 @@ namespace HUSEscape.Quests
             }
             if (!PowerOn) return "THIẾT BỊ CHƯA CÓ NGUỒN\n\nBật cầu dao LAB trước; thao tác này chưa tạo kết nối nào.";
             if (!InstructionsRead) return "Nguồn đã bật. Hãy quay lại máy tính trung tâm để đọc hướng dẫn kết nối trước.";
-            int index = (int)kind - (int)LabInteractionKind.DeviceA;
-            if (index < 0 || index > 2) return "Thiết bị không hợp lệ.";
+            int deviceIndex = (int)kind - (int)LabInteractionKind.DeviceA;
+            if (deviceIndex < 0 || deviceIndex > 2) return "Thiết bị không hợp lệ.";
             if (IsReady) return "Cả ba thiết bị đã được kết nối. Quay lại máy tính trung tâm để truy cập dữ liệu.";
-            if (index != ConnectedCount)
+            if (deviceIndex != ConnectedCount)
             {
                 ConnectedCount = 0; RefreshIndicators();
                 return "SAI THỨ TỰ — ĐÃ ĐẶT LẠI\n\nCác thiết bị trở về chưa kết nối. Bắt đầu lại từ A, sau đó B, rồi C. Nguồn vẫn được giữ, không mất vật phẩm.";
@@ -71,7 +71,7 @@ namespace HUSEscape.Quests
                 quests.Signal("lab:connected");
                 return "KẾT NỐI THÀNH CÔNG — 3/3\n\nMáy tính trung tâm đã sẵn sàng. Quay lại máy tính và nhấn E để truy cập dữ liệu.";
             }
-            return "ĐÃ KẾT NỐI THIẾT BỊ " + (char)('A' + index) + " — " + ConnectedCount + "/3\n\nTiếp tục di chuyển tới thiết bị " + (char)('A' + ConnectedCount) + " và nhấn E.";
+            return "ĐÃ KẾT NỐI THIẾT BỊ " + (char)('A' + deviceIndex) + " — " + ConnectedCount + "/3\n\nTiếp tục di chuyển tới thiết bị " + (char)('A' + ConnectedCount) + " và nhấn E.";
         }
 
         /// <summary>Acknowledges the exit guidance; cannot complete the floor before actual data access.</summary>
@@ -88,9 +88,9 @@ namespace HUSEscape.Quests
             for (int i = 0; i < deviceIndicators.Length; i++)
                 SetColor(deviceIndicators[i], i < ConnectedCount ? new Color(.1f, .8f, .25f) : new Color(.22f, .24f, .25f));
         }
-        private void SetColor(Renderer target, Color color)
+        private void SetColor(Renderer indicatorRenderer, Color indicatorColor)
         {
-            target.GetPropertyBlock(colors); colors.SetColor("_BaseColor", color); colors.SetColor("_Color", color); target.SetPropertyBlock(colors);
+            indicatorRenderer.GetPropertyBlock(colors); colors.SetColor("_BaseColor", indicatorColor); colors.SetColor("_Color", indicatorColor); indicatorRenderer.SetPropertyBlock(colors);
         }
     }
 }
