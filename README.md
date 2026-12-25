@@ -1,4 +1,8 @@
-# HUS Escape — V37
+# HUS Escape — Source nộp chấm V45.4.4
+
+Repo công khai lưu mã nguồn, scene Unity và lịch sử đóng góp của nhóm. **Bản Windows V45.4.4 để chơi được nộp riêng**, trong thư mục `HUS_Escape_V45_4D_Gameplay`. Mở `Play_V45_4D_Isolated.cmd` từ cả thư mục build.
+
+Bản source công khai cần khôi phục dependency trước khi chạy bằng Unity. Một số asset, material, clip và script của các gói Invector, Principal Evil, European Forests, Fab và các nguồn khác được giữ cục bộ hoặc còn chờ xác minh quyền phân phối. Clone sạch chưa được xác nhận có thể tái tạo đầy đủ bản Windows.
 
 ## Tình trạng bản nộp V45.4.4
 
