@@ -1,33 +1,36 @@
-# HUS Escape — Source nộp chấm V45.4.4
+# HUS Escape
 
-Repo công khai lưu mã nguồn, scene Unity và lịch sử đóng góp của nhóm. **Bản Windows V45.4.4 để chơi được nộp riêng**, trong thư mục `HUS_Escape_V45_4D_Gameplay`. Mở `Play_V45_4D_Isolated.cmd` từ cả thư mục build.
+## Tải và chơi trên Windows
 
-Bản source công khai cần khôi phục dependency trước khi chạy bằng Unity. Một số asset, material, clip và script của các gói Invector, Principal Evil, European Forests, Fab và các nguồn khác được giữ cục bộ hoặc còn chờ xác minh quyền phân phối. Clone sạch chưa được xác nhận có thể tái tạo đầy đủ bản Windows.
+**[Tải HUS Escape V45 Final (Windows x64)](https://drive.google.com/file/d/1gOejMpdiV9L14CBZpFkg3kBX3GdXcDRC/view?usp=drive_link)**
+
+1. Mở link Google Drive và chọn **Tải xuống** để lưu file ZIP.
+2. Nhấp phải vào file ZIP, chọn **Giải nén tất cả** và giải nén vào một thư mục riêng.
+3. Mở thư mục vừa giải nén và chạy `HUS_Escape.exe`. Giữ `HUS_Escape_Data`, `UnityPlayer.dll` và các thư mục, tệp đi kèm cạnh file EXE.
+
+Bản **V45 Final (45.0.0)** chạy trên Windows 10/11 x64 và không cần cài Unity. Hướng dẫn điều khiển, vị trí save và ghi công tài nguyên nằm trong `README.txt`, `Credits.txt` và `ThirdPartyNotices.txt` của bản Windows.
+
+## Mở mã nguồn bằng Unity
+
+Nhánh `main` chứa phần mã nguồn nộp chấm **V45.4.4** và lịch sử đóng góp của nhóm. Link ở trên tải **V45 Final (45.0.0)**.
+
+1. Cài **Unity Editor 6000.6.5f1** qua Unity Hub. Project sử dụng **URP**. [Phiên bản Editor](HUS_Escape/ProjectSettings/ProjectVersion.txt)
+2. Clone repo, rồi chuẩn bị các gói Unity và [dependency cục bộ](#dependency-cục-bộ). Unity Package Manager dùng `Packages/manifest.json` và `Packages/packages-lock.json` để khôi phục package của project. Các gói Invector 2.1, Principal Evil, European Forests, Everyday Actions 2 và model NPC có asset hoặc script cần chuẩn bị riêng.
+3. Trong Unity Hub, chọn **Add project from disk** và trỏ đến thư mục `HUS_Escape` chứa `Assets`, `Packages` và `ProjectSettings`. Đợi Unity import và compile, mở `Assets/_Project/Scenes/Bootstrap/Bootstrap.unity`, bấm **Play** rồi chọn **Bắt đầu**.
+
+Bản clone công khai **chưa được xác nhận có thể tái tạo đầy đủ V45.4.4**. Cần các asset đã hiệu chỉnh với đúng đường dẫn và `.meta` để giữ GUID. Việc tải gói gốc có thể chưa đủ để khôi phục các clip, vật liệu hoặc prefab đã sửa. [Hướng dẫn và nguồn tải dependency V37](docs/Development/V37_ASSET_RESTORE.md)
+
+Nếu có workspace V45.4.4 đã thiết lập và có quyền sử dụng tài nguyên, chạy lệnh dưới đây từ thư mục gốc của repo bằng Python 3.11 trở lên.
+
+```powershell
+py -3 tools/Validation/restore_v37_assets.py --manifest tools/Validation/v45-local-assets.json --source "D:\duong-dan\workspace-V45"
+```
+
+Thay `--source` bằng thư mục gốc của workspace có chứa `HUS_Escape`. Công cụ kiểm tra SHA-256, gồm cả tệp `.meta`, và dừng nếu tệp đích đang có khác nội dung. Manifest bao phủ các asset cục bộ đã ghi nhận.
 
 ## Tình trạng bản nộp V45.4.4
 
 Unity 6000.6.5f1 đã import và mở 6 scene trong Build Settings ở worktree cục bộ sau khi khôi phục asset. Kiểm tra không thấy Missing Script hoặc thiếu trường player, UI, quest và spawn trên các JourneySceneEntry. Chưa kiểm thử gameplay hoặc checkout GitHub độc lập.
-
-Bản chơi thử V45.4.4 dùng Unity 6000.6.5f1 (URP). Mở thư mục `HUS_Escape` bằng Unity Hub. Worktree chuẩn bị bản nộp giữ lịch sử từ mốc `4314c6d` trên `main` và catalog âm thanh của nhóm. Gameplay dùng cơ chế phát âm thanh của bản chơi thử.
-
-Chưa xác nhận checkout sạch mở được đúng V45.4.4. Các gói Invector, Principal Evil, European Forests, bảo vệ Fab và các clip đã retarget cần được khôi phục hợp pháp với đúng đường dẫn, GUID và cấu hình import. Xem [nguồn tài nguyên và hướng dẫn](docs/Development/V37_ASSET_RESTORE.md). Hướng dẫn đó bao phủ mốc V37.
-
-Nếu đã có một bản source V45.4.4 hợp lệ với đầy đủ tài nguyên được phép sử dụng, có thể sao chép phần dependency bị Git ignore vào checkout hiện tại bằng PowerShell:
-
-```powershell
-python tools/Validation/restore_v37_assets.py --manifest tools/Validation/v45-local-assets.json --source 'D:/Game3D-01/HUS_V37_Integration'
-```
-
-Thay đường dẫn `--source` bằng workspace được cấp quyền truy cập. Manifest kiểm tra hash của file và `.meta`. Công cụ bỏ qua tệp đúng hash và dừng khi phát hiện tệp hiện có khác nội dung. Việc tải pack gốc có thể chưa đủ để tái tạo các clip, vật liệu và prefab đã hiệu chỉnh.
-
-Manifest bao phủ các asset được giữ local. Các asset V38–V45 chưa được đưa vào Git vẫn cần rà soát nguồn và quyền phân phối riêng. Việc biên dịch với thư viện Unity đã cache không xác nhận bản clone đủ tài nguyên để chơi.
-
-
-## Mở project và chơi
-
-1. Cài Unity Editor **6000.6.5f1** qua Unity Hub. Project dùng URP. [ProjectVersion.txt](HUS_Escape/ProjectSettings/ProjectVersion.txt)
-2. Chuẩn bị các dependency cục bộ trong bảng bên dưới. Giữ đúng thư mục và tệp `.meta` có GUID mà scene tham chiếu. Bản clone hiện thiếu các asset này. Việc tải lại một bản cùng tên có thể cần gắn lại tham chiếu hoặc tái tạo asset đã xử lý.
-3. Trong Unity Hub, chọn **Add project from disk** và mở thư mục `HUS_Escape/` có `Assets`, `Packages` và `ProjectSettings`. Sau khi import, mở `Assets/_Project/Scenes/Bootstrap/Bootstrap.unity`, nhấn **Play** rồi chọn **Bắt đầu**. [Danh sách scene trong Build Profiles](HUS_Escape/ProjectSettings/EditorBuildSettings.asset)
 
 | Thao tác | Điều khiển mặc định |
 | --- | --- |
@@ -39,7 +42,7 @@ Manifest bao phủ các asset được giữ local. Các asset V38–V45 chưa �
 | Túi đồ, nhật ký, lưu/tải | Tab, J, F5 |
 | Đóng cửa sổ, tạm dừng hoặc bỏ qua cinematic | Esc |
 
-Tuyến chính đi qua **ba tầng T3 → Campus → Phòng Đào tạo → Campus → cổng Tây Bắc**. Save thủ công bằng F5 và tiếp tục bằng Continue. Các slot V37 dùng `MidnightV37` trong `Application.persistentDataPath`; mã đọc slot phiên bản trước khi chưa có slot mới. Launcher `Play_V37_Isolated.cmd` đi kèm bản Windows Playtest và dùng save riêng.
+Tuyến chính đi qua **ba tầng T3 → Campus → Phòng Đào tạo → Campus → cổng Tây Bắc**. Lưu bằng F5 và tiếp tục bằng Continue. Thông tin save của bản V45 Final nằm trong `README.txt` đi kèm bản Windows.
 
 ## Dependency cục bộ
 
@@ -47,14 +50,14 @@ Tuyến chính đi qua **ba tầng T3 → Campus → Phòng Đào tạo → Camp
 | --- | --- |
 | Principal Evil FREE — Abandoned Horror School Classroom | Nhập `HorrorSchool_Classroom_Free.unitypackage` vào `Assets/RetroStyleGames/` theo thiết lập URP. Cần cả các asset dự án đã xử lý trong `Assets/_Project/Materials/V22`, `V23` và `V24`. Tải gói gốc chỉ cung cấp phần của nhà phát hành. [Gói gốc](https://retrostylegames.itch.io/principal-evil-free-abandoned-horror-school-classroom) · [Chi tiết tích hợp](docs/TechnicalDesign/V22_PRINCIPAL_EVIL.md) |
 | Everyday Actions 2 | Scene mở đầu tham chiếu các take đi vẫy tay, gõ phím, xem điện thoại, hội thoại và clip ngủ/tỉnh do dự án hiệu chỉnh trong `Assets/LocalLicensedMotions/V34Review/`. Cần bản đã retarget với đúng GUID để khớp V37. [Gói mocap của Anderson Rohr](https://andersonrohr.gumroad.com/l/mocap_pack7) · [Nguồn và clip V34](docs/TechnicalDesign/MIDNIGHT_CURSE.md#v34--thử-nghiệm-mocap-và-tiếp-xúc-đạo-cụ) |
-| Invector 2.1 | Bản V37 dùng controller đã hiệu chỉnh trong `Assets/LocalLicensedMotions/`, ưu tiên resource `HUSV16/Locomotion`. Thiếu dependency này sẽ dùng đường dự phòng trong code, nên chuyển động có thể khác bản playtest. [Basic Locomotion FREE](https://assetstore.unity.com/packages/tools/game-toolkits/third-person-controller-basic-locomotion-free-82048) |
+| Invector 2.1 | Cần controller, animation và các script đã tích hợp trong `Assets/LocalLicensedMotions/`, gồm nhóm `HUSV12Vendor`. Khôi phục theo manifest với đúng GUID và cấu hình import. [Basic Locomotion FREE](https://assetstore.unity.com/packages/tools/game-toolkits/third-person-controller-basic-locomotion-free-82048) |
 | European Forests – Realistic Trees | Lấy qua Asset Store và nhập bản URP. Scene dùng prefab, mesh và vật liệu trong `Assets/Realistic Tree/`. [Trang asset](https://assetstore.unity.com/packages/3d/vegetation/trees/european-forests-realistic-trees-229716) |
 | Đạo cụ V25 | Bản đã xử lý và GUID đi cùng source, trong `Assets/ThirdParty/WorldV25/`. Computer Desk của CR1STALLL và Industrial Electrical Box của Krystofeles dùng CC BY 4.0. Dự án đã chuyển mesh sang FBX, chuyển texture và tạo material URP. Modular Airduct dùng CC0 với texture được đóng gói lại cho URP. [Computer Desk](https://sketchfab.com/3d-models/computer-desk-ff0674f66e11462e8b3417dee2b58ac9) · [Industrial Electrical Box](https://sketchfab.com/3d-models/industrial-electrical-box-de13c96dad014bf098df03030f314fee) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Modular Airduct](https://polyhaven.com/a/modular_airduct_rectangular_01) |
 | Bảo vệ và chó Campus | `Assets/ThirdParty/WorldV27/Officer/` và `Shepherd/` cần mesh, rig, clip hoặc material đã chuẩn bị cho dự án với đúng GUID. [Urban Security Officer](https://www.fab.com/listings/4e63f4d8-eabe-45d0-91d2-a6d7a7d44494) · [German Shepherd](https://retrostylegames.itch.io/german-shepherd-3d-dog-model-free) · [Ghi chú giấy phép](docs/TechnicalDesign/V27_PRESENTATION_ASSETS.md) |
 
 ## Trạng thái V37
 
-Trước khi mở Unity, chạy `python tools/Validation/restore_v37_assets.py` từ repository root để kiểm tra các dependency cục bộ theo SHA-256. Nếu bạn có một workspace V37 đã thiết lập và có quyền sử dụng các asset, chạy `python tools/Validation/restore_v37_assets.py --source "D:/duong-dan/workspace-V37"`. Script chỉ sao chép mục có trong manifest, gồm cả `.meta`, và giữ nguyên tệp đích đang có. [Manifest V37](tools/Validation/v37-local-assets.json) ? [Quy tr?nh kh?i ph?c v? ??i chi?u g?i g?c](docs/Development/V37_ASSET_RESTORE.md)
+Trước khi mở Unity, chạy `python tools/Validation/restore_v37_assets.py` từ repository root để kiểm tra các dependency cục bộ theo SHA-256. Nếu bạn có một workspace V37 đã thiết lập và có quyền sử dụng các asset, chạy `python tools/Validation/restore_v37_assets.py --source "D:/duong-dan/workspace-V37"`. Script chỉ sao chép mục có trong manifest, gồm cả `.meta`, và giữ nguyên tệp đích đang có. [Manifest V37](tools/Validation/v37-local-assets.json) · [Quy trình khôi phục và đối chiếu gói gốc](docs/Development/V37_ASSET_RESTORE.md)
 
 Các link tải phía trên giúp lấy gói gốc. Việc tái tạo một số dữ liệu đã qua retarget hoặc tạo trong Unity, gồm clip ngủ V34 và material V22–V24, vẫn cần bản cục bộ tương ứng hoặc quy trình tạo lại có kiểm chứng.
 
