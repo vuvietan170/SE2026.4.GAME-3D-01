@@ -21,6 +21,7 @@ public sealed class ElevatorUnavailable : MonoBehaviour
     private void OnGUI()
     {
         if (!CanInteract) return;
+        if (UIInteractionPrompt.Show(this, "THANG MÁY T3 — TẦNG TRỆT\n" + Message, entry.ui.Presentation, entry.player.transform)) return;
         if (style == null) style = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter, wordWrap = true, normal = { textColor = Color.white } };
         style.fontSize = Mathf.Clamp(Mathf.RoundToInt(Screen.height / 36f), 18, 36);
         var rect = new Rect(Screen.width * .2f, Screen.height * .78f, Screen.width * .6f, Screen.height * .14f);

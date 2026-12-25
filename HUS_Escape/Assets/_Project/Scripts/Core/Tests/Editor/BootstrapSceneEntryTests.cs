@@ -126,7 +126,16 @@ namespace HUSEscape.Core
                 Assert.That(core.name, Is.EqualTo("BootstrapCore"));
                 Assert.That(core.activeSelf, Is.True);
                 Assert.That(core.transform.parent, Is.Null);
-                Assert.That(core.GetComponents<MonoBehaviour>(), Has.Length.EqualTo(4));
+                MonoBehaviour[] components = core.GetComponents<MonoBehaviour>();
+                Assert.That(components, Has.None.Null);
+                Assert.That(components.Select(component => component.GetType().FullName), Is.EquivalentTo(new[]
+                {
+                    typeof(GameBootstrap).FullName,
+                    typeof(SceneLoader).FullName,
+                    typeof(BootstrapSceneEntry).FullName,
+                    "HUSEscape.UI.MainMenuFlow",
+                    "HUSEscape.World.FrontendFlow"
+                }));
                 GameBootstrap owner = core.GetComponent<GameBootstrap>();
                 SceneLoader loader = core.GetComponent<SceneLoader>();
                 BootstrapSceneEntry startup = core.GetComponent<BootstrapSceneEntry>();

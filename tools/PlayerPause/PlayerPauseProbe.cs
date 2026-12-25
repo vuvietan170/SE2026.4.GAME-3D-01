@@ -82,6 +82,8 @@ public sealed class PlayerPauseProbe : MonoBehaviour
         yield return Await(SceneManager.LoadSceneAsync(Floor,LoadSceneMode.Additive));yield return Frames(20);
         entry=FindObjectsByType<JourneySceneEntry>().Single();gate=entry.Gate;follow=entry.viewCamera.GetComponent<ThirdPersonCameraFollow>();core=FindObjectsByType<GameBootstrap>().Single(b=>b.IsInitialized);
         Check(entry.Session!=null,"Fixture not bound");
+        var storage=Path.Combine(Directory.GetParent(Application.dataPath).FullName,"Phase17PauseSaves");Directory.CreateDirectory(storage);
+        entry.Session.StorageDirectoryOverride=storage;entry.floorSave.StorageDirectoryOverride=storage;
     }
     IEnumerator InventoryPausesCoreAndInput()
     {

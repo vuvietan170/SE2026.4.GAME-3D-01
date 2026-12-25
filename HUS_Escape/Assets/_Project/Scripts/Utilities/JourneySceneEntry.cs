@@ -29,6 +29,7 @@ namespace HUSEscape.World
         public Transform spawn;
         public PatrolGuard[] guards = Array.Empty<PatrolGuard>();
         public JourneySession Session { get; private set; }
+        internal T3Expansion Gadgets { get; set; }
         public GameplayInputGate Gate => player.GetComponent<GameplayInputGate>();
         private IEnumerator Start()
         {
@@ -66,8 +67,15 @@ namespace HUSEscape.World
                 Session.Initialize(core);
             }
             Session.Attach(this);
+            core.GetComponent<FrontendFlow>()?.ResumeMenuContinue(this);
         }
-        internal void Bind(JourneySession session) { Session = session; ui.BindJourney(session); }
+        internal void Bind(JourneySession session)
+        {
+            Session = session; ui.BindJourney(session);
+            var frontend = session.OwnerCore.GetComponent<FrontendFlow>();
+            if (frontend == null) frontend = session.OwnerCore.gameObject.AddComponent<FrontendFlow>();
+            frontend.Configure(session.OwnerCore); frontend.BindScene(this);
+        }
         private void OnDestroy() { if (Session != null) Session.Detach(this); }
     }
 }

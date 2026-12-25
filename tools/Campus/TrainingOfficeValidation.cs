@@ -93,7 +93,7 @@ using UnityEngine.UI;
             entry.player=actors.GetComponentInChildren<CharacterController>();entry.inventory=entry.player.GetComponent<HUSEscape.Inventory.PlayerInventory>();entry.viewCamera=actors.GetComponentInChildren<Camera>();entry.quests=actors.GetComponentInChildren<QuestManager>();entry.ui=actors.GetComponentInChildren<QuestPuzzleUI>();
             entry.spawn=new GameObject("TrainingOffice_Spawn").transform;entry.spawn.position=new Vector3(0,1.08f,3.7f);entry.player.transform.SetPositionAndRotation(entry.spawn.position,Quaternion.identity);
             var exit=new GameObject("Office_ReturnToCampus_E").AddComponent<TrainingOfficeEntrance>();exit.transform.position=new Vector3(0,1.08f,1.2f);exit.entry=entry;exit.returnToCampus=true;
-            Discovery(entry,"office:notice","BẢNG THÔNG BÁO", "Lối ra cổng chính nằm sau khuôn viên phía Bắc. Đọc tài liệu tại quầy để biết tuyến đi được phép.",new Vector3(-6.8f,1.08f,7),false);
+            Discovery(entry,"office:notice","BẢNG THÔNG BÁO", "Lối ra cổng chính nằm sau khuôn viên phía Tây Bắc. Đọc tài liệu tại quầy để biết tuyến đi được phép.",new Vector3(-6.8f,1.08f,7),false);
             Discovery(entry,"office:document","TÀI LIỆU HÀNH CHÍNH","Hướng dẫn mẫu: từ Phòng Đào tạo, trở lại Campus và đi theo biển cổng chính. Xác nhận tuyến đường tại máy tính trước khi tiếp tục.",new Vector3(-3,1.3f,11.3f),true);
             Discovery(entry,"office:computer","MÁY TÍNH PHÒNG ĐÀO TẠO","Đã xác nhận tuyến đường ra cổng chính. Mục tiêu tiếp theo: Đến cổng chính. Khu vực Main Gate chưa được triển khai trong bản prototype này.",new Vector3(4,1.3f,17.3f),false);
             if(!EditorSceneManager.SaveScene(office,Office))throw new Exception("Office save failed");

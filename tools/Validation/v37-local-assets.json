@@ -1,0 +1,3762 @@
+[
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/A101 Reflection.exr",
+    "sha256": "dcce76bed7c9e0e9d84cc93c4db5580af3eab40a76f9389d6210ae8064a90159"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/A101 Reflection.exr.meta",
+    "sha256": "79e15ed302db94ba9346ea138d9acda13a130a8a0a6e1e4ea2039c6d9fdf2414"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/A101 Suspended Ceiling 00-0.asset",
+    "sha256": "5a3e2410236cabcbb12b40735b9d97d30eec716c8b915284ee08caa908f487ff"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/A101 Suspended Ceiling 00-0.asset.meta",
+    "sha256": "7686ccb7ef2553185e11c208569c1726ce152da12a7addf515f8e6f6884e7e5f"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/A101 Suspended Ceiling 00-1.asset",
+    "sha256": "b11797dfe497af63663828e18d4bd6ce6f7393c500545a3993bb8cf38cf4d72e"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/A101 Suspended Ceiling 00-1.asset.meta",
+    "sha256": "b11b6c69e63be1eeb77a9477a27149040aab3c1d8b311f9d38b60fcc4de21a1e"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/A101 Suspended Ceiling 08-0.asset",
+    "sha256": "ea853663d28621a7f14560db2c33eca416031438fdfd686572c6ea95ddbe4f68"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/A101 Suspended Ceiling 08-0.asset.meta",
+    "sha256": "14aed4f20ba0e3fc8d629758c729bc572ad06d89fde0029453f457cd72cf3f17"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/A101 Suspended Ceiling 08-1.asset",
+    "sha256": "aead9053700c9f7cd58bfc692d08aec68661c2dd34b52730a5f7cc673510c3ee"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/A101 Suspended Ceiling 08-1.asset.meta",
+    "sha256": "4c1ce8ac2a15f1d9ae31a7750cbb7bcd7520cee6f37d7d460fc64ce1e07b11b1"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/A101 Vinyl 00-0.asset",
+    "sha256": "80b9f0ea8c44462205db6e247162761525c25d1206445538ba8f17c6a04f8154"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/A101 Vinyl 00-0.asset.meta",
+    "sha256": "315d53138bd2717f92c639d8f6fc07226037e07c15a09f8dc6d643fbbfac7c85"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/A101 Vinyl 09-0.asset",
+    "sha256": "d12c462b3f742bcfb708282363f636b75ffc4dbe5fccec4105329604536b7094"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/A101 Vinyl 09-0.asset.meta",
+    "sha256": "683a421b42ec1460c233e1d8117065e6953ad0956651ecd1e947a8776054380f"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 00-0.asset",
+    "sha256": "116eee51b3c9fc8c2348b88c1345041edf3c3c70aa24630ff2a989fc8632f322"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 00-0.asset.meta",
+    "sha256": "0d1967a1372d1e2845544daf93fd89b304d22da4a8360c4e585466b5ed76897a"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 00-1.asset",
+    "sha256": "4bbeaa0bdcce03574564aef4f43f7f10591be693d8d59c0d7e0f8771b48c618a"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 00-1.asset.meta",
+    "sha256": "682a4b19aba8c31e4ec430125d14831f91f9b3da8baa90bad709ff8a70c16b76"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 08-0.asset",
+    "sha256": "3cf04d8c1273597bc5a29b5146dbc7b915fcf492bf7401c96f5518208c1eb0cf"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 08-0.asset.meta",
+    "sha256": "d298cd7336776230b35964029f55af9f67eb9c696daab777f4e352fae83a8273"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 08-1.asset",
+    "sha256": "14f6e28de0731bcf0ac03860ddd5d475d48dfb8927a6e0ece39fc339f55edf77"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 08-1.asset.meta",
+    "sha256": "9c0b8ea3c0d20e2728055057692561446d2f39468707f35e9be59b696f64c5f0"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 16-0.asset",
+    "sha256": "c0e70af2c6ad363357ff736535a56d627f4aafa4e086b73a998c643b8d9a0f04"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 16-0.asset.meta",
+    "sha256": "f8f923e5ee99eca6387658c7e4add8537c5af40bec6150876abc9c9a97836911"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 16-1.asset",
+    "sha256": "dee9e06a86423a8849af0a1ff73ed1920fbcad6dc50341f0efd6765bad059708"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 16-1.asset.meta",
+    "sha256": "aaaba2cccc264855fa032556d9daa7cee22b75dd7350c33ed93b8b51d98d550f"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 24-0.asset",
+    "sha256": "7410e461621fd731ceaae96f31415f7ce7b56e4125f273befd13dc3dd165547c"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 24-0.asset.meta",
+    "sha256": "596e7c379886f05322ff598cfbea89bb12323dee168972e6e67ac8287575e49b"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 24-1.asset",
+    "sha256": "3bf82ed09171b34996df25d7de83d5048aa294a58a86f9a35bfa41452ed3a00b"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 24-1.asset.meta",
+    "sha256": "9aa71bfaa9d08e501ea19eb5971d40aa798c7e4adf0a9de053cfb733b07d77db"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 32-0.asset",
+    "sha256": "72350554642be50a25602456a0ba048abad193a7746ad697f35fb3e4349babd8"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 32-0.asset.meta",
+    "sha256": "3a0a7e764806b8bc2586f5677e4de0190c4cbb0e74b482b47d74e90813832bdc"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 32-1.asset",
+    "sha256": "315753449b94b9c7a2d5f29d415ff0172f9a14a21742ad833ef7292084e62640"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 32-1.asset.meta",
+    "sha256": "4fc343314d0673f6b56867ee2dfc7b5fd1b0be58612ecee770502d4285228b12"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 40-0.asset",
+    "sha256": "37cc6c0fff71e7aafb34a34aebba7345c1bb964f88a2cbb546f37ec0c33905ba"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 40-0.asset.meta",
+    "sha256": "81f83a99e70b01f96e61fb5049448be502f7daab012c06e2ebdfbc1e6dd6010e"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 40-1.asset",
+    "sha256": "77618378cfda4c3fca49f91ab0eac94c91dbabec506f4c3243e0055c9f5bbde1"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 40-1.asset.meta",
+    "sha256": "db7a6d327b0243de41a301d88bf197a535ef0e35745dcd901035c82ec81e9d51"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 48-0.asset",
+    "sha256": "c720852ca368b9371ab720e2e31aade619f92e2c790cd25866e632e142cfed4e"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 48-0.asset.meta",
+    "sha256": "7171fb005e8bfe7c061dfa3e337e297eb4a4e79a1ea48f4ba8fc6bc79a453141"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 48-1.asset",
+    "sha256": "408c875dbc5475563c1ad944adfe033662ad387428f0fa2980d99936a2eb6f1e"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Suspended Ceiling 48-1.asset.meta",
+    "sha256": "f7eac526aa110470df90e650bea925c52be5eceba7ba9cb7a705ae30d4833b20"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Vinyl 00-0.asset",
+    "sha256": "237c6bb433aa7fc7a0c43dc1b8f1b634327d55fca6948a9e67cd52ef0f926111"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Vinyl 00-0.asset.meta",
+    "sha256": "5cda22bd8767f92b8c840d9f490ede37bafea765454a972881f67a43d467b2c9"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Vinyl 08-0.asset",
+    "sha256": "7bbd67dc4b1fe1ae19e3014cea7cc280a0287a4887c70a1e424394d5e57408b5"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Vinyl 08-0.asset.meta",
+    "sha256": "c253ecbdf04494731d7ed0694b17bd1fc0a45caeb91afb76ba3fa148e74a8a84"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Vinyl 16-0.asset",
+    "sha256": "50545e14d1f72222eb9d125cfd5b2bd04ad841e83a6886e78493e343a8f9da4f"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Vinyl 16-0.asset.meta",
+    "sha256": "adb1cf790ab65cacfc63b6b9523e6ac79fd293e8fd10c753035af061a7edd001"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Vinyl 24-0.asset",
+    "sha256": "c1fb369e08b5fa6e41d960d3931ff553f283eecc8568e32c461c7ed80a69d629"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Vinyl 24-0.asset.meta",
+    "sha256": "e910ed839c48a1249d10c357ec91ad64d4282d41fa0df4d8ac8315725186bc5a"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Vinyl 32-0.asset",
+    "sha256": "c490f45ac0c283615a2b72ee4cb9e0e284ff984054b34694095680c0ebcf10de"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Vinyl 32-0.asset.meta",
+    "sha256": "647dd540417491f29d303e569e6800d7ca0f64c3bf3d3d3430b8ae492e686412"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Vinyl 40-0.asset",
+    "sha256": "ded16c35ae5e6fd8ebae4afe46484f738f3a98e3e9d450c11f18baaf9d6bdc16"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Vinyl 40-0.asset.meta",
+    "sha256": "363e4d6642a543060c2c8f94af71fab77fed528447740b71684788b2c88c60b0"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Vinyl 48-0.asset",
+    "sha256": "1dee912e93565e7ddc4f9649d97400c41f411c24acae258a13f419b8695b074c"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22/Hall Vinyl 48-0.asset.meta",
+    "sha256": "c1e8de1d0dc2295341a4b53f15039aaf6da9107f10f37fe0b499c270425d5b7e"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V22.meta",
+    "sha256": "0f10e85d02931a642d236cd1a500657da37437b50f5357f566e75929055c749f"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/A102 Trần 1 00-0.asset",
+    "sha256": "85b221971b054f7ca7e190d7091343293a44d2dd5dc343558a52bb05738255e4"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/A102 Trần 1 00-0.asset.meta",
+    "sha256": "025e989a108d4c1cb1d8df86756437f71745f2056d0354b4a6359972b62bd1ea"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/A102 Trần 1 00-1.asset",
+    "sha256": "5cf75f7b89d1355e5954619b9bf5e58bcc47679fe938d6edd67c5c4a6b156f16"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/A102 Trần 1 00-1.asset.meta",
+    "sha256": "51bf8581f03797805e6c224fe23f821e19701ec81f9bdcabd80ead06fa447196"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/A102 Trần 1 08-0.asset",
+    "sha256": "7909c3f1ba2aa4b6fdbc1d54277c8bac00889ef8bda8d27077fb7aeccff9345d"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/A102 Trần 1 08-0.asset.meta",
+    "sha256": "912930c892066c3831ce6336e112bb2ea0a177a2ab12f1d979f29e11336aaf15"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/A102 Trần 1 08-1.asset",
+    "sha256": "4e517458fe44b178552ca1238a765fedf10fc132d16e6674cd7680dc4adccca1"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/A102 Trần 1 08-1.asset.meta",
+    "sha256": "3c0f285263d8f1a0d95875815fa907ab38b9a5f5d4df244c96c896c58dd3d165"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/A102 Vinyl 0 00-0.asset",
+    "sha256": "8c3003941ad48784709e3dd828e756258a6d3e5545b8bfbda3031658f4a1b4ef"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/A102 Vinyl 0 00-0.asset.meta",
+    "sha256": "1dda1c82fcaf239f21fe9b769cd27734f263a3907fe8859661dd97df1dd3b915"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/A102 Vinyl 0 07-0.asset",
+    "sha256": "f8d58e9c105c15c201d722bce7a903ec0b2cc45e6599e0e32b08c42e4854f6a8"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/A102 Vinyl 0 07-0.asset.meta",
+    "sha256": "e88785897f5d9b7828374bfb66b9cbcb06cf3e2251989f5dde76fa51c549e318"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 0 00-0.asset",
+    "sha256": "d78235f77180896ecd2b60f292d4e5e78f1007beb9bc84a0c506c022a15d8e06"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 0 00-0.asset.meta",
+    "sha256": "e15dea5fe55220fa48996d0e6c9e2898027786b300b4c71e4af1814e6a611c50"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 0 00-1.asset",
+    "sha256": "deb936b0fc206b5455f0065944d1e89b2e00d4ab5b33b086871e5f428e7d75e3"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 0 00-1.asset.meta",
+    "sha256": "713c2be46eac1ed0060027a4862cf86f82c924c29adb56a32c979384320c0f05"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 2 00-0.asset",
+    "sha256": "07c538bd002d4eee6b4cd7b42785bef5cdabaaa5653595261c8a1f729dab2212"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 2 00-0.asset.meta",
+    "sha256": "fb8a4480242385c2e980cf861df7966df4b72259055fadd5a26760f741ef5bee"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 2 00-1.asset",
+    "sha256": "dab6f4d153051f98bbcc1de6625dfab864e519623ebb60beacada6f1006b331f"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 2 00-1.asset.meta",
+    "sha256": "26ae748a4f1151c4e29cea72c8668595b276bcf183a10cc7a074f4de267ce62d"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 2 08-0.asset",
+    "sha256": "428e073ef70e05c39a4c1a75e29851b9cba54a545b44df8f2ea7ddcac9c75c74"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 2 08-0.asset.meta",
+    "sha256": "01ef614445ce679485591c005077a85942579dd18ee2fafa12b230bd522b94df"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 2 08-1.asset",
+    "sha256": "0cdcda058c3e06abd7adcdcea809a3c0d9b63fc7d51da4ca27928f0aafa9d060"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 2 08-1.asset.meta",
+    "sha256": "81ca581c7b985acbae2567ff54abfd7072a24d3ed7dc99ef30cd631163077d49"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 3 00-0.asset",
+    "sha256": "0a8f00864c8600bfe75e26712bfc1911b2be394de28538f1d7d340c013fe990d"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 3 00-0.asset.meta",
+    "sha256": "05ee979006c143e86c84cb0b7528b0f26e1d664b4a88585129ca16457232639f"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 3 00-1.asset",
+    "sha256": "1653134ec7ac5bddc415f519cf9845accd869dd5d7fcd90c1e0c8a434aa16267"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 3 00-1.asset.meta",
+    "sha256": "5775109228f3630b4b1a32aedee5cbf5a73c6706b8e8c257ad5cfb2d56dd2cb8"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 3 09-0.asset",
+    "sha256": "a9af3f78d6524b8692daa6373684cc194b52d87ac20413ced5de9cdc26150c1b"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 3 09-0.asset.meta",
+    "sha256": "02be8c940f4d9202ff4babef105d996eb55d7cdf0db1f0f16328a8c2721b421a"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 3 09-1.asset",
+    "sha256": "cedaaa643bf892b8309f4f53d52ca2d49113cb5072aea95567e4a818c34ded38"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 3 09-1.asset.meta",
+    "sha256": "1f73a65aa5492d3d571984f87eef16d72cb6e1e0287840f53b3399e1fc635927"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 6 00-0.asset",
+    "sha256": "c7f867808415fd768539cefaa4998a88ff21b460e6563c4e11224da5a419a2a8"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 6 00-0.asset.meta",
+    "sha256": "17fad46585c6f08f24c83705a14068e09e9603502738210124d17c82c4fa5533"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 6 00-1.asset",
+    "sha256": "70462f8e36c95f66336188913906374f59139f5095ebccced00099a3e700f2dd"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 6 00-1.asset.meta",
+    "sha256": "63d3cc8db56d2697c5e3d8859e5fe72533660d9786b786311ff0b946083fce87"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 6 08-0.asset",
+    "sha256": "bac108d0c4b2152803b714ebdc4c7c6be8fab819fc0389b0abe84161250a9c01"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 6 08-0.asset.meta",
+    "sha256": "b457ac22b1e25bd1d46764c84723f1996932d801e92f688ea3b97ee488a19fe8"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 6 08-1.asset",
+    "sha256": "724da3a4f3e6ac59f2c7664d06f89c8f758e5ad901888a18502d6029e81ba6d5"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 6 08-1.asset.meta",
+    "sha256": "023a675cbb8642dde43448ab023a1634e04080855d860f3b2ef32cbbc4e4be5c"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 6 16-0.asset",
+    "sha256": "1a35108a7110f384bcf50c25f672d9df3daea0597994cac08b0cc5aa765522fc"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 6 16-0.asset.meta",
+    "sha256": "a2b743b369069a10a13ceee51fa11bb2893984660e742b5bfe2434f5bedbbdc9"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 6 16-1.asset",
+    "sha256": "def9fa76aa7b5b5b927644c4a0032b47daa439ccfc0149e60fc0fdb8570ab6a6"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Trần 6 16-1.asset.meta",
+    "sha256": "b573667ca600ad47876a94cfe3810239eb43392c934cc0883c1ea23593f928f0"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Vinyl 1 00-0.asset",
+    "sha256": "d41074b74774c02fceb607c3bac9fa52733c7ed6de015dddd27871be1ebdd3fc"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Vinyl 1 00-0.asset.meta",
+    "sha256": "442aa9d29b0d10b566fc8138c3efdcc1a34bdbf2ae5dd81b367415d9e59e5481"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Vinyl 1 07-0.asset",
+    "sha256": "1f066ec88cd1c3a93abc83b29c17aa20ce7cc4bd4203d0964e79a7cfca49f802"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Vinyl 1 07-0.asset.meta",
+    "sha256": "3102cedc7c3b2d85b1ddda9267ea232e3a60a078888b7dfd09f7f7f1a99dcacb"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Vinyl 4 00-0.asset",
+    "sha256": "253f2336806b71cb57e5d1d0747c192412d8a3de6730d3a703b0ebb26917097a"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Vinyl 4 00-0.asset.meta",
+    "sha256": "b6ed5b4b8266528a04f7fe80e5884c84a9f310cd05adb0096484e9ac14f89f92"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Vinyl 4 07-0.asset",
+    "sha256": "a1b882f62cc2c8133da3e3cabcd456b3d0c49271ef0013d293435a9f194febf9"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Vinyl 4 07-0.asset.meta",
+    "sha256": "cd6cba05adbbf8c24432a9f2163b648bf4b6e51152ef368809da764169eff168"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Vinyl 4 14-0.asset",
+    "sha256": "e877636f264a359e5f4cd36710cb43c69bf3f66c432cf82ec317b1bc0a979a22"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Vinyl 4 14-0.asset.meta",
+    "sha256": "ea2954871fdb32e84a7dda5fef38b434f1bca89bfd0f6051b7e4294721cafb0d"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Vinyl 5 00-0.asset",
+    "sha256": "33416f8773966e71ecb8b9f084e2c1fdd37ddf8affae5d27e93bb34b6adb60b9"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Vinyl 5 00-0.asset.meta",
+    "sha256": "d151a5ae04c42c59c7a82d1f999bd2cea8c9144bdf2c665ac625a70cb93b6226"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Vinyl 5 07-0.asset",
+    "sha256": "35bc2c2f1e00fecf3299bde700398abff2a5adddd3880a278cbd7584aefaef6a"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Vinyl 5 07-0.asset.meta",
+    "sha256": "cf786fa8d2d653aeff4a724fabbde73a5a410dbdca63b21dee704ecb39222f36"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Vinyl 5 14-0.asset",
+    "sha256": "673721d6bfcfab4a115ac0cdf0ef76966c40423b3821b75448691778797c26f6"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/An ninh Vinyl 5 14-0.asset.meta",
+    "sha256": "8f7c487652adcf6bf0645c374c67eaed24778e288a374d1c44c39495c5257775"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/LAB Trần 1 00-0.asset",
+    "sha256": "e97be9d2d0a6f9446cb70d1424519f282bcbb931a1ade7699ed121243d1c31ea"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/LAB Trần 1 00-0.asset.meta",
+    "sha256": "a9cc9f1ae1256cc2570f574dab46d77560e44232f800b8f4b7204fe0e5e81712"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/LAB Trần 1 00-1.asset",
+    "sha256": "bf343245a6ba2a012835d4a7fa93e317352d33ffb519cfdf9d081c407d73ba2f"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/LAB Trần 1 00-1.asset.meta",
+    "sha256": "3b03606f7e044f66d1800500b90dc29444fbb53fb01b1e8928be7eae0ab6ab33"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/LAB Trần 1 08-0.asset",
+    "sha256": "e9f9cb1e2be9a73ac5e3cbbca7fbd2bfb2a2820f553480b527baff78f913cc7c"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/LAB Trần 1 08-0.asset.meta",
+    "sha256": "4ff3fff1efa40b1a1b9d516d1a81b56b69cf9e1db4e556486c8e41afec71e415"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/LAB Trần 1 08-1.asset",
+    "sha256": "813b53a42205b95278ac3a02a4c4396d7ae5fcbd610959f54823bff9eaea213d"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/LAB Trần 1 08-1.asset.meta",
+    "sha256": "868a874f4525022773dd366b8bc711ef11dcaf7e2816a5fc2cff4c9bdc643aed"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/LAB Vinyl 0 00-0.asset",
+    "sha256": "33d530e59c25304634ff746ef4cde1524130c9ca28df4d8408480ffda0db779c"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/LAB Vinyl 0 00-0.asset.meta",
+    "sha256": "83960628a7101373472d16002dca8027450e3a111011edfe5d8af5f7a38766b0"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/LAB Vinyl 0 07-0.asset",
+    "sha256": "7066edb4f9aa1217bb92c0e62495d79e9a46b0bc61fc5d86947adbcc671c0836"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/LAB Vinyl 0 07-0.asset.meta",
+    "sha256": "475b034033ac43a4dede316a93d54c210ae7c002bcfd352e0fd98296a9ab98ca"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Shepherd Coat.mat",
+    "sha256": "cbcd926afaddd9a01b5fe829ef2c4ccc3602be783c5c3cd017281fc0b078175c"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Shepherd Coat.mat.meta",
+    "sha256": "ea38545afbd90d1c255ecf370f7f9308c11cf8919eb941234e10d8a07db99c9e"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Sảnh Trần 1 00-0.asset",
+    "sha256": "b89926efb22aa8cb45bec3e86a1c854d24762ea92febae5b4e85dd42626fbe8d"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Sảnh Trần 1 00-0.asset.meta",
+    "sha256": "8bddc1f8460ca193b672b144ea5ecb73e3812eb7c365b0f3e40f675196081d76"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Sảnh Trần 1 00-1.asset",
+    "sha256": "3b6e7437939fb44d2e5c8d3f397659bb8d8e6c14edfa0d9ff12862aae79d0cb2"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Sảnh Trần 1 00-1.asset.meta",
+    "sha256": "5d1bd7de948a0a20c323955c273552575a484809b1b7b48bb093930d847f444f"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Sảnh Trần 1 08-0.asset",
+    "sha256": "428dfbd7315f3bf1ee0105e10209e4cfd8617f53829f4e61beaf1b52c89914e6"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Sảnh Trần 1 08-0.asset.meta",
+    "sha256": "ac4a02b398a5d818f625b8aa0f6cf3e6593b8b6b44c13f7c81c0d90f368a1b82"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Sảnh Trần 1 08-1.asset",
+    "sha256": "6c321c9146e6b196092b017b104a4054d6323946bcc8f36caac14f0e5a8683a3"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Sảnh Trần 1 08-1.asset.meta",
+    "sha256": "d361779d4825478e0a8d808180f91b234a6321a469e2219e2171d410ac27b59a"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Sảnh Vinyl 0 00-0.asset",
+    "sha256": "8c23829618109cdf50ae6fd51932ece1e1028274146bbf9920795980b659314e"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Sảnh Vinyl 0 00-0.asset.meta",
+    "sha256": "dfee931faeefdcf02f279fb55edddd7652e04d698e0672229b83bcfc5a568f1c"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Sảnh Vinyl 0 07-0.asset",
+    "sha256": "d7d82ba6d3df0f1ec74bf93e08c1ba49d258c6ed8ea228776d437e6f166e651d"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Sảnh Vinyl 0 07-0.asset.meta",
+    "sha256": "8266c83c81affb128e2ad93effcacf75afba1735e9acbb439d4a57240f2c62cc"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Văn phòng Trần 1 00-0.asset",
+    "sha256": "bf8e99679a62247cb6a3cdb576f2c36963bedca9d48666779bc0ab9bb212fd0d"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Văn phòng Trần 1 00-0.asset.meta",
+    "sha256": "ad7725465681d9bb441c76d00ca272d588059adc5fe2840b880835723bb0274d"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Văn phòng Trần 1 00-1.asset",
+    "sha256": "cc762246be2b43a165d9fdffda60f45de70d24e7355b5aa407954082abc5cea4"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Văn phòng Trần 1 00-1.asset.meta",
+    "sha256": "33fc28e5cbbf0aa83c90d07ef31c2fc7ed2f8c097aee387fcbe844f826cac303"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Văn phòng Trần 1 08-0.asset",
+    "sha256": "95f7189700490606bccf3ca74e389e0b50413f0268989df77e484f2830d5a708"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Văn phòng Trần 1 08-0.asset.meta",
+    "sha256": "f61cba121152aea06afbb9c7f83bd8806c3cf4478280af673a2b91061c9e05de"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Văn phòng Trần 1 08-1.asset",
+    "sha256": "af40455837d8f1cf0dd2f7dbd1fbb30e559ec8b503414bb16c872c1c4a2910db"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Văn phòng Trần 1 08-1.asset.meta",
+    "sha256": "4775d593dcd2a68c6eadc6078f718d7a074bd30f6b74aca42ff8910b10dabb73"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Văn phòng Trần 1 16-0.asset",
+    "sha256": "a0a2683b1ef053a446bdad35cef86f168cc7de1e94c526f4082112b0f8b994c9"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Văn phòng Trần 1 16-0.asset.meta",
+    "sha256": "d3ec4dd843752fb740065855b27cefdb21b6520f54ae4497afaca54b053bd5c6"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Văn phòng Trần 1 16-1.asset",
+    "sha256": "a5a7b90eeb799fdb4712a80dc1957958f41a4522479f1e092e338c1d0c7c6a23"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Văn phòng Trần 1 16-1.asset.meta",
+    "sha256": "f1928ade6e8375ffd6aebbb0a21ea1102f1f9137ee8bfc2570f246f9e92342b6"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Văn phòng Vinyl 0 00-0.asset",
+    "sha256": "fb8a1bf794525f561bce33c745862825dbf58ca41480ead68f82dfda8b66e7cf"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Văn phòng Vinyl 0 00-0.asset.meta",
+    "sha256": "d0bb51476858b792e2ada8c6f12d49db527044424183a2ca2f8d39b1285d84b9"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Văn phòng Vinyl 0 07-0.asset",
+    "sha256": "aaee0a3546c44e4ce4ec76a893b98b6c7d3c02b9912f5f461afe2e9a7ee511c4"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Văn phòng Vinyl 0 07-0.asset.meta",
+    "sha256": "43a42ee8b834244e3bbb9673759fb854bb15f197e3b05810b85fbbf80008d401"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Văn phòng Vinyl 0 14-0.asset",
+    "sha256": "a01bf72d8caaeded4df46c5c578aca4dfa83a7388c3409cd47f3ce5a859940cf"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23/Văn phòng Vinyl 0 14-0.asset.meta",
+    "sha256": "3597462e9152f55a59a69b1d2f8337c9d2262aa1f8b7a8b35b547dbb21aef286"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V23.meta",
+    "sha256": "cf46f1149f9318996be7c1fcdabce9d85ed1a9c521ad14e647fca0712b2643b9"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/A102 • Linoleum 00-0.asset",
+    "sha256": "4d13a4dd33be51b3404c5aa3e73cf001bd82992e2315a97917472565641c31c7"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/A102 • Linoleum 00-0.asset.meta",
+    "sha256": "50586f087b048764b7fb2edf6506f6b4bcf31e94a43af3e6ca1707256370abdf"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/A102 • Linoleum 06-0.asset",
+    "sha256": "2d916eb2dea9c1afb574c49d93a7f62f28d80b0d4640635228ba44ad9f35ffaa"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/A102 • Linoleum 06-0.asset.meta",
+    "sha256": "f87fe7f6e2939eddadd6535b49012392e78dfc12184bb1a08b3aec22879694d6"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Hoàn thiện cầu thang Mép chiếu nghỉ tầng 2.asset",
+    "sha256": "aa667ecc8f196cac4d91d95c36ed6b82466e5f2599fbead22ac1cd6e38e15b3c"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Hoàn thiện cầu thang Mép chiếu nghỉ tầng 2.asset.meta",
+    "sha256": "b4a28a85a2c7d52b71547ef704a79fb2b4dea5c5c1446f226109c8506dcd3b80"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Hoàn thiện cầu thang Mép sảnh thấp.asset",
+    "sha256": "c87613646ebd384f7d3a60fa223debae56de73c8e794e9fb9398095b23e55412"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Hoàn thiện cầu thang Mép sảnh thấp.asset.meta",
+    "sha256": "8e8bffc576fe9a11215e908b2921fe01abbb1c32a2fa159e75e3138e6d69636d"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Jonctions des volées Chiếu nghỉ tầng 2.asset",
+    "sha256": "a2d3b3e3f181c1125672a583dfe0c67a55b7a4447ffa24d2c647b38c05855736"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Jonctions des volées Chiếu nghỉ tầng 2.asset.meta",
+    "sha256": "e1ef8f323575693cb93e23951c45a88e3d617b8dee1c2bbdd49379e9481b8038"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Jonctions des volées Chiếu nghỉ tầng 3.asset",
+    "sha256": "dba292291feeeeb75b4f1e0e1a79dfdbb8715929cab4f4acb01ccc37f4b8a88e"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Jonctions des volées Chiếu nghỉ tầng 3.asset.meta",
+    "sha256": "844daa5ea52378c22a1d84711ff4d8a4bfc644f7d65f7df758ec7970b3a6bdb9"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Jonctions des volées Lối vào tầng 1.asset",
+    "sha256": "56c16bfa31d5556afda591e67981c5b29d1901c603dd1a509a01c40adee0b88b"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Jonctions des volées Lối vào tầng 1.asset.meta",
+    "sha256": "49abdfcceb52650f698bc8f2dfd01e60f6e243e8b7a4264d4e04ec74eb94032a"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Jonctions des volées Lối vào tầng 2.asset",
+    "sha256": "81183db42d4aa333c9165d59f6243eb53661643c552d3724dfd5bb592d65b970"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Jonctions des volées Lối vào tầng 2.asset.meta",
+    "sha256": "bc1122c87357b76c3cc58908679c8850d88b0a5d6260925d716556491ec5a969"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/LAB • Linoleum 00-0.asset",
+    "sha256": "0656ab1d9a1b29c11688178877632ee5d4dee25549ea07a46a7c6ad14a3e4397"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/LAB • Linoleum 00-0.asset.meta",
+    "sha256": "1bef6fc2e2cef716c8b96e5b0021f63abb8feb3d5df847b92cdf091c447ea266"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/LAB • Linoleum 06-0.asset",
+    "sha256": "8f083de9f58f4b249145aa2f1f58ab7b7762c7c5edf829fdd5b718f326e1b5f6"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/LAB • Linoleum 06-0.asset.meta",
+    "sha256": "063c4c9be436a48ebaa8d3a95ca3a412b62b624db72094e55807b1181210bfa4"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Lòng khe kỹ thuật.mat",
+    "sha256": "70d0417025f0de7db42938fd1cce62a4a258036b15b3accb77e72286282be273"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Lòng khe kỹ thuật.mat.meta",
+    "sha256": "3905270d387a75916d5f6efa5edca7b6e4b5b629f8d755d8b741ebda398a5d35"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Sảnh chân thang và khe kỹ thuật Mặt trong khe 1.asset",
+    "sha256": "b97e6865c731372fefe4ba941f6ca1b280dfcb3d228b412beec7488bb6665df0"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Sảnh chân thang và khe kỹ thuật Mặt trong khe 1.asset.meta",
+    "sha256": "7851fa161f878aa1e64b594396e94f665b2fbc42a8ec7976be46385975d48e99"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Sảnh chân thang và khe kỹ thuật Mặt trong khe 2.asset",
+    "sha256": "c4db26ac3d35cfa95706f76cb0725844af8636d91ecdc176a8fb18970d2275f7"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Sảnh chân thang và khe kỹ thuật Mặt trong khe 2.asset.meta",
+    "sha256": "246bd9008a826e419ed5e0769c890195068e224ef0171f52b4e2efc35f0d43e6"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Sảnh chân thang và khe kỹ thuật Trần sảnh thấp.asset",
+    "sha256": "2b721749a2c08aa156ad50240ebfb6e34175848fe5f18d7e3b6c9888a7b35e8f"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Sảnh chân thang và khe kỹ thuật Trần sảnh thấp.asset.meta",
+    "sha256": "2f9acc4652e824f65eca63180190c03020cb46e7350902050a6e48e80c047133"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Sảnh chân thang và khe kỹ thuật Vách sảnh thấp 2.asset",
+    "sha256": "8150bd4101a44de26ba195c9134657061db9e85c373d7d0a12c9204158edd1ec"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Sảnh chân thang và khe kỹ thuật Vách sảnh thấp 2.asset.meta",
+    "sha256": "0ce817c90c3c282f3d41f3369da0b885e3132503ef72f3cc447e1bacc3fc942d"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Sảnh chân thang và khe kỹ thuật Vách sảnh thấp • phía phòng kỹ thuật.asset",
+    "sha256": "2ec1ce36ab47d75161712636ba3f39389cbe7b8cc651fe2fb98ffae0f5d29566"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Sảnh chân thang và khe kỹ thuật Vách sảnh thấp • phía phòng kỹ thuật.asset.meta",
+    "sha256": "9d6027e9b03b49a8aa6b7e1aa015a5ffe246dce7703ab94b6a7d0b237703691b"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Sảnh chân thang và khe kỹ thuật Đáy khe.asset",
+    "sha256": "8fb0190132b223680b3cef8700881b0d3e3fc6033e1f27ace81e75aa0d129ca2"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Sảnh chân thang và khe kỹ thuật Đáy khe.asset.meta",
+    "sha256": "303799152d6e9b1f0ac5f1818ba9abaf75b14360aedafd8ff125489c44f5c48e"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Sảnh chân thang và khe kỹ thuật Đầu khe 1.asset",
+    "sha256": "515956defa9eee1cda790ee51a13e013b465f359370b25b422a2874a47450367"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Sảnh chân thang và khe kỹ thuật Đầu khe 1.asset.meta",
+    "sha256": "0b294a03cc372b21d3ee2d6a2648cfc2a28bb2e7a2eda016d425f2e638aa4f80"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Sảnh chân thang và khe kỹ thuật Đầu khe 2.asset",
+    "sha256": "46079422497c3f064c527ea81d49fbe373b7deec43cffc34813294819639afbf"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Sảnh chân thang và khe kỹ thuật Đầu khe 2.asset.meta",
+    "sha256": "aa3603c0d7b9de91a7f79389fd8fc0b52546703d6896168d3707233e8afcc85d"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Tầng 1–2 Mặt dưới bản thang.asset",
+    "sha256": "023a8ae9e50510196cc487c2d9846a12e59690c094a40c09ed3f91bd24dd4ebb"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Tầng 1–2 Mặt dưới bản thang.asset.meta",
+    "sha256": "f28db4db69d89ca38d487671624286c64f3db0e7085d3ca0834985b8954fe2a8"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Tầng 1–2 Trần dốc kín.asset",
+    "sha256": "5d78bbf25822d5e43a44a45ddc23d71a3b55d328018ac25cc5ed71013972a0bf"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Tầng 1–2 Trần dốc kín.asset.meta",
+    "sha256": "096f28e8e720edc64e9c0359258634a94cfe3cf7b7114ce8e177cbf06ea31de8"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Tầng 1–2 Vách dọc cầu thang 1.asset",
+    "sha256": "008223fb64aa9914a975a172926a3965881fe707946338c0774efe366ce41612"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Tầng 1–2 Vách dọc cầu thang 1.asset.meta",
+    "sha256": "8c6f1d2ff65492c498ea50adf8eaf3f490d591b599e2f1c20bb767cfa7ad3820"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Tầng 1–2 Vách dọc cầu thang • phía phòng kỹ thuật.asset",
+    "sha256": "4ea6d335772a13104f58272270a867cd7febcbdb37f7c96ccaa80e2f8e454aed"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Tầng 1–2 Vách dọc cầu thang • phía phòng kỹ thuật.asset.meta",
+    "sha256": "67719458033b57e1876cc6b77fa768c4ebfd2758e32a59265587bc985c95b293"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Tầng 2–3 Mặt dưới bản thang.asset",
+    "sha256": "1ff71615674be31e7f197a0a4b6994ae275add1ea9f060b827b2652391fade1c"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Tầng 2–3 Mặt dưới bản thang.asset.meta",
+    "sha256": "b74b46c878cabb799d2b27e45be136c698ecd41d5185699ac12b2648fb1f6944"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Tầng 2–3 Trần dốc kín.asset",
+    "sha256": "667d35aabe88605e1d7af83111525b33adf8847c7fa7d1cd0920e89492c6f2c2"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Tầng 2–3 Trần dốc kín.asset.meta",
+    "sha256": "382ede9ccfcc89d201cf0b42faf59debe8ad63059d9957772a1870981631a28b"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Tầng 2–3 Vách dọc cầu thang 1.asset",
+    "sha256": "7149739296ae5053751dddae576f1c2c2799d0a20debf2cfa42c7e5d52e31768"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Tầng 2–3 Vách dọc cầu thang 1.asset.meta",
+    "sha256": "3ac1c7a1d380aed19d621fa90473d119a4c4b6134ac73a49740a60c42489cdcc"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Tầng 2–3 Vách dọc cầu thang 2.asset",
+    "sha256": "d55f0e70aeb05334b69a7285a24167bacda52299f19484225c3580b3cda69298"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24/Tầng 2–3 Vách dọc cầu thang 2.asset.meta",
+    "sha256": "06ab7f406e4e68004047c2374be6d3abb9c2fe6213012b43c583d32ac867f9f7"
+  },
+  {
+    "path": "HUS_Escape/Assets/_Project/Materials/V24.meta",
+    "sha256": "3b878ab21a149a75a37d1046419a4cca1b46c801b9c651bc760963dee5db2fa7"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Fbx/HumanM@Fall01.fbx",
+    "sha256": "8acaa4d4140563a3cd2fbb670dfbd63600ced4a034eb03edaaa67fa917757d4a"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Fbx/HumanM@Fall01.fbx.meta",
+    "sha256": "47f41fbe1db40dec3792d4f99b50a29e96cc1d7c3cae68c73ec7d9817ace9ac6"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Fbx/HumanM@Idle01.fbx",
+    "sha256": "39ccd21d52c157ea2c75096ce9b717271880f0300da4e7d010a272d9f731b9be"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Fbx/HumanM@Idle01.fbx.meta",
+    "sha256": "d151e6b92a521ba3ea30be4bceccefa4e4eb6260bd6f15dfecb29f5061b5881e"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Fbx/HumanM@Jump01 - Begin.fbx",
+    "sha256": "cd7a551569712db520d6ec212a20592b6559f92d9d54dbcb9093e438de5e0c1c"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Fbx/HumanM@Jump01 - Begin.fbx.meta",
+    "sha256": "69704d482b1e4dfd412ab7633a14c135eefafde9984fed962b6f24f2d3b08a1c"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Fbx/HumanM@Jump01 - Land.fbx",
+    "sha256": "8b05b3f6687da1911f07c7abf5bdb72fe2841a626e2b5acac1329a6ee3ffbb96"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Fbx/HumanM@Jump01 - Land.fbx.meta",
+    "sha256": "72a51524e98b8aeebb6265574f887e0a1cfb2215c886c29baa53da0e44952088"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Fbx/HumanM@Run01_Forward.fbx",
+    "sha256": "e7de08077e783d1f79975daed8b21e26c28e2e3041d6b1d8992ebdc13ad5841b"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Fbx/HumanM@Run01_Forward.fbx.meta",
+    "sha256": "711568dd972b275c39e20822a4463d73248f320237099b1c28b1604ff0b7ea23"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Fbx/HumanM@Turn01_Left.fbx",
+    "sha256": "c5b1184be14f7d721a67d229e379dc122462e64eccf8197f8fd02ff1375b793e"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Fbx/HumanM@Turn01_Left.fbx.meta",
+    "sha256": "7faa46d7055881ceb4d4d42eec45adc333a124cc6d65b266d40db28aa6099cc1"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Fbx/HumanM@Turn01_Right.fbx",
+    "sha256": "d4ddf39abbe72b4f92c58dad8e4abd9081b7f16459d28389ca18ccf15b2efdd6"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Fbx/HumanM@Turn01_Right.fbx.meta",
+    "sha256": "21a21673ead822efbcd087b5ece337f41fe5a344547477652f3ef9c7422d322e"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Fbx/HumanM@Walk01_Forward.fbx",
+    "sha256": "80e14453a1d725a2b4d17c54757d5f8ef038105309c1c95ec2647f5e07c434f5"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Fbx/HumanM@Walk01_Forward.fbx.meta",
+    "sha256": "8262e46dafd6e322f0ad46f97e919c12ad5b4c3324513184bce1a119c4ec23c2"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Fbx/HumanM_Model.fbx",
+    "sha256": "88fd0684f0b3331cc4056b2ddafebf506d52c21c32e18884fd28214c0a8d75cb"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Fbx/HumanM_Model.fbx.meta",
+    "sha256": "d96962148e3a02b732d11366e44eedda918e90e83d9d0efb990e02ef2948d1c4"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Fbx.meta",
+    "sha256": "6df005b11ce55a03279c03d6fa278ec8564285c2cd3215d23f0c24078d27cd62"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/HUSV12Vendor/3D Models/Animations/Basic_FreeMovement.fbx",
+    "sha256": "5736f144e78418dd47ecede7df042a21197ab87055ac228c2c9a60a13a8c7196"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/HUSV12Vendor/3D Models/Animations/Basic_FreeMovement.fbx.meta",
+    "sha256": "5e64ed87e80a007eac4ca690903bf2cc1fedadcc13dc8a67e16797c7fe3f1ec0"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/HUSV12Vendor/3D Models/Animations/Basic_StrafeMoveset.fbx",
+    "sha256": "27397cc6966c4df6ee028088e52f5e817cfd7c1bd03112c21d1ade68b7af2a1c"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/HUSV12Vendor/3D Models/Animations/Basic_StrafeMoveset.fbx.meta",
+    "sha256": "1b589e055b8a76311c5bd5f509afc274479cee208b2ca4e0205d6e436491d9a9"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/HUSV12Vendor/3D Models/Animations/Falling.anim",
+    "sha256": "a8144d39db80c9c9aa1c2bfe2decbe46e0e20ae7b64299d3196865dd301ea632"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/HUSV12Vendor/3D Models/Animations/Falling.anim.meta",
+    "sha256": "9c4c3d1bcc27bb27994d268c2a68134a3658fae08310c674879abb3f0dedcccc"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/HUSV12Vendor/3D Models/Animations/Jump.anim",
+    "sha256": "25f1734bfd5f44dc86dfd6a870cb800fd501ee95205dcd2d59f82d4f1a812fd4"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/HUSV12Vendor/3D Models/Animations/Jump.anim.meta",
+    "sha256": "11758f03b71c95d1700ead69a977cad8163e7c32d3dfd5cada93a730a80c9c73"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/HUSV12Vendor/3D Models/Animations/JumpMove.anim",
+    "sha256": "77e8c837a9ede499775aff47c9ad48dcd83886f397eba1c6a796b8c0b0e4f0f7"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/HUSV12Vendor/3D Models/Animations/JumpMove.anim.meta",
+    "sha256": "77f9d26bdbccfa6d556b9f299887ee063b53473b34608f88943818a775492383"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/HUSV12Vendor/3D Models/Animations/LandSoft.anim",
+    "sha256": "04886d2c5b55b3394661207f2a8751e4b92a87b30fbaef41444e6c9c065651d6"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/HUSV12Vendor/3D Models/Animations/LandSoft.anim.meta",
+    "sha256": "485841e43ff4a31a842c66a413317c02fbbe7549efe686aa29390d9a56919d5d"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/HUSV12Vendor/3D Models/Animations.meta",
+    "sha256": "fce58ba7e8dee73502959b57f16564d9d49c5773be702cb656dcbe56f5dd7f13"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/HUSV12Vendor/3D Models.meta",
+    "sha256": "268752e5d3a7a3055a8091b6f227c5433260241d3d2fe78c207c3d9db5e4ada2"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/HUSV12Vendor/Scripts/CharacterController/vThirdPersonAnimator.cs",
+    "sha256": "fd3eeac3268505dc45655785ecca040307214e2eeeb5b13768323d5bf6c53a3f"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/HUSV12Vendor/Scripts/CharacterController/vThirdPersonAnimator.cs.meta",
+    "sha256": "bae0d4f959f2cfb525192eb14de79c3cb9cf0554bb0c8ac451cc8e8c15d83e14"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/HUSV12Vendor/Scripts/CharacterController/vThirdPersonController.cs",
+    "sha256": "41b12fd5556bf8b8bb9beb3f3f67653436c9c9fb48513f73b01c8a8dcd594404"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/HUSV12Vendor/Scripts/CharacterController/vThirdPersonController.cs.meta",
+    "sha256": "ae182428553de7bdd1a5d58b68f7932cd2c10073ec747f9478291b6be289c64d"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/HUSV12Vendor/Scripts/CharacterController/vThirdPersonMotor.cs",
+    "sha256": "ff3d7747e7acab71409652e117d448c5ca7a4656645251367a04f4ebd73d3e0e"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/HUSV12Vendor/Scripts/CharacterController/vThirdPersonMotor.cs.meta",
+    "sha256": "0d8d107ee09b62ba8c849d8995e0861301b45cdec11da3b04fde9a07874ef7b8"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/HUSV12Vendor/Scripts/CharacterController.meta",
+    "sha256": "bc5631a7fa9dbe5c0835fb9665180b0b82334a41fb5263376e044c096363c65a"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/HUSV12Vendor/Scripts.meta",
+    "sha256": "d5158e711b64795b4fdb782c67b8f7a835dc0a6c0d70196a18ebf8b332428e31"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/HUSV12Vendor/V12InvectorGroundDrive.cs",
+    "sha256": "0e4288bdfd28ae29b9b7a325321115690f7a10422b7b168516bae16e62fcd7ef"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/HUSV12Vendor/V12InvectorGroundDrive.cs.meta",
+    "sha256": "bfc81dceb55cb8ce9214b5f14245fc32aea4a366af5a7cb01d76a5f54b6e6187"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/HUSV12Vendor.meta",
+    "sha256": "474b68c2c4b2741472699cff5982749e2b27a88e882c09126488a7feedbd8f83"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Resources/HUSV10/Locomotion.controller",
+    "sha256": "92168ed6c5b43740158312e917c3b173df3b473c3495abf5f2492ddec6cdd6c0"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Resources/HUSV10/Locomotion.controller.meta",
+    "sha256": "960e3720826c438eddc289c0b16ee9a66eb8b5c064c4867069d077b322f9e4d9"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Resources/HUSV10.meta",
+    "sha256": "ce8f7f34298e39c6ddfba1d27f81b4bc4ffd9bd125a3ebae675783c61d71b0b7"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Resources/HUSV12/Locomotion.controller",
+    "sha256": "41014c13909df2ad82cecdc076a2cbb59bfea33badb53af2633919a8bf3b2a44"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Resources/HUSV12/Locomotion.controller.meta",
+    "sha256": "d1615bef6c9b5a519ad72fb028d6500d611bdbd51639dc23dd9adb9756219acb"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Resources/HUSV12.meta",
+    "sha256": "5644cb329a28341aab57969dffd96c4aee5a2e4717f2d8d7a8aa3f9be411878e"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Resources/HUSV13/Locomotion.controller",
+    "sha256": "8c734d95d26f17ae1d978adf0855c181e8bcb38b4c6422eaca4402d0c6a327e6"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Resources/HUSV13/Locomotion.controller.meta",
+    "sha256": "04cb7ff49b39ecd1ed316095521d34901bbde3839631f063f0abcf9f9da7af5b"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Resources/HUSV13.meta",
+    "sha256": "3edd140efc617334110ea54a9ddffb1b71733cba92f928c4a482e441696c639c"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Resources/HUSV14/Locomotion.controller",
+    "sha256": "04710c5a09135adbe15503647562e05bb875efc5c35b228ee547f1e722fb3cd1"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Resources/HUSV14/Locomotion.controller.meta",
+    "sha256": "0094c4d47d4ebfb49ebc83ccaf2ec0a06de61b47fd2d4a36497b19e7148fc6cd"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Resources/HUSV14.meta",
+    "sha256": "c6e0d3d4e8c2af45f755328da3aa5e9d05c272f2a7ecc68bec919bfb786a5478"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Resources/HUSV15/Locomotion.controller",
+    "sha256": "7b51981774579d15d77f80e6e6de4fac96ee2af2b339bcef2ef5724c3b44f3cb"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Resources/HUSV15/Locomotion.controller.meta",
+    "sha256": "4c860d59abaa840c0c9492d4b67d4bcede49ae6551c2a22c41a0194b137934a6"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Resources/HUSV15.meta",
+    "sha256": "9e4043aecea30574d7d5594a9c7a1926e9c56b5781fa2efcc382df1cd522b884"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Resources/HUSV16/Locomotion.controller",
+    "sha256": "f28564cd02be82230f94faeabd47ab7ecc2444dee7bfae84b4ed354e721173c6"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Resources/HUSV16/Locomotion.controller.meta",
+    "sha256": "2286f708c5ee353483c23425dead9e3760c8a1293adf7b1c5be772269c45eacb"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Resources/HUSV16.meta",
+    "sha256": "2cf2ab68934a18fe547b1f00fd2a5868aeaabdd9ef64bfdda06ef601701c40d3"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/Resources.meta",
+    "sha256": "d08a619dba0c820ce0d9b23fd21080545a6c3ed3c235ae9d4813026e28040efc"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/UnitySprint/DefaultMale.fbx",
+    "sha256": "982c696aa21e5c9df28881abc481fa7939dc00a4b1ae3c42bc6e786ad4a387e5"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/UnitySprint/DefaultMale.fbx.meta",
+    "sha256": "e24e25ea9c5855ead167947ff1bd8733787433e3ca58de11a5f0ee0253fbe4fc"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/UnitySprint/m@SprintForwards.fbx",
+    "sha256": "95c6728b2b72ae3803730d722bfc4bc7b7b94b4a13a095306c2de09550793a42"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/UnitySprint/m@SprintForwards.fbx.meta",
+    "sha256": "b25400b3265c24e5617f08052d8b58e47fdb1b9bc733daba9853cba7a80644bf"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/UnitySprint.meta",
+    "sha256": "862e5aece1dd02eb9a52bbb1d94916d200c317e15076fe08af4ffbcbed72ed81"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Carpet ride.anim",
+    "sha256": "48fd7bc338b5f53b117a368dc0327476a4f71bce272c1293d37e18eac2cce8a5"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Carpet ride.anim.meta",
+    "sha256": "7eb0482a7eb27a18c6389180cac2c2675c4a83de7336d1919c43375a7ec5a11f"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Gadget Upper Body.mask",
+    "sha256": "4fe021267a04c86374f78633204404529e68f1444997ae0a0fff07b657a2cc8e"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Gadget Upper Body.mask.meta",
+    "sha256": "c495850553c6a67dcbeadf2f9df14c82715800f0565c47e6d6ba064506d15bf4"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Quaternius/Battery hand movement.anim",
+    "sha256": "280009e57654f72e6e0eb61d739b103125cac1613a2b8911b139fbd3a0eef67a"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Quaternius/Battery hand movement.anim.meta",
+    "sha256": "7f92d7314a06e7574089ef7746cd207c6092d6ac9dd5cbc451a718ccafb30434"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Quaternius/Control hand movement.anim",
+    "sha256": "ada3e7e961c32b141a8a56238ea988e9c4f4eb66cf3953f400b8f0ad0111f1dd"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Quaternius/Control hand movement.anim.meta",
+    "sha256": "783a521f4c12c7c1d8d16b2bdd5c00ef3ec484760c388af543a062cf779f2140"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Quaternius/Crawl_Enter HUS contact.anim",
+    "sha256": "299be5fa9331e436820727d6e98259401cb3e938ed6770b8b2f3f8e71d9ec55f"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Quaternius/Crawl_Enter HUS contact.anim.meta",
+    "sha256": "4a9c881a5c578a52b954620de7ab3765b969f5755eb797a1fad98f15d7dfd707"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Quaternius/Crawl_Exit HUS contact.anim",
+    "sha256": "b98e235c52f7fda5acbd7c324fda2e85d5464e5afc44b32c8e8368b479c1e70f"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Quaternius/Crawl_Exit HUS contact.anim.meta",
+    "sha256": "adcce529f0a3770b0e5d16c95cb613e9874a9694d0c8d2f95acd897192eee6a7"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Quaternius/Crawl_Fwd_Loop HUS contact.anim",
+    "sha256": "75f892b119a475b0da7891616c2102fe4b47132e7637a3768672ff979ca13c5f"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Quaternius/Crawl_Fwd_Loop HUS contact.anim.meta",
+    "sha256": "407d07e617e86480bd048e24900966b8eb1c1236a5b0fb9ee77326cf7a99655e"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Quaternius/Crawl_Idle_Loop HUS contact.anim",
+    "sha256": "0b221b88e5f93c51c03ebcc35040887a084671d96e468a7aa2d8faafb6822d78"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Quaternius/Crawl_Idle_Loop HUS contact.anim.meta",
+    "sha256": "8a29915ff28facd1912e18d7bb727c860c0e73d6804d2d1e39cae51fa190da26"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Quaternius/PickUp_Kneeling HUS contact.anim",
+    "sha256": "d2080e6b1494dfdb302f5060100fd4d8f8543124acc5c195205c0b2cd5da13d1"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Quaternius/PickUp_Kneeling HUS contact.anim.meta",
+    "sha256": "54a6e5fbcc75ae6936b2511efba396c7b00dac3a7168bb3189090b5a548cc10d"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Quaternius/Q13_Crouch_Enter.anim",
+    "sha256": "c1946faee39c7e77caf38c085210c791ef0cf17c3ddd548bb953fd3c1baca8f3"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Quaternius/Q13_Crouch_Enter.anim.meta",
+    "sha256": "8d19bf615e7361ef5983cf7a980b9e4f4bfa1b556d6e348ae534f8db9894686c"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Quaternius/Q13_Crouch_Exit.anim",
+    "sha256": "ba19a3137d5e1792c8b28d80e64e22e774dcf994b49e0dbc77a5eaa6cc280d7b"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Quaternius/Q13_Crouch_Exit.anim.meta",
+    "sha256": "a2f755bda09ee85b0c5d36b1ff4158c7e8b15a9edc637a9dbe8fa08553f6658f"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Quaternius/Read document.anim",
+    "sha256": "0fe88d48ee14178a3453df212a1b9ab619d83c2c6e7138c71902db4d6fce5b8d"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Quaternius/Read document.anim.meta",
+    "sha256": "c9049818716ee7203d482e4486496c491654428a78a9f724a67d1f25393a4022"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Quaternius.meta",
+    "sha256": "eb92b6f1986c77459e6d4ef1d9bf5009e37ee295ff2f8664d5e8a958f19e3006"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Soda 13-09.anim",
+    "sha256": "7d2eaca55e80c0ce3d9731375973c2d275b3f79bfa830007c042d7bb0aa5dd19"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Soda 13-09.anim.meta",
+    "sha256": "147793f76b36ca00bd383c36c9ea7db1ace841b37713cdd008ee5f10b2c44bcf"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Throw 113-24.anim",
+    "sha256": "2b78fd797d26c93c03935d33839fd5cb033bb0e342f847ebb89dd84f8a468b22"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions/Throw 113-24.anim.meta",
+    "sha256": "6f2230f26bdde6e0a86dcd278a051d26b7fba9d633f8e0454ee46bcac8da762b"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V13Actions.meta",
+    "sha256": "2548a506e63cf21ccdd1c58923f38f60a61aee1c75086242bb0cce4d8c70d8bb"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V14Actions/Crouch Hold.anim",
+    "sha256": "86cfea84b70eb7c50fb7d901bf15da147fcea7be8d46ed7c4f86c31ab4e48ff7"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V14Actions/Crouch Hold.anim.meta",
+    "sha256": "242addfc05e2681ba68b36793e1454ef3f1191eadf300b54df4eccbbc3c20dd8"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V14Actions/Door right reach.anim",
+    "sha256": "efc379346e746e06250244e5e92e3879ff3b54a45bc0f3bd8618fca0deff3f62"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V14Actions/Door right reach.anim.meta",
+    "sha256": "42bb175608e31df875ece2554bd74d437706a6932b60ce08cad7b831fef9664b"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V14Actions/Right arm.mask",
+    "sha256": "4ace1a6e0d9d1df8a4f8824cbbf4542b541e9647d6a152a430dc5550ef06e113"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V14Actions/Right arm.mask.meta",
+    "sha256": "1dde5053adb931cc2e7d6303b1d84c2a78252f3d043228c05a85bad4a256c6ad"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V14Actions/Right hand lamp.anim",
+    "sha256": "f88bb4f8dc14c3e690006985dd248328f05b3f644fd8830bdf817ae3f3c55173"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V14Actions/Right hand lamp.anim.meta",
+    "sha256": "fdaddfa92494d2e05d7654b5265a03e789a4ae6dcf8d2efe35a29a7406de177e"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V14Actions/Surf Boost.anim",
+    "sha256": "863fd50a5fee32effd647872a509b017f061e331c8775d29137ac588f6486892"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V14Actions/Surf Boost.anim.meta",
+    "sha256": "8e28a7d5547cef046e7bad30a236906317d8b79a4aaa94914161b95c9a2ed802"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V14Actions/Surf Fly Forward.anim",
+    "sha256": "e7651c5b6c0b20ff8aa2da90330a6a3a1be0f484f7f3a0b5890fb34551991a62"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V14Actions/Surf Fly Forward.anim.meta",
+    "sha256": "a293c52b124525b975172fb49693933065617b3d0325c5f45fb4b6cf6de83f2d"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V14Actions/Surf Hover Idle.anim",
+    "sha256": "6ab845f8ffe364f39f4cb4eb8b07a9acf687e3c23b459a833f0da252daaf2a89"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V14Actions/Surf Hover Idle.anim.meta",
+    "sha256": "35da19be696643bf267c91aab63388d839723a150aa820aeeffecc452055f854"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V14Actions/Surf Landing.anim",
+    "sha256": "6f683d49e592857588338a11de01b0d32c4ba9c41f94d2d32433e32c8ae769f8"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V14Actions/Surf Landing.anim.meta",
+    "sha256": "b732b48375d4d28788c032abfe810665ce5957a02531d261b5fd19a36db61775"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V14Actions/Surf Turn Left.anim",
+    "sha256": "44c76156a7fbee1a06c6670a0f253e9710450406c0112e370aa57164f3c8ddc2"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V14Actions/Surf Turn Left.anim.meta",
+    "sha256": "816972d263c7048d10aec79ca8346577fae3fd64c71af1a30c5cb46876f8f0b3"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V14Actions/Surf Turn Right.anim",
+    "sha256": "ba5e6bc87385fbbebcd8a1e5a073a7b491dee0e0f0f0cacd8f46bf55fec65a4d"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V14Actions/Surf Turn Right.anim.meta",
+    "sha256": "7638ec0d63a8d62ff70e99ac403fcc8d14bc41c924570d4c17dddfe47d21cb3f"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V14Actions.meta",
+    "sha256": "3e65387494cf0a369d2a0bb4fa9b5f73a126d585b6b38315aa4edc488ed2ba8a"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V15Movement/100STYLE Crouch Idle.anim",
+    "sha256": "fee64f5742f1db5cc8b33af71816731f96684ab4fa3646270655798c1f6a5a41"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V15Movement/100STYLE Crouch Idle.anim.meta",
+    "sha256": "b08cec17c9947eecd5e3c99b5b586ce2141c0acd01fa1a428ebc895786c9aa90"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V15Movement/100STYLE Crouch Walk.anim",
+    "sha256": "53eaab7d7ae2cc6f5cf380e4af7929332b2abb2860c0449d1abb0f7138ef0cfe"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V15Movement/100STYLE Crouch Walk.anim.meta",
+    "sha256": "6767218e7c1a6936b9170a4b057fb39cf0029d77c4566e3dbd4110c63b769691"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V15Movement/Nimbus Boost.anim",
+    "sha256": "16b306c298a88b3c8d42b279da937eb859b932683e196051e28102ff71efca71"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V15Movement/Nimbus Boost.anim.meta",
+    "sha256": "74f2ff35d11e5df1c50563b8a2904b5c2ec8c2aa16a5ffd3820aa7e141575212"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V15Movement/Nimbus Fly Forward.anim",
+    "sha256": "02e24abb1b68c9b5a00be41a85981e0f8d9b8dba8b005ccc2d5b362ba53f9e3a"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V15Movement/Nimbus Fly Forward.anim.meta",
+    "sha256": "545c0496ddbf93658147167e2dd43a2f7354f9c448346fa087e0f15c504a3b07"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V15Movement/Nimbus Hover Idle.anim",
+    "sha256": "6f2f83ffdccf9e72f9365a42e17769207a97afa48b6349abd232415dbbacb555"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V15Movement/Nimbus Hover Idle.anim.meta",
+    "sha256": "94221bcae0c24ff63704b0ee8ba3c6527d3023f5e984a372ab7ad87fa1a4a48c"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V15Movement/Nimbus Landing.anim",
+    "sha256": "e1147e520fb9cc0b536fe3cb7016ec271e4fbcea24d270327e7c3d9dc47a5d8a"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V15Movement/Nimbus Landing.anim.meta",
+    "sha256": "3507f51c3a1b4d74010bd62ab157b3fb7cf3695ec3042b6082f98828823d4029"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V15Movement/Nimbus Turn Left.anim",
+    "sha256": "493bea8bff24b1c0c3a2b085531b9459cd53d5c0fed5ee387e05602698874f69"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V15Movement/Nimbus Turn Left.anim.meta",
+    "sha256": "521ef93317f252c25d830fa15d979cec50ebad8eff99a17892ab15d9dba46939"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V15Movement/Nimbus Turn Right.anim",
+    "sha256": "8007e94d2ae71aa9e7a6a3a22b790f11d0333f41b4dd8103067cf4446320afae"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V15Movement/Nimbus Turn Right.anim.meta",
+    "sha256": "e520dacbe66da518f332befa472cc8e694c7bdaef5beb2dd60f352220450b31e"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V15Movement.meta",
+    "sha256": "98a2b08a83d12ef9e7abc293296962d7d074465bb4fbcd6c3d50fae52ed15bf3"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V16Stealth/Stealth Idle.anim",
+    "sha256": "cc1526dd70ccebb3032b9aed959a9ceede22fd30fae55fe26b2603cb5bf5a9e5"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V16Stealth/Stealth Idle.anim.meta",
+    "sha256": "9428241503d93548e6011ce2208d50e431c42c89621254e42548b2e8dbc48366"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V16Stealth/Stealth Walk.anim",
+    "sha256": "4891938e73caf71b3e82f4ca03a6695043ababd0a7087d7de59152ce31442c38"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V16Stealth/Stealth Walk.anim.meta",
+    "sha256": "24352088a54528d387d27350c145768ef33047afe4c76a64d093083a1a45d0e0"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V16Stealth.meta",
+    "sha256": "8064dd51eca153e434936e68fceb9d6997392da4676729807ac0a45e2130f0f7"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V34Review/15_Walk_And_Wave.fbx",
+    "sha256": "b573a92d4d62837f85d73ce9ecc091f300b4faca3001f438989dcffb2d6260a4"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V34Review/15_Walk_And_Wave.fbx.meta",
+    "sha256": "0480517fbebab54f0a4ab3b5ad1970d2d97709c93112bc596f4f21021effd8f6"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V34Review/17_Seated_Typing.fbx",
+    "sha256": "2c4b73f29f4b8ad5fd65783294e721e78121647c4f67baaf62e507f1e9671279"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V34Review/17_Seated_Typing.fbx.meta",
+    "sha256": "a442be7f59e07f6c35fb4c2a3aa8f27cbf9be7c1a18648f217369a117effdb5b"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V34Review/18_Seated_Phone_Texting.fbx",
+    "sha256": "8d5469ae29759ff3636d04d6a41c1a814e3da9d2ca0028a231693e75b2ae1c98"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V34Review/18_Seated_Phone_Texting.fbx.meta",
+    "sha256": "5b9231297877b826f29105c2f2e86098c00fa44389ed4a4e7d740c7800f079f3"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V34Review/19_Seated_Conversation.fbx",
+    "sha256": "c340c8889721cd49f6df6e87f8f9fee8d38958d80062f113def1caf595579db0"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V34Review/19_Seated_Conversation.fbx.meta",
+    "sha256": "ec84ac27ff1c797795267523d80b802da3c575d5c628675b755db8c2224920c0"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V34Review/24_Desk_Sleep_Continuous.fbx",
+    "sha256": "f11ad2f792d1ef322206cdd0ce68725d8092087eb0153d3fc43c1cf2cc9fbf3b"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V34Review/24_Desk_Sleep_Continuous.fbx.meta",
+    "sha256": "2ee3d457afb5fe8e86b2d5036fa3970367dcf54411f34c672fdb0dd38692ccf5"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions/V34Review.meta",
+    "sha256": "896b1b5ba7b567afa3b90be25262692689f4aac7f6d558a3c4fa9732a0b789cc"
+  },
+  {
+    "path": "HUS_Escape/Assets/LocalLicensedMotions.meta",
+    "sha256": "0524a31fbc1e87788427633d4a722477de54c3ff210c4cbb5a4c41d1496fdf4f"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Prefabs/Standard/Chestnut/Leaf_1.png",
+    "sha256": "596e62bf89befa7d205b897dbc298dbe5782bcbcf01163f334c0c817168b0a8a"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Prefabs/Standard/Chestnut/Leaf_1.png.meta",
+    "sha256": "4fb2b49d5c8b1e111e58787ee9f585e9665560573e58331f320c22c0e8a92f6b"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Prefabs/Standard/Chestnut/Leaf_2.png",
+    "sha256": "389106f05d969b80c366b7c272207c5cb585ba841661f6440e6c3b4d4b19814d"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Prefabs/Standard/Chestnut/Leaf_2.png.meta",
+    "sha256": "c5c33284f4f92d2dfc1ff323e597987e5268f7ab29a2986571b4deff1f222635"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Prefabs/Standard/Chestnut/Leaf_3.png",
+    "sha256": "60e79b8a03b8f31aa4e105e74bd95667e60df27cc62dac2b92e941ac932a2ab9"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Prefabs/Standard/Chestnut/Leaf_3.png.meta",
+    "sha256": "fc59d2f2908b011970c5d7f1878cdbaa9b52fe2f42799002a22d7240daf886ad"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Prefabs/Standard/Chestnut.meta",
+    "sha256": "5d8a284a048f9fef3884f856a45209c8aec4ed16b665b8f762d77e82bec202d8"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Prefabs/Standard.meta",
+    "sha256": "48da813aa7def13bfcdd120c286328c6e2b6f1784a0f6f8a38e5c0a53aec2c66"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Prefabs/URP/Chestnut/Chestnut 1.prefab",
+    "sha256": "797452848fdee63665d295a8df56856126f506b3b0a41de3b22bfcd3139a0fcb"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Prefabs/URP/Chestnut/Chestnut 1.prefab.meta",
+    "sha256": "7ef45fe7f7c1b41a95b6ca16c4423f89c9331ec0d9dc4f23808e2a02952e14dc"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Prefabs/URP/Chestnut/Chestnut 3.prefab",
+    "sha256": "8a594e6c8842c722e5944c2b4e2588fee88385abda87b2abceca8518fce4a916"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Prefabs/URP/Chestnut/Chestnut 3.prefab.meta",
+    "sha256": "0fc20b52ee7f0721029355c9e4d042de40085bfc8b4690c2abf460fda9fd5448"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Prefabs/URP/Chestnut/Chestnut 5.prefab",
+    "sha256": "e95c9d758462083859c345f75f068b759c8e1544371c3d18556d8a3c1892abf9"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Prefabs/URP/Chestnut/Chestnut 5.prefab.meta",
+    "sha256": "b179c3cb0436130f9e5fbef619ee4945a584dadffc1a07aa7f9a19d2445f484a"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Prefabs/URP/Chestnut.meta",
+    "sha256": "c57753d3eb5862c713c2c4f2db93cf613ef6293a599b901221e19d600c47c74c"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Prefabs/URP.meta",
+    "sha256": "45e61d6f8478bd2a412edd1ae54b68e290ea51d616604ae5c51527bfc1a2eafa"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Prefabs.meta",
+    "sha256": "f882fea36ded6aedd5409de9013e5971f61d3e712771b5b80f090e85c84bdb69"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Shader/URP/Bark_URP.shadergraph",
+    "sha256": "b76de57f28799a1e32fd3d14bcb89479c813913584fbaa0886224c27abc46b0d"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Shader/URP/Bark_URP.shadergraph.meta",
+    "sha256": "f137ab4d5a0d6e9e48a86f866112785421e2562ce077a16581bd674ff930d431"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Shader/URP/Leaves_URP.shadergraph",
+    "sha256": "a16bb5aa7b1120df83614fe9fc59159f2a5f8fba824d90412f1a09898b66a003"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Shader/URP/Leaves_URP.shadergraph.meta",
+    "sha256": "ba244257066689dbc50219cfc4b9c7ec45fb7cbaa820f1553576521300d75f30"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Shader/URP.meta",
+    "sha256": "352a3b48ba02f5a4b83268d143bd56868ba6ebcc26a87997faa9a81af3512307"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Shader.meta",
+    "sha256": "05489ce4cc832dc8ef18ace9715f9f23c264679810e2be527d013bddd0c70933"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Materials/HDRP/Falling Leaves/Chestnut_Single.png",
+    "sha256": "8f0f375dba9aaa0216f530604fb2ac96348dc165810010efc09df54eb3f41ad9"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Materials/HDRP/Falling Leaves/Chestnut_Single.png.meta",
+    "sha256": "b1a80848026bad5b65c3de971dc9757ed6b21c36e4c445311193eb195709baed"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Materials/HDRP/Falling Leaves.meta",
+    "sha256": "6e36dc407ed26fdb5cacdd9f128c05a8268f4e9f9858de715ce377d166b2cfde"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Materials/HDRP.meta",
+    "sha256": "91d4eb7cc2d7fa95e9864119a7100092a61a4ac4798b4ae53d5ca03c05761bc3"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Materials/URP/Bark/Chestnut.mat",
+    "sha256": "ca1567583b46d268f957860c4ed8afbedd46be5008b60400d6caea576d02a779"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Materials/URP/Bark/Chestnut.mat.meta",
+    "sha256": "861b1e505bc69fef8f5b3a2d22cc9c97cf7247413024fb48546d7e18c3aee476"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Materials/URP/Bark/Moss.png",
+    "sha256": "e7cab624b91f10d2a46154cf050f0936b6544eba878cb3737cd716ae22c03b2f"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Materials/URP/Bark/Moss.png.meta",
+    "sha256": "ef3415177b33dc1d7f58f904e38e774424f9f5e7f8b9eda69af57af479fb1a40"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Materials/URP/Bark.meta",
+    "sha256": "172d9bf1c6e5a9a4b397ea0efd7b5501ba16a279213e4671433d4efba43bd03d"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Materials/URP/Falling Leaves/Chestnut_Single.mat",
+    "sha256": "cab3b3bd5405720882c1cd6ddfdfd1530a4129fc11ff0fb9b7ec971b3d4b300a"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Materials/URP/Falling Leaves/Chestnut_Single.mat.meta",
+    "sha256": "56f8b5a56fa2714350ef6100a2c966cbfe591c73fad609f99eb240e35856eb47"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Materials/URP/Falling Leaves/Chestnut_Single.png",
+    "sha256": "8f0f375dba9aaa0216f530604fb2ac96348dc165810010efc09df54eb3f41ad9"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Materials/URP/Falling Leaves/Chestnut_Single.png.meta",
+    "sha256": "da102b4e90d21a89055e5e13ae7a8e4a60123b35118237b8437aa130869ab958"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Materials/URP/Falling Leaves.meta",
+    "sha256": "83768f8bd40072aa7e9fd253669b3bdb14f5f2374977a2b176ccea9e6f98cb70"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Materials/URP/Leaves/Chestnut/Chestnut_1.mat",
+    "sha256": "af33dc536656962e1439d06ac22c8d95f46f476100ea31e66f4983dc697fda8c"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Materials/URP/Leaves/Chestnut/Chestnut_1.mat.meta",
+    "sha256": "b68d20d2fed1727513ee71109fdf0647f43e1a16a6264860d7e28092a22a581d"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Materials/URP/Leaves/Chestnut/Chestnut_2.mat",
+    "sha256": "1f3abf3cb04a00c9b10d192bcbd816df2a1f6eaed1130300f8f25723abc97456"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Materials/URP/Leaves/Chestnut/Chestnut_2.mat.meta",
+    "sha256": "5393d841fcb5735b1785214dc29407f63a97d9da51b610f1b06ac92d3549b7b3"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Materials/URP/Leaves/Chestnut/Chestnut_3.mat",
+    "sha256": "58f8ae21f38b74be3e9c239adccd2725a8a90ef672e81b7f63ab021540a394cd"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Materials/URP/Leaves/Chestnut/Chestnut_3.mat.meta",
+    "sha256": "43c9079c155ac76502bd74723f0868ed33e8796e72a14df1cf1c49f5f2b7bbd8"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Materials/URP/Leaves/Chestnut.meta",
+    "sha256": "65d6512cb903854b980c1674aa78f90122a667223307953ba49420aab8e1f2bc"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Materials/URP/Leaves.meta",
+    "sha256": "2f64ed296e73ce5fd3e63c52f20c12f7290715f1da729b75f665e2ac9bc6a81b"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Materials/URP.meta",
+    "sha256": "17d082c3be692a4ddd74767681a1598401cfecfc782818e4b9c4beb07248648a"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Materials.meta",
+    "sha256": "1526011fa8e9d675d1cea81ba4b425e7ff8ad76a2315f24287c22db3d273cac8"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Models/Chestnut/Chestnut_1.fbx",
+    "sha256": "f01a5a09d820bf2669af15ef55315f916b2ed7979804dfbcd47dc97fc331eee7"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Models/Chestnut/Chestnut_1.fbx.meta",
+    "sha256": "2e56604ded28e9d733d8ed58804b26aa3ce6792e67b37eea7fe8620b8c3196bb"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Models/Chestnut/Chestnut_3.fbx",
+    "sha256": "b295b38f973ccdc3b49783984461dbba111640ab1c2c1147bfed5217b04db3ab"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Models/Chestnut/Chestnut_3.fbx.meta",
+    "sha256": "f55cf6e7b0a8eafe7fd9fb0dfa7c4fb2d96e8cad5151be9a4a1a8d488f58a701"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Models/Chestnut/Chestnut_5.fbx",
+    "sha256": "5ebec9a725f93b7970a54c627e0b30ef884023cf68b73094eab89223f12cddbd"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Models/Chestnut/Chestnut_5.fbx.meta",
+    "sha256": "2d0a120ac222d5da7b49716bf27c160898791a723c0f967c32ffb5a1cffae183"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Models/Chestnut.meta",
+    "sha256": "aa3a1fc41498ffeddc6a33bc9ce9383d41c8912c2accf13c491f1e989f151023"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Models.meta",
+    "sha256": "ea195ccc8c895ba69cd052213ca273c4b5fecf02d87ac98573422268cf94085d"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Textures/Chestnut/Chestnut_Bark.png",
+    "sha256": "f5d6c60fd6176ffd4b1cf853a5f1aace879af5a66f8e077837438153a5db72bd"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Textures/Chestnut/Chestnut_Bark.png.meta",
+    "sha256": "7edec1e2bfdd84cf1584d34c94665a7401857f454cfea6b86bf51c8cf34d097f"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Textures/Chestnut/Chestnut_Normal.png",
+    "sha256": "cb83cca69ae3ef4d0f2e1a245844641f6e7cf2c44e589322e9e141702d73074f"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Textures/Chestnut/Chestnut_Normal.png.meta",
+    "sha256": "52cbcc390bf444bb2ca469637f885e5a7fe52490d2fcac05548c706bd984bbec"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Textures/Chestnut.meta",
+    "sha256": "cb4de154cb9ef8a33bca9c27976300678d7f5b1a113f6f2d244be138a4f3e60d"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Textures/Moss/Moss_Normal.png",
+    "sha256": "9fe6b15f9e696dd88dc5620ffb53cc7be7116c0746e28cc9cde262b2d96d33b1"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Textures/Moss/Moss_Normal.png.meta",
+    "sha256": "60294be747d4d092c9b7e52120134ab3099856a822730261b1d3bcf3afc0df63"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Textures/Moss.meta",
+    "sha256": "0f93b3fd5f2c1f03c5824c788997cadb4595c2c6a8b05c701d57ae02e8a4ee98"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source/Textures.meta",
+    "sha256": "5f558cbbc82a5b14b6cbb6c48b58c9508f725e8d8b481aabea7e588315ade7e9"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree/Source.meta",
+    "sha256": "3c2ca6c83f18708b596350823e6fe7b0e0188a5ad7409de135fb3454b5c86107"
+  },
+  {
+    "path": "HUS_Escape/Assets/Realistic Tree.meta",
+    "sha256": "2f5d5a8b0e646b9c544db72d061d046e6cd94c160dfa18969a60ba14d22ebf80"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/Base/Shaders/RSG_Lit.shadergraph",
+    "sha256": "5fc01ecbd6e9897b4842eb41f5904188eb8b24bdc24892db5408e851c617bd10"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/Base/Shaders/RSG_Lit.shadergraph.meta",
+    "sha256": "fb6d7235913e76272d462f6bd9458b7f0224cf7deada48cba1961d6c9c0c8448"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/Base/Shaders.meta",
+    "sha256": "fe61bd373991733f20bf8c1bc38a3d14d48bd8ce79fec6a6e0b6ec56e3751966"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/Base.meta",
+    "sha256": "0e9f9a745217db17f0b57e360e8ebc18edf552b9e240ae03fb30ca119d038173"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Materials/M_RSG_CeilingLightDim.mat",
+    "sha256": "9533348228b92462d80e525cb2b5d9bb35cd225612fe7048f661fab970d481f2"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Materials/M_RSG_CeilingLightDim.mat.meta",
+    "sha256": "184af3187f84fc49aeba22c629265de55fd9a42c40abb457becdb1f9a1205bba"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Materials/M_RSG_CeilingLightFailed.mat",
+    "sha256": "b539ee249cddb400d5d105af5ca82cd6ff0edaaa3b1abdb4fe23c16b2677bf07"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Materials/M_RSG_CeilingLightFailed.mat.meta",
+    "sha256": "11e5990616e964e039c3eb8fd24a5ba2e3a71a7f6323b95b3e555f14e1bc7e3c"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Materials/M_RSG_CeilingTile.mat",
+    "sha256": "f4dac1a552db454b1b14c85b729302cca8cc2632cd07d4fbe81dfad9161e50a3"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Materials/M_RSG_CeilingTile.mat.meta",
+    "sha256": "8c716f0ffcbc3443f490ee98a6a80cce95632c14be59508c050f4a09cc8846cd"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Materials/M_RSG_DoorClassroom.mat",
+    "sha256": "f471dc10a3883833e7e5dc59a4ceff5688df4461801b4373810e21f3863a7f3d"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Materials/M_RSG_DoorClassroom.mat.meta",
+    "sha256": "1f501630489a6e05e1bd86ae74e4ea1cb5a2823bda27abc94d36d76e0069388d"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Materials/M_RSG_DoorCorridor.mat",
+    "sha256": "e254e1ff345a374176f4a7f6f27d7afb6efe31514f80ca6318ec7f4e8c10907c"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Materials/M_RSG_DoorCorridor.mat.meta",
+    "sha256": "72130afaa9d5056d206847f09957bc40cc9e54f08a98232fe229b11f795cfaed"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Materials/M_RSG_PaintedWall.mat",
+    "sha256": "845ddbd3242794aff0edd01aa47cfb9dda7634c4e49cc58582e95e377984ad6d"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Materials/M_RSG_PaintedWall.mat.meta",
+    "sha256": "8e105e4170f6947f67d1052214c1fb758206413a04f0aac09eb6b7f786992719"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Materials/M_RSG_VinylFloor.mat",
+    "sha256": "1021c7dc3ffe6e62cb24018167d8812f8a96c065907b09ceafd39b13da46ded5"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Materials/M_RSG_VinylFloor.mat.meta",
+    "sha256": "0949916294d039364d352e4ac4a400d4fd2451d5000c40e7e3263c1de8844124"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Materials/M_RSG_VinylFloorWorn.mat",
+    "sha256": "9a27594e31632829501145f7808ccab329f2da6b0dc5adb3df432b6ef07462b3"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Materials/M_RSG_VinylFloorWorn.mat.meta",
+    "sha256": "924f205629765098472cdaf2d6b02174f285fa9b59568ff8bdb181a7857c6e05"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Materials/M_RSG_WindowGlass.mat",
+    "sha256": "4dce3913f56bda9efcfa81751fbd647da60d79bb5a7bc7a9e568068c57d955d0"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Materials/M_RSG_WindowGlass.mat.meta",
+    "sha256": "7a1bed9544c7c41cb1a09e70683397c6f745e58f378f483be68f4f79b146e798"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Materials.meta",
+    "sha256": "b1defa71cff0583e68b05707b7b97d30851ad073fe4e154f86b07fc8ee5afb36"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_Baseboard.fbx",
+    "sha256": "16fcede859e05c28e3a2c3e4955720f1b0bfae2413191e7b138c8905337b122b"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_Baseboard.fbx.meta",
+    "sha256": "49c2037381363a628d1a99a872a4fcd2054a81f864d66b27da875823bec7a7b0"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_CeilingLightFailed.fbx",
+    "sha256": "b2486ff8c0a6532c0526e1c32da245fb237340263cc6a86b78a91bdd09554a4d"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_CeilingLightFailed.fbx.meta",
+    "sha256": "a27164c1ee7cbf67e74223e688697e9759785bc54eba6924b76b26037fe53509"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_CeilingLightSeal.fbx",
+    "sha256": "ab15ca3361f5531ca21a3f5cae6c7a015e44374036d70be7d4ae99460f6523b5"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_CeilingLightSeal.fbx.meta",
+    "sha256": "01effad9201ec4c9e72a1e893aeb6c28d848d04295a5e6ec6543b94dbaa61d1e"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_DoorFrame_Classroom.fbx",
+    "sha256": "c705202d84bc0091d3ed80bdacedaabc2c1aaee74c4d5e23ead4132c7920ad07"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_DoorFrame_Classroom.fbx.meta",
+    "sha256": "051546296bcee8653411ff71622078c2a1a4cecfdd02c1c7b831f4f6d2e7be10"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_DoorHandleBack.fbx",
+    "sha256": "80e9f0705f64ab0e01e32c33845123eb3e7a45a352e6a00fe6ac1c0c4213de6e"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_DoorHandleBack.fbx.meta",
+    "sha256": "34c538bf7dc7ca62084ceaf5e0c5fe634708b7f105d8a71ae73a9c974d2f8d28"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_DoorHandleFront.fbx",
+    "sha256": "b4fe9e346796cd2f2f6a0336bc082b4f29207e3661931e6a13f5a164e9f253be"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_DoorHandleFront.fbx.meta",
+    "sha256": "5e6ab9a4bba6b597901255259f2f0172e7a4640ec74950e49abff7fe8b122c4c"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_DoorHingesFrame.fbx",
+    "sha256": "8757186a5c644ec6fc1e8f86e5e45d0bcbbe03bf669936fadc58e87fe5a128a7"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_DoorHingesFrame.fbx.meta",
+    "sha256": "798f6381b72b91a6933f7d8954dec33975f3b8cf13b0f82000a1a815b8dfa8e2"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_DoorHingesLeaf.fbx",
+    "sha256": "4eb70400307354e86263da1f57bffa0d03b7a23ca60505739f401491022cc2b6"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_DoorHingesLeaf.fbx.meta",
+    "sha256": "a26860c8430e1dd8741c4d151d6cea88fa85e2567fc2b4a860b9e19d73665dc8"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_DoorLeaf.fbx",
+    "sha256": "caeea8c55f62497d513cb183152f5bde712e7bff2c084d2c686300f78dfdd058"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_DoorLeaf.fbx.meta",
+    "sha256": "a4ef2c9246135026c9bcaa8241333c71fce422fb5bdb1c5679bfcb351b2e1a63"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_DoorWireGlass.fbx",
+    "sha256": "b78deb3a8f88efc1c00aa15c765706514e0630c3f83a66f3af0fad268235af84"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_DoorWireGlass.fbx.meta",
+    "sha256": "ef33e3a46fc4ab1350aa0bada38889c8961ea985ed18528efb5afc33b3614698"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_Pilaster.fbx",
+    "sha256": "39af88fece3645a531c5c23139f3d49e0c97bb265330e2bbf5f970bd6dec3d85"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_Pilaster.fbx.meta",
+    "sha256": "da74b3b526153841e9bbbf7e905220434021ad2b4ef7ce62f73d63d1a3fde67f"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_WallHalfPanel.fbx",
+    "sha256": "e4f1601366eb66961db2fef25e154917f4133cdc1df82682b3b08835bfcef76c"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_WallHalfPanel.fbx.meta",
+    "sha256": "ec09ce14e589137161e393d0673e59bbc76f03a2814b70e2b22a0f33718961fa"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_WallPanel.fbx",
+    "sha256": "abab5805273b71bacf3539e06ba78e1377ef89271741dacfa65f0e4cd52ff786"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_WallPanel.fbx.meta",
+    "sha256": "7f91ef9c9e29bbf39a947babd19c9b15a8206ffc97f160105cbf75a40280e95b"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_Window.fbx",
+    "sha256": "3fb40432db7d6e6780aee7e82be868503d086f1a3bd255f15b7726f710a3a291"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_Window.fbx.meta",
+    "sha256": "454a4e38374e5b4e55bb1d3c35c1e7f15e87754fecdb611cc366bf517a65a91b"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_WindowWall.fbx",
+    "sha256": "92c1402e9ae2d1c27b32bb8d7a58328a2639b56efa169a28314147828e1775c2"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models/SM_RSG_WindowWall.fbx.meta",
+    "sha256": "25391fc244e7339eae16f701342039f2fe4b3776adc921c0e3a8c7bbf8b174f7"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Models.meta",
+    "sha256": "d0b40355ed5c2c495117bebd42f698c6e9ef98d0cfc46d04d0e1b0ac517b8033"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingLightDim_BC.png",
+    "sha256": "6e5bc8aa421a6f0d03cdd816d9e931f6556373e5e4fc1b86a6c64b28d9c3f7de"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingLightDim_BC.png.meta",
+    "sha256": "63eea571d5969c92c4c3e71dbed7ff0ebd600d2fba70324913950519b6d628b9"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingLightDim_E.png",
+    "sha256": "b0af53a7aea85f4e0857d0df1444b023c47318d1234f8ef7e6605e47e3e54c6e"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingLightDim_E.png.meta",
+    "sha256": "00406fc021dfb3c4b85119479074b231fa11c4ab1c6ee9121f05cb75b14eaf6e"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingLightDim_MAS.png",
+    "sha256": "cf8173902167d9cfe48dbb70870726fa46fbbbf255f568b2f3c75a1fa2395597"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingLightDim_MAS.png.meta",
+    "sha256": "8d907f52a2d85ff3371900d8a74bc3274eba58d5d22d55cd28dc1e5cc3ccbaa9"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingLightDim_N.png",
+    "sha256": "3d41646de11179347cba387d740809ba54bfe4bd35bc65fd6c1bbc606eb05aff"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingLightDim_N.png.meta",
+    "sha256": "29a271b5a7f5817993f508edd9630b1b50861428d0f6bcbf1a24d3f3cfbcd5bc"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingLightFailed_BC.png",
+    "sha256": "6e5bc8aa421a6f0d03cdd816d9e931f6556373e5e4fc1b86a6c64b28d9c3f7de"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingLightFailed_BC.png.meta",
+    "sha256": "b0c7a5c6e2225e96932aa93f361a28b4f594e6ef8c22f3d9490424196a28dcf7"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingLightFailed_E.png",
+    "sha256": "b0af53a7aea85f4e0857d0df1444b023c47318d1234f8ef7e6605e47e3e54c6e"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingLightFailed_E.png.meta",
+    "sha256": "00d2c09c5e547ccdc975029c31ce3754e121cc6f07da7fd4ca988c379358dd9f"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingLightFailed_MAS.png",
+    "sha256": "cf8173902167d9cfe48dbb70870726fa46fbbbf255f568b2f3c75a1fa2395597"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingLightFailed_MAS.png.meta",
+    "sha256": "8030bf9040b562fa3374b3e214e2f4f6048a9f78f70a97af6dcc40fecd444158"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingLightFailed_N.png",
+    "sha256": "3d41646de11179347cba387d740809ba54bfe4bd35bc65fd6c1bbc606eb05aff"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingLightFailed_N.png.meta",
+    "sha256": "8b91173eb06336d572bd05f0ce5ec9077505ad205a37aa4b8bd205ec8da97488"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingTile_BC.png",
+    "sha256": "75f4303b4a7d7b052226a9eb09fe0a7fc0a5b5c2671f3468a4f7dc2b9d263a27"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingTile_BC.png.meta",
+    "sha256": "06d9843154489d2563dcbc827f55e581311e7a36861a0d2ecaca55c3afc4807e"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingTile_MAS.png",
+    "sha256": "96a4a6ac21e6fc82f7f84c8e26775dd36e49f72a0ec82d94736c45759ee3a228"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingTile_MAS.png.meta",
+    "sha256": "31181c63fbb6d2555a2738897784ed1fc55c2250c36f98f28e1e2a22e444ef3d"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingTile_N.png",
+    "sha256": "12b7e32c0dc4489700e597e8bd393a40d20559b79e46d830ed72c4abf0537224"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_CeilingTile_N.png.meta",
+    "sha256": "c020c7f7330095028b4974d355400f93f798f2d0351f3fa46cc0d85495849196"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_DoorClassroom_BC.png",
+    "sha256": "2aa6ab8eb02ecafc89724283ee852da68adc2b0935c5a8bba22c15a8ea1774d7"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_DoorClassroom_BC.png.meta",
+    "sha256": "f13891b38c21af37ec5ea26a9129cdd62c86f0eacf0cf380a3eac6b97286cfe7"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_DoorClassroom_MAS.png",
+    "sha256": "c658d13a4cde82d8d81e7d1015343c9c1823e23a555e80fdda0fbeb5af627592"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_DoorClassroom_MAS.png.meta",
+    "sha256": "06185cc45fe2057184f5212222a9eb346de21e599d0cfbd8746b2cf397930602"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_DoorClassroom_N.png",
+    "sha256": "d2e11a367bd27a602c20b03a3207d58768f81724191dbd2d27ed7f0f81448b2f"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_DoorClassroom_N.png.meta",
+    "sha256": "fdc353f114d5873a35a1f9bedbd7c79c13fd807812f79f878be746dff52f8582"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_DoorCorridor_BC.png",
+    "sha256": "2aa6ab8eb02ecafc89724283ee852da68adc2b0935c5a8bba22c15a8ea1774d7"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_DoorCorridor_BC.png.meta",
+    "sha256": "c91465cace80e4ba5c0eebce4f3d73206b83cba4f166a22edd1eef82c2fd24f4"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_DoorCorridor_MAS.png",
+    "sha256": "92bc1f3839705634e312da409db58c942467db173429c992f3047ec4f2140722"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_DoorCorridor_MAS.png.meta",
+    "sha256": "d4050406a1c6ccbdc270403cd8a947b62745366d1e652a425ec20bb26ab8365c"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_DoorCorridor_N.png",
+    "sha256": "d2e11a367bd27a602c20b03a3207d58768f81724191dbd2d27ed7f0f81448b2f"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_DoorCorridor_N.png.meta",
+    "sha256": "de186bec95ae8ab1006eed49fdf980922f1c6b08e257be2f9dcfabf1b314c1fd"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_PaintedWall_BC.png",
+    "sha256": "7ecbf21ffb8e6240e889e5192163fcd56f23b067af97549927719ac0fe4d0f7d"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_PaintedWall_BC.png.meta",
+    "sha256": "ab23f670fcb951316a030d37ac346bec473eadb00f2e2fc2fbec872e24dc83f1"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_PaintedWall_MAS.png",
+    "sha256": "3c3cee76826f5090785f93cf755d3712c9b32518be751da668b6d92f027e45a7"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_PaintedWall_MAS.png.meta",
+    "sha256": "a688d2b3de9bf3e0f007741a2e800c56d53b9b99fdbe543d5a7528da1abc5c69"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_PaintedWall_N.png",
+    "sha256": "c5028354c243306fab7120a8564906a8cc2de882b1e15c5b488fe88079e4885c"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_PaintedWall_N.png.meta",
+    "sha256": "3322a0c0890e82e19901f0dd112b57995aae7668f887b29121685da315b31214"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_VinylFloor_BC.png",
+    "sha256": "e2c5303e96d0415548a8bbd53d0833a6ae56d773505cccdba1e5ec29ea9b4b1c"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_VinylFloor_BC.png.meta",
+    "sha256": "2bf2b931e9ced485533f504ddb3e03dece219d093dc173bd0b8be20298254961"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_VinylFloor_MAS.png",
+    "sha256": "f5bade989be4b429d4373fd4855c93950ea102a155a9e59fa9d6db7ab50fe8d1"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_VinylFloor_MAS.png.meta",
+    "sha256": "4b4e7f1070d67c9b4029cbec141244058880da2119a4070cda6c646e280ee350"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_VinylFloor_N.png",
+    "sha256": "faae7a57e1f6c8e9cd916b3e3b7c58b526d93a70f03c7d343bb330e6b71d4abe"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_VinylFloor_N.png.meta",
+    "sha256": "b96783de1fa633e26e28e91d0f9c7a0ce183f96865cb1c45ac962a57fea4e5c9"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_VinylFloorWorn_BC.png",
+    "sha256": "7aedb4f598220a830d405fdc888bdcbccedcb2c05dc6404b9ba88e7dd4614c8e"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_VinylFloorWorn_BC.png.meta",
+    "sha256": "bf276d9e78a76a2b2289b125a8454476d049ae971b0ed6e8d7265c2d5920144e"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_VinylFloorWorn_MAS.png",
+    "sha256": "7292730ff59b5fc1971569174a46e1f5e50589bfc1150f9ea91d2ba5352f76b2"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_VinylFloorWorn_MAS.png.meta",
+    "sha256": "8ce243d783b7d15f6d31dbcbac83c88ae1fae1e23d7f5f7e31df7a88b89298b5"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_VinylFloorWorn_N.png",
+    "sha256": "7bac8b61daaf351ff0815c2a6189aa41be7c57f53aac2655edf22893b36857c8"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_VinylFloorWorn_N.png.meta",
+    "sha256": "320a3c92e9fce8ea9b44a6de61306248bee42b7c9f669f184b3df6f408cb1077"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_WindowGlass_BC.png",
+    "sha256": "595be78dd4013ef6dde9a5de23ce1e7da6b4272d10902cb245485c76ee71c315"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_WindowGlass_BC.png.meta",
+    "sha256": "47aed672f33543d112f9c2b46ba1f25c450422bd93db6ef56e10f3985c8294aa"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_WindowGlass_E.png",
+    "sha256": "7d001f8fab18d1119fc5976ea2f716929d139013e9b4fcec48c9531b7ca4212c"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_WindowGlass_E.png.meta",
+    "sha256": "01a38d61088c72fee2c1fb65acee86db399f71ef144fb43e21d6909db0849af2"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_WindowGlass_MAS.png",
+    "sha256": "00b60c9da92dc933fb6df8a065d23d2dd5979a5cc68da193b76f7c9e462e4313"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_WindowGlass_MAS.png.meta",
+    "sha256": "51e205791ec4ba92218f11471afce8de02c800b3d50e7196bccbcf93b721beb0"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_WindowGlass_N.png",
+    "sha256": "e20853340c4801b9585b8282a7932dc9dfd7984e1e5ad1d147c971c80f431852"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures/T_RSG_WindowGlass_N.png.meta",
+    "sha256": "cffb247e1561844188184e4cb980f85064c533e61739eea17e2d77b73539dc1f"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture/Textures.meta",
+    "sha256": "0c4357d70388e90c222341f780cc7f8ff4e793c29444dbc9e8f729a5a8ef91d3"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Architecture.meta",
+    "sha256": "8365de06734d7feb1e9a8dd8e4fbaf7f8d4c334ef55d3c5966e5cd755870409f"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Corridor/Materials/M_RSG_DoubleTierLocker.mat",
+    "sha256": "0ec1b36172b0b9e2aa7d60976c5d729afa570f0e18b7fc7518716a2d38e8f199"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Corridor/Materials/M_RSG_DoubleTierLocker.mat.meta",
+    "sha256": "8fe02c5034fd4e3f48546c621bdfeed9c54b3d327b2a67bb383ef5325c4bd356"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Corridor/Materials.meta",
+    "sha256": "5ee85693bac2ce8b9d5d91928e6729e23f0b9533049f2d6ca408d2f3f9dfd1be"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Corridor/Models/SM_RSG_DoubleTierLocker.fbx",
+    "sha256": "0f650b4e224644c393c80d31991f0a114780d56afbea0cf69ce9e14ee62d4f72"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Corridor/Models/SM_RSG_DoubleTierLocker.fbx.meta",
+    "sha256": "d56aac443763290383165a58b832a490f4a4f5beb7f762b38e6e28ed460eb247"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Corridor/Models.meta",
+    "sha256": "02892a2bb74b43759934c7b08f848f5a1818ea203bdb864384e48bbf12b88363"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Corridor/Textures/T_RSG_DoubleTierLocker_BC.png",
+    "sha256": "2b44c49c8e23069a3c8f8b8afdefcf85059c3cf6405ce0177973c948c50e4daf"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Corridor/Textures/T_RSG_DoubleTierLocker_BC.png.meta",
+    "sha256": "b0d1b9da62da39382d785a95dac586e8bddb6807af86add8301ab547f3c749cb"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Corridor/Textures/T_RSG_DoubleTierLocker_MAS.png",
+    "sha256": "29c2f957fa0014b80354b5976bae7d4bc34f422c995f7d657b50e6a83c8b7d50"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Corridor/Textures/T_RSG_DoubleTierLocker_MAS.png.meta",
+    "sha256": "fb67f47311949586242e98b0efa49b9f835ff415f4619955503892f4cea3ab9a"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Corridor/Textures/T_RSG_DoubleTierLocker_N.png",
+    "sha256": "9c1ab812d809a5ecd612435e1b309d0eaa240f091fc046c4d50af074cc8b158f"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Corridor/Textures/T_RSG_DoubleTierLocker_N.png.meta",
+    "sha256": "e2f4068245e9dc863c364af6f6beb41cc53889b67c05c6c4f8f866cf8e916ab5"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Corridor/Textures.meta",
+    "sha256": "96cb952f8d267784bf2846f3d90fb984a3ed25d4715e82689affd497940d66aa"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Corridor.meta",
+    "sha256": "a1f566b621bffb05c869ff41d418455c340d72fa332fd258ab327d27cdfab70b"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Materials/M_RSG_DoubleDesk.mat",
+    "sha256": "861b35a4514f913b9528859794d0eb40fa7104013c0ea4168f0687e8fb72228d"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Materials/M_RSG_DoubleDesk.mat.meta",
+    "sha256": "355e1b0b319745e10b244b8543645dd81a2d23eb17e249f1fb3942d46aff0343"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Materials/M_RSG_FilingCabinet.mat",
+    "sha256": "33c3b8f682f94d4da1798f0cee091156e9913d858699992c80f498f73a1f4583"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Materials/M_RSG_FilingCabinet.mat.meta",
+    "sha256": "f08157c25f11aff5ce1b4c040be4da7c8f0beb1b75e43e822e2b376650ab6f11"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Materials/M_RSG_OfficeChair.mat",
+    "sha256": "d54148a8f15c77e8f83ffdd3c6a06fde15557c2071c7ebdcacba9dac1e752223"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Materials/M_RSG_OfficeChair.mat.meta",
+    "sha256": "43cc1ad1dd73515b3ee630028a8e59e78fc627289efd21aae00338b15e53a18d"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Materials/M_RSG_ProjectionScreen.mat",
+    "sha256": "6a86c7c571e8942d7a8d0d193fd0dd3ccc4be6223fa8e0fefa193163f67b1c43"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Materials/M_RSG_ProjectionScreen.mat.meta",
+    "sha256": "db9f2d105f465c30f7b932e4df7cacfaa6e06feb3f88f0e9ddf4d6dfa897d96d"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Materials/M_RSG_Projector.mat",
+    "sha256": "9efe5f23e5e2569092dcaecf040ae1a3bcb301217629120c2a786405261a3025"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Materials/M_RSG_Projector.mat.meta",
+    "sha256": "d15bac29dd676c85ac67f18ade556da0b66df33a820efa369d18d7d9c4a7df07"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Materials/M_RSG_StudentChair.mat",
+    "sha256": "afd126b6301e3bf18888032933e435cb69bc7c5a11f7ed5f5b2c9384266eb066"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Materials/M_RSG_StudentChair.mat.meta",
+    "sha256": "d340e57e4e732718c37400953c787bb988e4c7b9487c1fb9c938c145371fe07a"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Materials/M_RSG_TeacherDesk.mat",
+    "sha256": "3c538d9dde004a674fa0d4ed7ac1d5e34922487fa8bd24daa95598740f621372"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Materials/M_RSG_TeacherDesk.mat.meta",
+    "sha256": "0913cebd520e5a6082111b47eabb2c18f59230e20906219bdf13f58a0eb88665"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Materials/M_RSG_TelevisionCart.mat",
+    "sha256": "1ce731542f6d47a9dbed1361abec9eb5d53bfb868357557ac80205ef30cdeebc"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Materials/M_RSG_TelevisionCart.mat.meta",
+    "sha256": "8c0aca22f25b0a77386b39d99ff68758b4c16913be29ff89d9a2985ab4f998fe"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Materials.meta",
+    "sha256": "70188c420dc5dc791a9918c14139522ef917942fe3e161823487d80fbf93226a"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Models/SM_RSG_Bookshelf.fbx",
+    "sha256": "908926a27158c0cc91641d1883848a100821412d1a8c3200fae295260eb53240"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Models/SM_RSG_Bookshelf.fbx.meta",
+    "sha256": "9b061276415fd329f20c7b4893a9c1aeabb2f5086417d50f746635c60176ac25"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Models/SM_RSG_CubbyStorage.fbx",
+    "sha256": "9d0dc6d20ecfa623f753c987b6fa6a334eacda400d19d350c260a07354d3de9a"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Models/SM_RSG_CubbyStorage.fbx.meta",
+    "sha256": "c0bd6bf16f7ca5d0633cb82b4d5916d8c4383109cf67ff49eb799daf44561e19"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Models/SM_RSG_DoubleDesk.fbx",
+    "sha256": "c1991b013ded79188ea79a483b76406a9bb1818b98b383b39021daedc6e755c7"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Models/SM_RSG_DoubleDesk.fbx.meta",
+    "sha256": "dc822e19aac9c6b1348ea10e46ddc579860a10dd73b918ad0072284a25302abb"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Models/SM_RSG_FilingCabinet.fbx",
+    "sha256": "1023cd2ee948ff488b2ecf4cba05b2086894dd71048eae72b496b3d1c12fd6fc"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Models/SM_RSG_FilingCabinet.fbx.meta",
+    "sha256": "42243b28fb51d2604b8f81359ee8d6b90d6b106f293b09db7464ca40488ca411"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Models/SM_RSG_OfficeChair.fbx",
+    "sha256": "035a825665484068edfa667c34c77d6e49c6cca02e08b88932db9e5df9d6f69a"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Models/SM_RSG_OfficeChair.fbx.meta",
+    "sha256": "fdbb83bcd45ec3b89dc1b327aaa5527bbc623bc4c8bbf02caf796561a2d00a59"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Models/SM_RSG_ProjectionScreen.fbx",
+    "sha256": "0a67a7a9ec6c4860f9864ecce1cf5f606c69eddc9c69dbcfa17dd3680d004b77"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Models/SM_RSG_ProjectionScreen.fbx.meta",
+    "sha256": "674eddc6a6764976a70fcc64f65ef6934f323d54bee6e293fea6c87cf03a3ee9"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Models/SM_RSG_Projector.fbx",
+    "sha256": "59b9e9167d7c4e64e43a5c138fab5350cb8adbf66a395ad7f941f20e07f3aec3"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Models/SM_RSG_Projector.fbx.meta",
+    "sha256": "a933e205d6e7aa9dce469f6439e30f0f6f100a6830600b0e669260506f497f8a"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Models/SM_RSG_StudentChair.fbx",
+    "sha256": "e1e26e3d298f765c5031909f1d777c6badf368b82f8e8d65796fc422b6e2b1dd"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Models/SM_RSG_StudentChair.fbx.meta",
+    "sha256": "f29446eaf6d6bafe18d4420e20391ad4a23a1b37b8ecd82618ccfc613ca4fe31"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Models/SM_RSG_TeacherDesk.fbx",
+    "sha256": "34af8ae1041715cb6728f0a791ec6d878307ff766d15bb5207028219a098cb8a"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Models/SM_RSG_TeacherDesk.fbx.meta",
+    "sha256": "ea925a5447cf1c2f3ef5b289feb7891bd8531d3e94c2816aa9668c43007b7802"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Models/SM_RSG_TelevisionCart.fbx",
+    "sha256": "2f5bd9e0d6ce61621d121cf4dc3a0a459b86e3fa428282a8b067d180d0b4cf2e"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Models/SM_RSG_TelevisionCart.fbx.meta",
+    "sha256": "6967a69ad477642714b213bebf1b5ead57d2defcb166427fc6cff86db30ba01c"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Models.meta",
+    "sha256": "8ac4fc5ac508eaa21a996b4089b18b72fba7253138b55aa1e5d2351c10eb57bf"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_DoubleDesk_BC.png",
+    "sha256": "9ec775ee4b1ed498bd871e0c398e4a636acb99c584bf6b80f37d1a81ac0cffd2"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_DoubleDesk_BC.png.meta",
+    "sha256": "07f6e703009b26fb0fc81f26f0144b8ecab75c9c065e543c423ad86c6507205e"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_DoubleDesk_MAS.png",
+    "sha256": "1481c42d6a553765b60a5d71fd694b5052fd298d74a30533dc165962c98fe5ef"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_DoubleDesk_MAS.png.meta",
+    "sha256": "4d1a657213e06bdf368130caf63dedecb0a320fc23229e183f46d2dc24b07401"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_DoubleDesk_N.png",
+    "sha256": "64ca5f90abdb8d7114fe2fe62874e47748b5096532603d80d85da8bc606a3802"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_DoubleDesk_N.png.meta",
+    "sha256": "fdb616683c0cc69af30c2e4a3a548e3b353634cabb8f85363d92fb77ca8dba66"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_FilingCabinet_BC.png",
+    "sha256": "8525706cc920214c24433f8b60f783676187afb313a4a27a6ce8a4ecfdfbca5a"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_FilingCabinet_BC.png.meta",
+    "sha256": "16c567c6b4fb58e204a5cb05a05ea7d6fa6d6794233c4a6f2549ee6019e04887"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_FilingCabinet_MAS.png",
+    "sha256": "bb87333698c9976274fd3a22815b5a4ef64aeffa3e57e7e1fe9e88a7c241f3b4"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_FilingCabinet_MAS.png.meta",
+    "sha256": "e5f19e5a5d695ca7e2cab8858218f9ed0e5bd3e91a4fe9d5c8d894c53df31fae"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_FilingCabinet_N.png",
+    "sha256": "e1a59898a4d8e7a6fc14ffbf412a349456d7141fa4182f291e9496ca09f9df4f"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_FilingCabinet_N.png.meta",
+    "sha256": "cba0277a99a8b0220e98ac3d164072a8db79628ebd440702407de23637f44d7e"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_OfficeChair_BC.png",
+    "sha256": "98ff73602479bc55add448ca836089a6100eea1d58351087d06b3564b8f45564"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_OfficeChair_BC.png.meta",
+    "sha256": "b8eec6decb5e3284c1a66758ace54315f92f088c66c9d2676caeabc1139c7dad"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_OfficeChair_MAS.png",
+    "sha256": "a9a814ee3d08c5f36db86721f4fe1b071dc5816a69f4b90a3a1a039cdef1545e"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_OfficeChair_MAS.png.meta",
+    "sha256": "444c2cde6963f249de9f624b62d898c7a17d955e2d329b3899ba8cb6c978b13f"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_OfficeChair_N.png",
+    "sha256": "0563fd8a381a39421a0e4f37072f54bdd252008a64cc1afb863ad729ee2b7d27"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_OfficeChair_N.png.meta",
+    "sha256": "380b61b0410ed7033a1cc4a1ac0353e52b7d56f5a3d8408b0f4dc6ee9136a7f9"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_ProjectionScreen_BC.png",
+    "sha256": "e69f2e00ae51a78bde54ae398b333ee4108efc1b283519c39428cf2387cce077"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_ProjectionScreen_BC.png.meta",
+    "sha256": "43d392f2026f660f6b42e0ae99d76edc4460e26df0080b23458efb78311d4f37"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_ProjectionScreen_MAS.png",
+    "sha256": "87356ab72324d86e10973a41be19d1ed2d4fd77153fa75bcbf910e6a54d6c434"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_ProjectionScreen_MAS.png.meta",
+    "sha256": "8e07d76960f6fb8366250b45e9a6d661466d131ededb1373b5abcb36782b0163"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_ProjectionScreen_N.png",
+    "sha256": "6026fa2379b2f6a314beeb35ad34d2e29a75d4b6ffd10ba5e674d2f8110b6134"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_ProjectionScreen_N.png.meta",
+    "sha256": "a7fddacfb2b3c22892bc2cdbe5e174d42d6abd490babfbd76b1eaa9bcff634cc"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_Projector_BC.png",
+    "sha256": "2ed9c834d506855b4487f80367106c474f35385a9aa29b7e5bef056c73591103"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_Projector_BC.png.meta",
+    "sha256": "8b6470909eb34e818063b05553f82162c2c1981c421a14c42483f55f1ada6889"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_Projector_MAS.png",
+    "sha256": "0e7658ee9593d782c3fd46885b875324cb8504d5c5930ea3c11ae71b4962fbfc"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_Projector_MAS.png.meta",
+    "sha256": "de974f141231874b508c4022850ee2b945b161f51a1aba368174b11bd1e9592d"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_Projector_N.png",
+    "sha256": "d5bfca627e2e09c2f3f3c6dfae53dbc9530a83c99f7f3d89ad04f146932f61eb"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_Projector_N.png.meta",
+    "sha256": "c20c7bf709b1568215278cd04eb1bb279933553c35d71939130b6c4c26b4f8c7"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_StudentChair_BC.png",
+    "sha256": "c154c53318e3900e20abde1d07c2f016879f4eca2f0bb5af69f876b613e08b77"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_StudentChair_BC.png.meta",
+    "sha256": "20cd2fcc61c5cad10535a883d835925432f31b0b4541e7518a0c3d978c630395"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_StudentChair_MAS.png",
+    "sha256": "b3f11cafd98cbee1e7d44efabd2cf9acdb48cabd1ac70fc30b28b06dc94de1de"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_StudentChair_MAS.png.meta",
+    "sha256": "b92ebb5771bb3d377c32b1f14966740e03b7641e942ac4e0e6d72c75e9dcae65"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_StudentChair_N.png",
+    "sha256": "193dc169f20855ed4ac7afeb02bd105c5e201508a894b4bd9effa65d1a7ae7f2"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_StudentChair_N.png.meta",
+    "sha256": "a36aa1220c2fa6c47168efebfc71f988f8cb06fb36bba5b48680145aa02b4296"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_TeacherDesk_BC.png",
+    "sha256": "5539ed694f76d3b3eacc839a3f7a8e805982753fe1295460a9fa8c05d8c8f028"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_TeacherDesk_BC.png.meta",
+    "sha256": "1fab51ec09234a4390a8a48b4aa455eab3193740c0011b2e499a78fd3467d8ba"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_TeacherDesk_MAS.png",
+    "sha256": "bde588f1d8231214f5b780a0f64219047af5cb08dc9dd81bc6ddded0d4430738"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_TeacherDesk_MAS.png.meta",
+    "sha256": "dcaab7065c46a41790ee1195253e0efab87ac0300f9a027538294767ca687934"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_TeacherDesk_N.png",
+    "sha256": "80e1852d43dd9acda0052e0633ca6a870394d1103f6fe8f63d2b2e1e58a74903"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_TeacherDesk_N.png.meta",
+    "sha256": "639f84de761adfec713ba235310711dd0288c673b503323ee9bd29e8f4db9f93"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_TelevisionCart_BC.png",
+    "sha256": "16a95881129c49f336189b076f9d0a3611bbe6fd6e14fa85182c3aa8c3323e6b"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_TelevisionCart_BC.png.meta",
+    "sha256": "73c1b54cad9fb1a3ce4283689e7f0c834c221e4807feaa4099574c32a65d3826"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_TelevisionCart_MAS.png",
+    "sha256": "760e049279e06e6e0a692e1db403cebed4fea4eb1828920f1de772ffc8bfee38"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_TelevisionCart_MAS.png.meta",
+    "sha256": "07633b8c74a59c929b5bc60c66b1b93f2920b73a116feae0f633cc1dcdb18ecd"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_TelevisionCart_N.png",
+    "sha256": "f4f7506b4e9ea2eae060a35c098b508b22fe887ce2913498bb059cf96a12cd27"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures/T_RSG_TelevisionCart_N.png.meta",
+    "sha256": "a8dd16af73aea821a9a27f6cf672043bf04f6105aaea8fecd5853d69afbb557b"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture/Textures.meta",
+    "sha256": "7f136dfb4f004c8bdf780ac2ba820feda44fd3990e49dcc39a1a711d326d9d3a"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Furniture.meta",
+    "sha256": "d5df9ccfa30910059dbecaf2a8b60068519eac2fac545f0581dfc6aab590d1f3"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Materials/M_RSG_Binder.mat",
+    "sha256": "d702fe3d1beea17632ee5d9205330bf289fe5b16fbd98b774a3889d2039b9f9b"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Materials/M_RSG_Binder.mat.meta",
+    "sha256": "e7736c5ffb66d9269b4d885f7544e20b9b7451e8eecaacb40df0a10ab778cbf8"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Materials/M_RSG_LunchTray.mat",
+    "sha256": "4fcc3349ca60bbdad0bda5eadfa4f7771dd17044e9e7a4c2fc593f1a85dde097"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Materials/M_RSG_LunchTray.mat.meta",
+    "sha256": "70a18ac73e2d8b15541fdb84dfaeaa8febcf7a7a0102d171396834f640f818b7"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Materials/M_RSG_Paper.mat",
+    "sha256": "207c106905f6ab847eaa752d29943ca668ce1cd24239c741a9c57ed819ab4b57"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Materials/M_RSG_Paper.mat.meta",
+    "sha256": "ee9547b27b254b7582370d67b2bebb44cf5b18135f7db62fbd53992b6505c13e"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Materials/M_RSG_StorageTote.mat",
+    "sha256": "31ccf1831ce6f0ee034976b9f2a048122ebabb74222128497a493c57a1af7254"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Materials/M_RSG_StorageTote.mat.meta",
+    "sha256": "032f3807d19035e41f0140d68facf34588b9a86e75939ff887d3d7fa37df4f73"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Materials/M_RSG_Textbooks.mat",
+    "sha256": "6c75617fb0d3a5c4f473c2911e343bc3c397a20c42e47a3b582a7743ddd8017d"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Materials/M_RSG_Textbooks.mat.meta",
+    "sha256": "647db898e2671a04b7148e7e9f36f1c6b473ee45d9b2eb4155e91358b0b3b53f"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Materials.meta",
+    "sha256": "a502a6fe07c835670a04134d5b19b9f60db628a4f2091ec82e2f85d1f2485f16"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Models/SM_RSG_Binder.fbx",
+    "sha256": "eea94f5531f6a789b1148feac19bd19a833f61c4b765ba2115952a3025be6570"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Models/SM_RSG_Binder.fbx.meta",
+    "sha256": "9b3cdc4bcaa7f7c7d8a2cf19afe47d1b65760d41386da08fc604184b7d008580"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Models/SM_RSG_LunchTray.fbx",
+    "sha256": "906cead0e9a119f864b8452a87694f19a9d6e0a7e7312d09babf481aea67c05b"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Models/SM_RSG_LunchTray.fbx.meta",
+    "sha256": "b1d343fc4b77124b8ae3ab6a01810c2b45d0955ec14863bf26bea0c04413090a"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Models/SM_RSG_Paper.fbx",
+    "sha256": "ccda8ea85526e9040cc3a3425301afb40738680d2cd6adb51dca4ce79d2c27dd"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Models/SM_RSG_Paper.fbx.meta",
+    "sha256": "bd6ce53000a5d2c5595a95268e7811042d8488ecaecd1714bba178f3b36237dd"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Models/SM_RSG_StorageTote.fbx",
+    "sha256": "cc4f53fef8c1692420235c1fab75e62ed6578712125a6852e3d380fa1c2e1bf8"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Models/SM_RSG_StorageTote.fbx.meta",
+    "sha256": "63371c2810ad5d82b8e5a0b70394dc6211cc35974e0e9d72bb083c0b4593c9b8"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Models/SM_RSG_Textbooks.fbx",
+    "sha256": "00872d5a4e6e8c44fd41feb0735996eba34c464445056fbe136859530012cc4b"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Models/SM_RSG_Textbooks.fbx.meta",
+    "sha256": "fd0d462be1cc9cfd83b1f2fa6426ae5a82213866ab8f1c76f8867fbcf6402d51"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Models.meta",
+    "sha256": "0a6f1e6afc723543d3e3860fb225d19783b13171c970a2fb305d04850f5204ce"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_Binder_BC.png",
+    "sha256": "958011c962e037f0ec0be15e1d3fc8f1045cbb3e181c643e330d7b4313829f03"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_Binder_BC.png.meta",
+    "sha256": "969f771c085f529a6a1b0656ebbb067c4f0c3f84932645859391e0b89deb7c8c"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_Binder_MAS.png",
+    "sha256": "912dbb7a31893ac4d6ec8e014335b710e3d18b2e86e08e38992a61be55b001b1"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_Binder_MAS.png.meta",
+    "sha256": "638b8c0f8c595c32eb8144a7ff59461bd5691d5268a08f262ed70306249df437"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_Binder_N.png",
+    "sha256": "0bd393164595f9e0d83965c85ffcbb1b02ba9f3581674aed40192ada151a1c3d"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_Binder_N.png.meta",
+    "sha256": "bd8f092e8d432faf0e0364b40495eee734542f517154e35ca49cc876b961849e"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_LunchTray_BC.png",
+    "sha256": "eb1473e75b02f7b489bd3d8b72f803f20efef91ef34266cae48286ca225f78e4"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_LunchTray_BC.png.meta",
+    "sha256": "b0f73e5a46e8d8d415df84ab1668bf53aa600b1b8087b9dd2acb2d161de5949a"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_LunchTray_MAS.png",
+    "sha256": "2f69897b729706f12db60cee9c0e59abf69b9a5e4e1fd045ab78cc122ee13cb7"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_LunchTray_MAS.png.meta",
+    "sha256": "83e7e17b1bef50db360df46a6717be2609f2a47068df55af5fa566329612188e"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_LunchTray_N.png",
+    "sha256": "2c26ec713341603c55c4f7f203544174e236e7acdc43fe0b991ab9a3ab8ed669"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_LunchTray_N.png.meta",
+    "sha256": "be51e4a11d16f100db3ef1b27e65500477433c0379b24174260548ceead4e836"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_Paper_BC.png",
+    "sha256": "345e8a47eb4ba8cb2eca2c7c86008750515e8883ce06811bc1f88fbebe6fc6c2"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_Paper_BC.png.meta",
+    "sha256": "d62e1fc17601decb9e2c25aa3394df534f76c964d4c3298f1ee221217eb2423c"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_Paper_MAS.png",
+    "sha256": "ec46ee4bd62c756d706a5289f8ebf14372e60347c400ee5e5a96b0f8e8d46288"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_Paper_MAS.png.meta",
+    "sha256": "54cee1af75513e5a95f67a528fa0998bbf9c482bc8aaf757bca2f5cdae43ab6b"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_Paper_N.png",
+    "sha256": "e20853340c4801b9585b8282a7932dc9dfd7984e1e5ad1d147c971c80f431852"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_Paper_N.png.meta",
+    "sha256": "c6726d7d395383f118d436fd21087d741ced7ffe77d5e184f333df6a048548ce"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_StorageTote_BC.png",
+    "sha256": "1a7bfcf90b60ff4bd169019ce61f727744e1db7a7370b452bed88851f5502b4f"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_StorageTote_BC.png.meta",
+    "sha256": "ea315a0cf059be1812d77a670798b655a43c1b7d8db9303a845d2d845e36a38d"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_StorageTote_MAS.png",
+    "sha256": "128bd2d5528c2cdb6201dc9e87d243c6a54ec938a83746928c1a06b36d6ce820"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_StorageTote_MAS.png.meta",
+    "sha256": "c683fa5cb654a8b4566aecd358d9263924deb7fa2c52b9d3e46879911c0f07fe"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_StorageTote_N.png",
+    "sha256": "d3c02b22149963e4d5caa17a40ec5a4076f34a69502eb9f9eb3bff690c0c0bc8"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_StorageTote_N.png.meta",
+    "sha256": "0de88a3410cd235e207000035f97a84cfb04af0606e7a9665309539ad59b4336"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_Textbooks_BC.png",
+    "sha256": "57750a4af64e63c8fcb7d10824c7ac73ef5a88c0f049f9a2c2367047e2f332d0"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_Textbooks_BC.png.meta",
+    "sha256": "55420f9c0e6298dd469eda643f9c4f0e19b6de2adace727c77c27373bc1e7af1"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_Textbooks_MAS.png",
+    "sha256": "ff0b5f461079d5510cfc5363771d30bc7ab0c00260fbc39a7ebff91571ad0528"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_Textbooks_MAS.png.meta",
+    "sha256": "a18b670521498f5acbb3278fa87642cd87a059ee18856bde25e53cc6252f6812"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_Textbooks_N.png",
+    "sha256": "7fdd630eef9234945a33d99e8983e202228537a7f039e6b14cce11fd211316c9"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures/T_RSG_Textbooks_N.png.meta",
+    "sha256": "343b625229bae8845d61279c821c25cea3335325745be28e51912ac9414ffd5e"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props/Textures.meta",
+    "sha256": "32ec50d3de4a70aea6b0adae151e7079cb9d69948a1e956521d72d9ce8913710"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Props.meta",
+    "sha256": "ce5c8df1898601296d302ede2b8144c0301ca89637a5d6ddd628d52fe29fb372"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Safety/Materials/M_RSG_ExitSign.mat",
+    "sha256": "c001c0ceff05605277583ebaaa0ad4a2ca6407d11ea13e2e25b7c3016465c736"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Safety/Materials/M_RSG_ExitSign.mat.meta",
+    "sha256": "f63f9a57448c2775dfa2e02bcaef9cad8050e933da55f3a1ae7531b5c8143c98"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Safety/Materials/M_RSG_FireAlarm.mat",
+    "sha256": "0137e3b9642c4e4f9836e422218ad58cbff2b6ef13a126ef67b16c903426aeb8"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Safety/Materials/M_RSG_FireAlarm.mat.meta",
+    "sha256": "05544eefe22dbda58e69e3900c24857c3d33ebc49cc24ce7cbe9ab828282c0b6"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Safety/Materials.meta",
+    "sha256": "4f61fdc4020918782074b10d81abc28a41ceb9586b68c1d17e8ff4391cb75d64"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Safety/Models/SM_RSG_ExitSign.fbx",
+    "sha256": "edc1e6c63eaf063b870d484c3e2fc56397bd8256b4a2d92d180d05055aa2f5c9"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Safety/Models/SM_RSG_ExitSign.fbx.meta",
+    "sha256": "ff15a7bca94519770f83c6972a5364363d3a5f0fd58fa3b827fff9d3134bc86a"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Safety/Models/SM_RSG_FireAlarm.fbx",
+    "sha256": "ed154b0afe2d0cfe353fffd08a9ecad64fee159b833a4c37e2f805a4fb1acd9d"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Safety/Models/SM_RSG_FireAlarm.fbx.meta",
+    "sha256": "e762b7cef1e751154d680467c41e9415bd855294e8e510eec40fd57310790378"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Safety/Models.meta",
+    "sha256": "addaca88f6c600cac213e1d3b72af5d63d5b26e1d6b317cdc0030ce785ddf43f"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Safety/Textures/T_RSG_ExitSign_BC.png",
+    "sha256": "c00e79f18a8d01970b4e2e647813436e87d70d6f145d1ea3093c8bffad58d1e6"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Safety/Textures/T_RSG_ExitSign_BC.png.meta",
+    "sha256": "7fd76442a29d5a9707864971e56bb7024f28dddf8b6c08cf90042672786b9865"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Safety/Textures/T_RSG_ExitSign_E.png",
+    "sha256": "f3a7fa42522b54295357fb4310f09085f2c2d6091e01c76b059e2d7cf186bac4"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Safety/Textures/T_RSG_ExitSign_E.png.meta",
+    "sha256": "5e1fbab3e010358c3fd7a1a4c92e219675a5862787a89ebaab4262ed1d97a155"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Safety/Textures/T_RSG_ExitSign_MAS.png",
+    "sha256": "9a1d3fc2e13377a4845873e3c3e8fa9efb337233ca51add8e9be5959e04982df"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Safety/Textures/T_RSG_ExitSign_MAS.png.meta",
+    "sha256": "27b6f7656a8eeceb9d3f64449186352f526222f926fd2fe76ef93cbcbedd8280"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Safety/Textures/T_RSG_ExitSign_N.png",
+    "sha256": "3d41646de11179347cba387d740809ba54bfe4bd35bc65fd6c1bbc606eb05aff"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Safety/Textures/T_RSG_ExitSign_N.png.meta",
+    "sha256": "3182d56363bb9717c7b5d34c04071c97d45789d0df5aa2f439df0bd02fe431c4"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Safety/Textures/T_RSG_FireAlarm_BC.png",
+    "sha256": "2d5a729a610da83e2e1b6a1e5510c9d74e433b1b9b18d8debfd1ec7b4c0f3e23"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Safety/Textures/T_RSG_FireAlarm_BC.png.meta",
+    "sha256": "d692c90a11d63d1b5c60614e9308d83dea164db32340032774107c74605fce99"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Safety/Textures/T_RSG_FireAlarm_MAS.png",
+    "sha256": "ac6eac0b4ba1555b7fd610661dcacf9ebf7533fd28d46b9c847461c554674e23"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Safety/Textures/T_RSG_FireAlarm_MAS.png.meta",
+    "sha256": "f56e7fd03c125a75019a74ec86cbde793f3d2676b289d0c1620f20be7d083afd"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Safety/Textures/T_RSG_FireAlarm_N.png",
+    "sha256": "70f0be6d648d0bedebfdf7f7fa4ea5b44a1155cc51e2af32c4f4afe87fc8cfb2"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Safety/Textures/T_RSG_FireAlarm_N.png.meta",
+    "sha256": "6a922f4ca04ad8e5bff7be72bc4ce0296dee7677de6fc012c909880cce335f17"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Safety/Textures.meta",
+    "sha256": "544f1d42e84b85cb38b0e587722c72ed6b80446c3ea363e2b1dfa3e602465d25"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Safety.meta",
+    "sha256": "34bd95793b178958c70537c6dffaf900b196775132abeeec4b8f7837b3377d41"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Materials/M_RSG_Shared_DarkRubber.mat",
+    "sha256": "f8070790f7b4605b30571d4dc2577ddceffc7a2e6e14ebda3cbd2401b23b1469"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Materials/M_RSG_Shared_DarkRubber.mat.meta",
+    "sha256": "1640db0832a409f437e8cab511b08a338d5dde5eb661fd1b55edbbc84960f56f"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Materials/M_RSG_Shared_DarkWood.mat",
+    "sha256": "0c1e2f3631bb4d2469e4bc3f31d19e5dfc177aa86350f65f36a2c22a8372d5a5"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Materials/M_RSG_Shared_DarkWood.mat.meta",
+    "sha256": "1896a2991015048512fb872e09356ed1ada0010a06d4be9e7e48a7ae08dfa8a9"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Materials/M_RSG_Shared_LightSteel.mat",
+    "sha256": "675b3c045651c8849035c21fcf10994ee3faa977dc421808e8fa42636f80d617"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Materials/M_RSG_Shared_LightSteel.mat.meta",
+    "sha256": "82594264f9b231131148d97c953e41a39280b16bb29585de274f67622d8240eb"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Materials/M_RSG_Shared_LightWood.mat",
+    "sha256": "caf4a2f7d5242729a83f8046dd19f7959d8c292198dc6490b5f41ccb4e998aa4"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Materials/M_RSG_Shared_LightWood.mat.meta",
+    "sha256": "fb422a591560f0fb3062449235ccfa0c57f7f0e28933a32fb422f4407cb78333"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Materials/M_RSG_Shared_Plaster.mat",
+    "sha256": "80716b6806c133c08d31cc4f45685c3f78fe6c8ec88d4aaa3205fadfe3f2d536"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Materials/M_RSG_Shared_Plaster.mat.meta",
+    "sha256": "a005287abe9516c4a5f31491873582688eda43dcc9370913bfe189316f6eee6d"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Materials/M_RSG_Shared_SagePaint.mat",
+    "sha256": "d953524511441fcc53f5a1b7d653734f459de3c29752518b78b5024d165c510a"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Materials/M_RSG_Shared_SagePaint.mat.meta",
+    "sha256": "e1c806bda9cd1086b91118713155088cd48f0bca4634bf90b8e7110f28d723e1"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Materials/M_RSG_Shared_Steel.mat",
+    "sha256": "4038119f6287f5fdc7fc22f7c4f4274f1f36b31f37812535ec8f5e9bb5774d30"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Materials/M_RSG_Shared_Steel.mat.meta",
+    "sha256": "2fdeacb21dddbb8019934c93fb0412da7a8f6bae7aa16d58aaca535a9a5925c0"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Materials.meta",
+    "sha256": "343e7b9b0da8b96cb4606d8ac0e4f2106b8cd54a07989c858566be2263690ca6"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_DarkRubber_BC.png",
+    "sha256": "38f5697adddf6cee576fd7f388dc47ba537a5f3da7d0a3ec52de2f1d65da6e64"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_DarkRubber_BC.png.meta",
+    "sha256": "a9b0fbcd9d5df46da0a1d916ad7aa26fee54334f9e76d48446f124f16edac285"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_DarkRubber_MAS.png",
+    "sha256": "3715c3482c36283671cef01cc662cdc470aa0781c3fc4eea9fc3308b48effcb8"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_DarkRubber_MAS.png.meta",
+    "sha256": "7097763021e982000b8e4f7d8803d633e7bf9655687acb7d9475d33b20025da8"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_DarkRubber_N.png",
+    "sha256": "e20853340c4801b9585b8282a7932dc9dfd7984e1e5ad1d147c971c80f431852"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_DarkRubber_N.png.meta",
+    "sha256": "fd486cd30366b161483e3426c181a06e47241ee02d15020fcf0bd150dd77be29"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_DarkWood_BC.png",
+    "sha256": "024b969e004656d051e6a066192e0e16f64adc1c2bf68ffa635925c87d75c1a2"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_DarkWood_BC.png.meta",
+    "sha256": "f545d22bc88dc799e11b6bc0196316498323765faca01ffb95885f788af84585"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_DarkWood_MAS.png",
+    "sha256": "5827ec423abf8815ec4e2ded4a9ac36e1c354e564ba7deec5038894b23a1d567"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_DarkWood_MAS.png.meta",
+    "sha256": "8e535ccbbd708d27a3290b50d3b68d6d9dfff004bd7c8e6eb7c81161dc99d020"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_DarkWood_N.png",
+    "sha256": "3d41646de11179347cba387d740809ba54bfe4bd35bc65fd6c1bbc606eb05aff"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_DarkWood_N.png.meta",
+    "sha256": "400d0b6f4060d981c3cd8a1b81a50182a17c890663537b8a40729c446db78aac"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_LightSteel_BC.png",
+    "sha256": "e8f55b085d6aebaf20082401bf794c4985e97f79fc5cdcf8835bde7364d2aa3d"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_LightSteel_BC.png.meta",
+    "sha256": "579486f5d1930dfd80dedcac4bce0f4c0c870733b1276484a9fcd446cef9034e"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_LightSteel_MAS.png",
+    "sha256": "b1441b4919c931e929a53c8f383617e9a40831a33b5137fdb9a78123c74f527b"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_LightSteel_MAS.png.meta",
+    "sha256": "c10f2fb7a93cbe62fa698c8043e6f632a1cc0f4c476074bffaedb514f2f9c7f4"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_LightSteel_N.png",
+    "sha256": "4d3d457a63fa90922987b3e252373fb1287d135335fe4ece2254f3066ea27c44"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_LightSteel_N.png.meta",
+    "sha256": "c5147ae538ffdcbc54665495cefc12c2547aa135f003d5a7f64b19b2c9f2578a"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_LightWood_BC.png",
+    "sha256": "77e41da8ba3a6bffff7077febd4463f89eea377624b74ae197217c97ede25217"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_LightWood_BC.png.meta",
+    "sha256": "4b69bc5ec443da8dd4b99abe0305bf2018d65ebebccfcd2da4f61d2d1837495c"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_LightWood_MAS.png",
+    "sha256": "c38bab94ac63eaef7df39697b6a97111c0e1671cc3000d9c2b9d63b6bc974bfe"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_LightWood_MAS.png.meta",
+    "sha256": "720cef4f2d7ec01e2f9e16e2749392347ecb74143d5a58c32e11fdacbdbde98e"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_LightWood_N.png",
+    "sha256": "168a3f520846e433e899aa8291a7d19ed2a6bf2dc020f8ec6fce12725a604f61"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_LightWood_N.png.meta",
+    "sha256": "3ba404290d333aef6e8a9e4b9454d99b46f125f0555bc25189ef823c8b15e51f"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_Plaster_BC.png",
+    "sha256": "2b38b848fa3cb3f6f58d3465d18f09dde039df47034b64f0da2897e0c5f2f07f"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_Plaster_BC.png.meta",
+    "sha256": "489d61a1717ecefcf09024889318a48260d9d06bcf15f0439559eeccdfa5f3d1"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_Plaster_MAS.png",
+    "sha256": "f6bd1a3f60bf0e43948b47f99a98ea06057285bf3b8e76b91a13bfaa22a2fb3c"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_Plaster_MAS.png.meta",
+    "sha256": "c9f99f677d884cd7629f7cf5bcd9e3c9634e7e4d0dbc9fbbece2989b3b8bc105"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_Plaster_N.png",
+    "sha256": "03fcf961c774f3953053a3aa53d7bfee0fcc61d8e9bd319bee8127090fc2814d"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_Plaster_N.png.meta",
+    "sha256": "a78a0062ea72206a8256c1314dcfd694fda307e824afede8b975c0efce8057f6"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_SagePaint_BC.png",
+    "sha256": "2788998428c02dda27be8eca3da1569796e9e820f1c58711334210082a3dbc84"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_SagePaint_BC.png.meta",
+    "sha256": "51b036f45c18a7851ef52975bc0f2886fee31939682c0bc296e1e5b1cd5731c7"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_SagePaint_MAS.png",
+    "sha256": "9b22a0f2afd8b5af882b56b13373aad14ed00455fa668240bb9cf43c6cacc654"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_SagePaint_MAS.png.meta",
+    "sha256": "b95372fad73e10402e97a1e07a8b2a3664427d0de53827b9f6ab4581c882cd7c"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_SagePaint_N.png",
+    "sha256": "41d2f385af24646e54b03090216516b9ed79939a2c7c5412b9cd2793a23e524c"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_SagePaint_N.png.meta",
+    "sha256": "e50326ed8c763357452bf4b6692f9d15eb13b2575f2227c7c9eeedb7ff5d6167"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_Steel_BC.png",
+    "sha256": "2d62a95799c88736be47a404c70f0cc933178e5be8310600717ed4b758fa7a1a"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_Steel_BC.png.meta",
+    "sha256": "d857d66e6316cdd22f32f422b9cd8e1488c39ade7e3d1d5b0b7746b729a07e85"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_Steel_MAS.png",
+    "sha256": "b0584bc9f54a17af8ddcd293614a5e3531d96e943245bc3f0e264e2533e363ed"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_Steel_MAS.png.meta",
+    "sha256": "732a2bc2df05b4e2fec7aec4f320cf7afde485a20da3d1fc56da8f23ab14bc8d"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_Steel_N.png",
+    "sha256": "b92f7f79529c9bbb3e03cf0cb7462d7b3de2ace0abe055e661b457b5fcf0cd71"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures/T_RSG_Shared_Steel_N.png.meta",
+    "sha256": "28289b1899e6d164e17f7fe92e8e4e4f2ced62a344ff5e83bdff60d13e670454"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared/Textures.meta",
+    "sha256": "ca6e398052b0f9f8f45da5f0e1a32d2faf1d3ff3b6ee44de92ea0e3be825d2ca"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/Shared.meta",
+    "sha256": "9856682c4ba18f67aec6c8bca1041d8e2b7670bcef3c4ec13dbf64f05b725bc9"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Materials/M_RSG_Chalkboard.mat",
+    "sha256": "1af5bb0d3bcd38cf36d53e85a8853d1c7dabf1ad0d6fd4161d570a010ce66c39"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Materials/M_RSG_Chalkboard.mat.meta",
+    "sha256": "4d562a392bc8467f39f874e4d9c66db922b6398d4b37198b0fced01b48e34e6e"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Materials/M_RSG_Clock.mat",
+    "sha256": "c731f5d2be4bfb980850b5c482a514b4a93de224002e0719c012821ea5b53c3d"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Materials/M_RSG_Clock.mat.meta",
+    "sha256": "11914bb6eed46df38fe8d6971b496dca691b868d441f8e1bc48ddbca5ddd0ce3"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Materials/M_RSG_CoatHooks.mat",
+    "sha256": "63cd2e53ebd3e336b51b3ac4882b01f3af92b2e67b405063fb6456ebafd0ff7f"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Materials/M_RSG_CoatHooks.mat.meta",
+    "sha256": "510e8fc37ecdd0daffa11775f0f0a28f8410409e9ef20c62e5e95b69fbb625c1"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Materials/M_RSG_CorkBoard.mat",
+    "sha256": "c116a834a081b4e54ea81de410bdb3ae3c320cd389d7bab099214ef3fb111769"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Materials/M_RSG_CorkBoard.mat.meta",
+    "sha256": "f4ea871ae7bf453e6c05e6de9a03a0a4f48ddc5d1a08a695c60a2cd2f6b84b54"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Materials/M_RSG_Telephone.mat",
+    "sha256": "ad655bcbfbbef2546d68b6345ffc6b70faa218f9e1a5f13b792d873028bc4bba"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Materials/M_RSG_Telephone.mat.meta",
+    "sha256": "ed0428c0352bea7eeb1d70c5c3089a90f556f86bec2a0d54937ed691ec905983"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Materials/M_RSG_WhiteboardSurface.mat",
+    "sha256": "f381473f92b6b3d8aa6935c91ae5d8edba7e4d5378eadf710db0e0e32fb5734a"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Materials/M_RSG_WhiteboardSurface.mat.meta",
+    "sha256": "e5c4d2ee4097931e03aacd7f5e4d7cd7f2aa333b4526fbf83b26ef6096daf286"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Materials.meta",
+    "sha256": "5d7bd61f8805df0db40886b73035dd2bc91692e6be1b5abd64138f87facf5ff2"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Models/SM_RSG_Chalkboard.fbx",
+    "sha256": "89bbdd7dac5cd87bd25395d475be4fd721c9768f6449599c3275b678f57f68fe"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Models/SM_RSG_Chalkboard.fbx.meta",
+    "sha256": "d578d4bbfea72c49d9d81c19ce5d7143e9c33d9db214ae8cf2890d795c007d53"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Models/SM_RSG_Clock.fbx",
+    "sha256": "e8a6eb86008b457bddcc79b3df94d1db4b37dc44802ff4f5b501887a538aa949"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Models/SM_RSG_Clock.fbx.meta",
+    "sha256": "d69ebb86d4854350d2cd9190f603f4833a203b7eb3b8418c48e2191b6f05d566"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Models/SM_RSG_CoatHooks.fbx",
+    "sha256": "534e58461404782f36b0f46abd144e495a4e4f0eb858152863e5c19b011157ae"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Models/SM_RSG_CoatHooks.fbx.meta",
+    "sha256": "5ece3c6315b608dbe0aa4aa9826acfec78750fef3cb06b937c6480ff6d6590cd"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Models/SM_RSG_CorkBoard.fbx",
+    "sha256": "9b8540aa06868974a72ae701600fb49b5c1d4596b0792e8ce64664145ec3139e"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Models/SM_RSG_CorkBoard.fbx.meta",
+    "sha256": "84a5311f664a1cb3f7d8471920f606b59927049ec1ffd7fc871085bb1b77e878"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Models/SM_RSG_Telephone.fbx",
+    "sha256": "214a34c96882d9f948868943f7aa05c541cfd90ffc1cd8314e4f40845ef2e4ee"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Models/SM_RSG_Telephone.fbx.meta",
+    "sha256": "12bdff257c488ba7c4ba94eff56ac27ccdae08bf65dce543e8624942d14deb38"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Models/SM_RSG_Whiteboard.fbx",
+    "sha256": "93517224bd534764df5e5db146f90dd6bf96dd324deb41a317fc14d645951d41"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Models/SM_RSG_Whiteboard.fbx.meta",
+    "sha256": "8890dd8ef9be0036f9f11d6059f85bbb274b73dc0db8e687e600c975299c63d0"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Models.meta",
+    "sha256": "d896a31bc4b369abc43edf93a610497ba8e0804aa080070d6a972541230a437f"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_Chalkboard_BC.png",
+    "sha256": "dfac1f902ed437e3a39559000db1d5e59f04815d174e41ec2e1ff85e6b8e13f8"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_Chalkboard_BC.png.meta",
+    "sha256": "cc60a7a07fc88e97c6e5b5810694528e7105adbfd72ee562273111cbfafdb40e"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_Chalkboard_MAS.png",
+    "sha256": "9310f461f88e4515d653de284dfa730d145bfce1b2a927e2e2f33f5f2b4bfa7d"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_Chalkboard_MAS.png.meta",
+    "sha256": "f53116f724636c7acda70a63827e08d602143f1421060d560c7bc5ea94fa6cbf"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_Chalkboard_N.png",
+    "sha256": "e3b1718e238e1fe8d5b9c0be302dc721504420a6bd5f8c206e71e00c09ddcbd6"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_Chalkboard_N.png.meta",
+    "sha256": "eb950e391c8514e363a8806c0e9088f109452ad3a2f632815292996d0b8747d6"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_Clock_BC.png",
+    "sha256": "bd10bf278ed13ac64956e5d22d24bc875ad1dee4a94b1f2d519bdd5ca32a93d2"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_Clock_BC.png.meta",
+    "sha256": "fd456e32c92d6e95d23789da51eb03757f3a46fa0d09512e170056b0aa7cb236"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_Clock_MAS.png",
+    "sha256": "9d35fd009a85c900448bff9f2092343196351577659002c02db4525a4bef83cb"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_Clock_MAS.png.meta",
+    "sha256": "e55a0d0a9afbf71be4cff00e03328377822181fb92c4228efcbcd3a903340cf1"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_Clock_N.png",
+    "sha256": "f8f06ce528b84208063bae62bd553139b5c605da93e66e1132871a378b4f38a2"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_Clock_N.png.meta",
+    "sha256": "d77605e60f8f2f67a69e03629a4d50e6b5761824a33f2f67a7ee3302e9145727"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_CoatHooks_BC.png",
+    "sha256": "fb797ba623dcfdf286402dd0ed8560bda475462b82c3ac080cebb115fc929a91"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_CoatHooks_BC.png.meta",
+    "sha256": "2189efe6942ad0c67afa5ef198b74d7392279be4c34fdd88f1db38d01f3604a2"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_CoatHooks_MAS.png",
+    "sha256": "930861e6e4e06091f0cca8934f4cf68fb6ce1fdbd2d4ae9d8e0dadbe9c3c3269"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_CoatHooks_MAS.png.meta",
+    "sha256": "e11aee21e3c9eed9e9e5586b1b27021ddd65318b4cef4a7d2899a92d1bc848e5"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_CoatHooks_N.png",
+    "sha256": "29dbd1e83def6d7ac68d304063319e63e0850198ce1eede9a32f987cfd0c6334"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_CoatHooks_N.png.meta",
+    "sha256": "236cb097715941bafacc4da7e8246c878cacc5c3087a0695e6934bd818dc1e43"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_CorkBoard_BC.png",
+    "sha256": "ba34019abfead6c0a32b3fcc8eb7522f5b8e05f8a90ad30501ba74e03349aad4"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_CorkBoard_BC.png.meta",
+    "sha256": "0d26f4935a1a5828bd11de6b31f2cf2e27b9b4e8aee49e803d1e0619d8048d34"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_CorkBoard_MAS.png",
+    "sha256": "707e11e7ad2be79e48fc5fc1f507c0cde27255afc3c3fe3ad5abaaa1575a67a8"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_CorkBoard_MAS.png.meta",
+    "sha256": "1d778e63ef060496dbb238b5f02d8f345eeac4ac101e37c51ce81d5d5bc4d664"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_CorkBoard_N.png",
+    "sha256": "e69b555f1f163f895edc1581a2d0b0e6ed381e06ef9677539dd7ec140805b5f0"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_CorkBoard_N.png.meta",
+    "sha256": "3a14123f9a509f72fedf839b9c52dd7ad096d2671439f493faf99bd3c92e1bb2"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_Telephone_BC.png",
+    "sha256": "08182a3c05738e30a9b2cf53cd98830d61bf833c3239d367a26a7cd3f605af51"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_Telephone_BC.png.meta",
+    "sha256": "0907b1205a3cd266ec3f4d9af9187a186c16abd5ddc56beeb9c0d48db8d48389"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_Telephone_MAS.png",
+    "sha256": "c8a6b83ca766b67d10cedb134825032dde0c10946dbf830c36a8a4db0fe1e72d"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_Telephone_MAS.png.meta",
+    "sha256": "fc2d873535ea1260c243b458bb9afd3fc1181a009c16228c4980b13616f6fcef"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_Telephone_N.png",
+    "sha256": "4e08f09eb9b77c23e5d8ed3b0f17a7ae2dcb182905292df32d657c28b1264095"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_Telephone_N.png.meta",
+    "sha256": "9c288c49160ba4ce26f01e3d9957d1f7a781f68624acf46844f0acc5e43d4625"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_WhiteboardSurface_BC.png",
+    "sha256": "6737790779aed0255d09ceed81e6c73517660564a4bd7ddcc1202873aa52ecdc"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_WhiteboardSurface_BC.png.meta",
+    "sha256": "b64de01f88c0dbf7248df0d689eff65c1b81a562ff296f85f17daae7b2975025"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_WhiteboardSurface_MAS.png",
+    "sha256": "3715c3482c36283671cef01cc662cdc470aa0781c3fc4eea9fc3308b48effcb8"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_WhiteboardSurface_MAS.png.meta",
+    "sha256": "425940b751a9664cfb72d1de851c39a48de4bf53504c3a8db1cf56e35e5304a0"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_WhiteboardSurface_N.png",
+    "sha256": "e20853340c4801b9585b8282a7932dc9dfd7984e1e5ad1d147c971c80f431852"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures/T_RSG_WhiteboardSurface_N.png.meta",
+    "sha256": "a48f9405f16536fb414665bafac01916d5ab9cf47f5ef00abc3a2203b775c37f"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures/Textures.meta",
+    "sha256": "ba54103ade59a46167b6535e7fd7dcbbbd5ba59c76b987a0ea27ab9497b18ba9"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool/WallFixtures.meta",
+    "sha256": "89ea01a10e155724aef66850b8dd48b5ce6503f27025939567a32fd125148072"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames/HorrorSchool.meta",
+    "sha256": "93be8a54c730ef7c6c3f161dd324bb1aec2bc743085d2705affb851bfc1ba716"
+  },
+  {
+    "path": "HUS_Escape/Assets/RetroStyleGames.meta",
+    "sha256": "0b937685cc51c33b1ca74be0c8dea3de9c4147ceac528dce4f906ce8147ad1a9"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/OfficerClean.fbx",
+    "sha256": "193db2061e4922e2b14651dac0a3d26bfb9b43fdd871d9221c34d2d0716673de"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/OfficerClean.fbx.meta",
+    "sha256": "e8bf181312ce62f9b463cfd0a0c36ed9400cf00dd32c404cf54bfa166ed20e00"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Boots.mat",
+    "sha256": "abcc48ab2ef20a048b87b79a2c498776842d4af1353cdc288a683c962823ab7d"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Boots.mat.meta",
+    "sha256": "a231bc43999e59501bf08906919f04c1357f99b67bdc4d55000602f175f6d9eb"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Boots_Color.jpg",
+    "sha256": "89cc83fc7fbb7f54b82f8fdebb3abffd95d082aa532b04e15d851474ab758807"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Boots_Color.jpg.meta",
+    "sha256": "4da8ed092491fcec4e4a63cfb7a1f2cb702de8589aee17def2e6d4c6fa87d4e1"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Boots_Mask.png",
+    "sha256": "d3d8cb1e54955c3f48f7ea9c78dfca1842a99b52b66e20ce8437cbea14f36532"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Boots_Mask.png.meta",
+    "sha256": "4844680d815e0581548b4c68157f7265cafe7acdfc0682e2f2f0ced3e8f49fd9"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Boots_Normal.png",
+    "sha256": "7b22ae17b12d977198a65ae7f49f80f4cb4e304e8eaee2b51855418ed0699088"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Boots_Normal.png.meta",
+    "sha256": "86596923a46f6b9cd7e7823589f77cf70e535dad49c25aadd94d052e5fee0709"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Cap.mat",
+    "sha256": "cebd65bb67757ce5ad5937f2e594ff87328fa6adb951c240a5b1e95aeb734ce2"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Cap.mat.meta",
+    "sha256": "1507a5e5674b0217e4e28898628763501790b8cb88176c9f5e83bbd7f8b3dea9"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Cap_Color.jpg",
+    "sha256": "e0e1bf76e9c018de09b80a4a987d84c67903c524948a23f0dc07755289349d66"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Cap_Color.jpg.meta",
+    "sha256": "e5d48329b955d2fc2a289c3e3a639f04c1d130eaa88dd72c4b14b48df1df67f2"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Cap_Mask.png",
+    "sha256": "9101933af48b790df5131d0d161277aaf421b6b0b340ed8e20adc316e015127a"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Cap_Mask.png.meta",
+    "sha256": "b2c9d401eb02c3d12a8358db1a5c8bdc6de7e66880ab53b3f05908dfefefdf4f"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Cap_Normal.png",
+    "sha256": "f6403de11b563eafc6be740d9c331c571018af11ff852c3daef04cfe8700c6ca"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Cap_Normal.png.meta",
+    "sha256": "049c89d1fe2475748cd5f22ff98e14c6b4109bce369adaddadee2398d018f186"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Eye.mat",
+    "sha256": "3a9c3604ec57f9856f07aa49c9b64e3a702d08a8aea683c56f28e1473025cdfd"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Eye.mat.meta",
+    "sha256": "e7d1b42cb9de56e88fcdbe68aaec427d34032ad3eb3f815327bd182ee123bcc0"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Eye_Color.jpg",
+    "sha256": "fb82f9e38bf8b05caa2f8444556f135767dc4ab419ae01d43e5f0cae55ab00c6"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Eye_Color.jpg.meta",
+    "sha256": "4a36aeeb9f73eaddeedca6528102e887702beca90321826d530fbd7fc2b88c5d"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Eye_Mask.png",
+    "sha256": "1145abfee6ce2d895bc3e2666c5a4b94faf6d1e905eb60e351dd2787d20a9520"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Eye_Mask.png.meta",
+    "sha256": "de67d0946caa32f9107d51ca13e8a29d1374160181aba8c42cd22d883ff338f0"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Eye_Normal.png",
+    "sha256": "d0f33edc795f7434d3b07ac593a9470bdac13f36082f36e466cd68cc55c687f0"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Eye_Normal.png.meta",
+    "sha256": "794f57d473d1d77571e9f3c2c9a0720ceffb1c5271f1924cb09df20455e7ef51"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Gloves.mat",
+    "sha256": "88abcc03cccbd99e5c6d983c2a5b375060ff144bcf6b91cb2dbb33fd2309b881"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Gloves.mat.meta",
+    "sha256": "167ff75029675bd337aa38347d3f6daa6203a80d0ca0d53cb7fe45ae04117f7a"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Gloves_Color.jpg",
+    "sha256": "9a9b8c70d208609ab59da16f1d9b64e4421b83ceb71a71aa0155bc829f04bdef"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Gloves_Color.jpg.meta",
+    "sha256": "41639c2b1e1d716e067c84f16c62e91e3fa590adb6ef545b2e0d914d72305e1f"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Gloves_Mask.png",
+    "sha256": "2560fc24b106b4054732f1a32786cd7623cd1103ab8bc6f76d88a6fc397dee84"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Gloves_Mask.png.meta",
+    "sha256": "c48deb9a84c50601cd31cce7602e888f6a6080a22b40c9e666619aee7444d4f9"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Gloves_Normal.png",
+    "sha256": "f7e174146d0cfeadb45d0e4a25e249eea98262c8a6a160ffc7c02ff4445882ec"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Gloves_Normal.png.meta",
+    "sha256": "bda12d213d4b9365d3424a9251b729f1893487f88f9b5efec7d7e2d7144e70e0"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Head.mat",
+    "sha256": "f9f725c6453cf16e48913b4b43139bf0cb4af7eae198d6312270fb397f65b63e"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Head.mat.meta",
+    "sha256": "f030b383abc38b78c112c2987f896ac123a6f41d664b7f15e9b3039b7e2ae189"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Head_Color.jpg",
+    "sha256": "3afcf9bd4a06bc9ee56fa140b39bc6ec4fb66538772d59d073b218bee53fc9b2"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Head_Color.jpg.meta",
+    "sha256": "00dc797f4abd9b8cf18e0d4e87ef64c76ed9541835ab00063c335dccc95d594c"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Head_Mask.png",
+    "sha256": "d4dd58a6f3b773f7e0aab6725074315cb38be667f1e5d1b47e92281e81120c47"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Head_Mask.png.meta",
+    "sha256": "9486a8155de56ece8e096986359ed7407f12afe227a776c9147b46a32a86b299"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Head_Normal.png",
+    "sha256": "4768d8e6d47fc9ad5dd0a179a0f249a0112d9e911c4b3722a5c766e9a44af342"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Head_Normal.png.meta",
+    "sha256": "a2b6fd4c5ea1cde763d8e094eee94045dd2429c49ea71cef37bc23a2c5efe4d9"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/OfficerCleanAvatar.asset",
+    "sha256": "d96837f18d515b739bfe704c204f8c2044a2e4213bc5735eed44b5a5488b2a9f"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/OfficerCleanAvatar.asset.meta",
+    "sha256": "98aedb2d1bd670d5cae42241bf49a4688b72c83fe3b81a4fd42c0f67e21e79d7"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Pant.mat",
+    "sha256": "3ff524b338bec93a58c6b140f2c40abd26fd9a16f680b8aab51d75bd9e10ae09"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Pant.mat.meta",
+    "sha256": "e1b24e6ce5399fcb7618cd89f3cf9528d020d9c36342dc6003e6eb4c2b4b52a5"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Pant_Color.jpg",
+    "sha256": "3523b2d82ac247e95c90e6eae56a2167f81186a84c61f207002f27d47fe8b3c0"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Pant_Color.jpg.meta",
+    "sha256": "5f9c315b17c3b7e2800762bece23a04989fabff1a51b093038df7813a59785b2"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Pant_Mask.png",
+    "sha256": "e767495afc53832f8925e56f087ac4e58870a4c7b87d5592ec53236c1190f943"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Pant_Mask.png.meta",
+    "sha256": "eef81d2f4f80725ee94dc51b87684d752146d7d7e6c8a864f8b70899b7d18fea"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Pant_Normal.png",
+    "sha256": "0e0ad8f98fece04996fdb22dd055f139445f8b528c12660b50d3b65c874313b9"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Pant_Normal.png.meta",
+    "sha256": "08727a0bb360fd9b6d040184669c98c96136d4d7c6e76d5dceecbb9456a79197"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Shirt.mat",
+    "sha256": "ab50edc3bdd066a690f7e9c7603a4b82986908569c3a76fe5a18a6a62fd3762d"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Shirt.mat.meta",
+    "sha256": "292074105fa427e1a9e6d2ca2990feec23d79ec73fe577e123b85ae83514873b"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Shirt_Color.jpg",
+    "sha256": "874d03bbe3ba581122cb4864e589fc28f638595502ba23bc3d0c533a296e366a"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Shirt_Color.jpg.meta",
+    "sha256": "82fbe7b38243e09d8566aad31f5c1233fa6b9acc1840a1a865775f664b86f815"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Shirt_Mask.png",
+    "sha256": "f594d14ce3b35a5fb28435d352f81500bce741460e56c19cceb00c06d1fd99a2"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Shirt_Mask.png.meta",
+    "sha256": "5ac0284d91f8ed80328fdd53a38794316f038a1a2ce5b802885fe1097511faff"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Shirt_Normal.png",
+    "sha256": "57a1727b5ca9f818d842735779684dd2401634a0420d2d4c114cef0f334e8a9d"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP/Shirt_Normal.png.meta",
+    "sha256": "391c1e50cb37dffd5ccadd9586b52b80d32896e68d2771a11dc56b6b1a74d72c"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer/URP.meta",
+    "sha256": "6da7165e811f4065fc1990d14fbc0e61420c063e9b005460bbc1986d7a65a36c"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Officer.meta",
+    "sha256": "c3d92c0c33bfa7040d043a2bb18296a9e1f1c7aa63055dffb30f0cb7ba83fe67"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Shepherd/BaseColor.png",
+    "sha256": "a656cffef325e5889c37660efeae52e2ff3dadac5eda4c6ad57aa68ef3e1f41b"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Shepherd/BaseColor.png.meta",
+    "sha256": "0e4d3cc13751cb9694a41fcc23401caef56157260b4117c79c6f95a375df430e"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Shepherd/Idle.fbx",
+    "sha256": "c09326b0d07e7071df0792955dad12ac340bafe33fc5ad1820d8eee5d1b8b008"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Shepherd/Idle.fbx.meta",
+    "sha256": "8cb952ea673c9dc324d7d269f5b2689c11dddc032ed405e8f964a39f62bdf5d8"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Shepherd/Mask.png",
+    "sha256": "1032288ec2e44768b645c7a8d7ab72309bb74811afbd242a80756b9eb28bbf52"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Shepherd/Mask.png.meta",
+    "sha256": "182e695f9e8eef1927b7da59cc428dc14cd6a8df1e51d8b3faef3c7e72bd5758"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Shepherd/Normal.png",
+    "sha256": "95e9d7d0722c408d12f4c972560f6ddbe7be55297524120a18c9979b20d82141"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Shepherd/Normal.png.meta",
+    "sha256": "efe9723bd41b229594bba5ca7292573c1283914bcd6fa3ea0ced2e4d9821d4c7"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Shepherd/Run.fbx",
+    "sha256": "3f6cd1b5ac804a09d3594113b521d915382efd8a3e74f2c192366bf416a71d3a"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Shepherd/Run.fbx.meta",
+    "sha256": "fc1f9fdeb5d2f6ca0a571532b17f14cb18c5a7ff4e934e02371794b83b3c6aab"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Shepherd/Shepherd URP.mat",
+    "sha256": "ed94fad4277827a40d4c099703fdd010563cef6f0682b025855931554c243a71"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Shepherd/Shepherd URP.mat.meta",
+    "sha256": "e8627d64bd38f4aadd3ad1b325c367d62c1eae233b20f71c453cdd80b6c9dacb"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Shepherd/Shepherd.controller",
+    "sha256": "525d266c8d9bec537a6b189dc7a8e11b551631ef68a11c9285f789f1e873a9d9"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Shepherd/Shepherd.controller.meta",
+    "sha256": "5766ee402c4e68c994ee588c6f0013eb052dc56382f533c40fa5da70fd4e736f"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Shepherd/Shepherd.fbx",
+    "sha256": "08aa2bf313f57a48ce2a680293957bb18fde667f1263610abbc2a7af55f8b1f5"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Shepherd/Shepherd.fbx.meta",
+    "sha256": "9547a7b6618c55653bdaae355dced42ca462bc7b078ddffff4fa9e4ae0717bfe"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Shepherd/Walk.fbx",
+    "sha256": "206cca8dc73bb7d68a9f8607cf6ab712f51a7f34c39ad47f7ba6084272afa4b6"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Shepherd/Walk.fbx.meta",
+    "sha256": "0ed159f35d6ef5451e6071a7092e77305c687d6001feb4cb7854ee3638e3a7d6"
+  },
+  {
+    "path": "HUS_Escape/Assets/ThirdParty/WorldV27/Shepherd.meta",
+    "sha256": "db0a5186984ffc79b1dd754dbfa0bc4e217fedca1148cf19e102afb60144f309"
+  }
+]
