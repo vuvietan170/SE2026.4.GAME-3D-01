@@ -2,17 +2,17 @@
 
 ## Tải và chơi trên Windows
 
-**[Tải HUS Escape V45 Final (Windows x64)](https://drive.google.com/file/d/1gOejMpdiV9L14CBZpFkg3kBX3GdXcDRC/view?usp=drive_link)**
+**[Tải HUS Escape V45.4.4 Final (Windows x64)](https://drive.google.com/file/d/1JVeXn9b7qZ4zj8WmsbcQC4NMwJj-szJh/view?usp=drive_link)**
 
 1. Mở link Google Drive và chọn **Tải xuống** để lưu file ZIP.
 2. Nhấp phải vào file ZIP, chọn **Giải nén tất cả** và giải nén vào một thư mục riêng.
-3. Mở thư mục vừa giải nén và chạy `HUS_Escape.exe`. Giữ `HUS_Escape_Data`, `UnityPlayer.dll` và các thư mục, tệp đi kèm cạnh file EXE.
+3. Mở thư mục vừa giải nén và chạy `Play_V45_4D_Isolated.cmd` để dùng save riêng. Nếu gói tải không kèm launcher, chạy `HUS_Escape.exe`. Giữ `HUS_Escape_Data`, `UnityPlayer.dll` và các thư mục, tệp đi kèm cạnh file EXE.
 
-Bản **V45 Final (45.0.0)** chạy trên Windows 10/11 x64 và không cần cài Unity. Hướng dẫn điều khiển, vị trí save và ghi công tài nguyên nằm trong `README.txt`, `Credits.txt` và `ThirdPartyNotices.txt` của bản Windows.
+Bản **V45.4.4 Final** chạy trên Windows 10/11 x64 và không cần cài Unity. Xem bảng điều khiển bên dưới.
 
 ## Mở mã nguồn bằng Unity
 
-Nhánh `main` chứa phần mã nguồn nộp chấm **V45.4.4** và lịch sử đóng góp của nhóm. Link ở trên tải **V45 Final (45.0.0)**.
+Nhánh `main` chứa phần mã nguồn nộp chấm **V45.4.4** và lịch sử đóng góp của nhóm. Link ở trên tải bản Windows **V45.4.4 Final**.
 
 1. Cài **Unity Editor 6000.6.5f1** qua Unity Hub. Project sử dụng **URP**. [Phiên bản Editor](HUS_Escape/ProjectSettings/ProjectVersion.txt)
 2. Clone repo, rồi chuẩn bị các gói Unity và [dependency cục bộ](#dependency-cục-bộ). Unity Package Manager dùng `Packages/manifest.json` và `Packages/packages-lock.json` để khôi phục package của project. Các gói Invector 2.1, Principal Evil, European Forests, Everyday Actions 2 và model NPC có asset hoặc script cần chuẩn bị riêng.
@@ -42,7 +42,7 @@ Unity 6000.6.5f1 đã import và mở 6 scene trong Build Settings ở worktree 
 | Túi đồ, nhật ký, lưu/tải | Tab, J, F5 |
 | Đóng cửa sổ, tạm dừng hoặc bỏ qua cinematic | Esc |
 
-Tuyến chính đi qua **ba tầng T3 → Campus → Phòng Đào tạo → Campus → cổng Tây Bắc**. Lưu bằng F5 và tiếp tục bằng Continue. Thông tin save của bản V45 Final nằm trong `README.txt` đi kèm bản Windows.
+Tuyến chính đi qua **ba tầng T3 → Campus → Phòng Đào tạo → Campus → cổng Tây Bắc**. Lưu bằng F5 và tiếp tục bằng Continue. Launcher `Play_V45_4D_Isolated.cmd` lưu tiến trình trong thư mục `PlaytestSaves` cạnh file EXE.
 
 ## Dependency cục bộ
 
